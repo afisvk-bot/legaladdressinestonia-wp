@@ -1,0 +1,205 @@
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+== 4981: RU #4981 https://staging.dragonslots-gr.gr/izmenenie-ustava-estonskoj-kompanii/
+  RU #4981: span −83, links fixed 9, unlinked 0
+  RU #4981: rank_math_title → «Изменение устава OÜ в Эстонии: решение и регистрация %currentyear%»
+  RU #4981: thumbnail → WebP #5011 amending-articles-of-association-estonia.webp (532 KB → 111 KB)
+== 4982: RU #4982 https://staging.dragonslots-gr.gr/smena-nazvaniya-estonskoj-kompanii/
+  RU #4982: span −88, links fixed 7, unlinked 0
+  RU #4982: rank_math_title → «Смена названия эстонской компании (OÜ) в Äriregister %currentyear%»
+  RU #4982: thumbnail → WebP #5012 company-name-change-estonia.webp (465 KB → 88 KB)
+== 4983: RU #4983 https://staging.dragonslots-gr.gr/obnovlenie-dannyh-o-fakticheskih-benefitsiarah-ubo/
+  RU #4983: span −89, links fixed 6, unlinked 0
+  RU #4983: rank_math_title → «Обновление данных о бенефициарах (UBO) в Эстонии %currentyear%»
+  RU #4983: thumbnail → WebP #5013 ubo-update-estonia.webp (492 KB → 97 KB)
+== 4984: RU #4984 https://staging.dragonslots-gr.gr/litsenziya-kreditora-i-kreditnogo-posrednika-v-estonii/
+  RU #4984: span −97, links fixed 3, unlinked 0
+  RU #4984: rank_math_title → «Лицензия кредитора и кредитного посредника в Эстонии %currentyear%»
+  RU #4984: thumbnail → WebP #5014 creditor-licence-estonia.webp (210 KB → 102 KB)
+== 4985: RU #4985 https://staging.dragonslots-gr.gr/litsenziya-upravlyayushhego-fondom/
+  RU #4985: span −100, links fixed 2, unlinked 0
+  RU #4985: content_blocks_6_tariff_items_1_package_items fixed
+  RU #4985: rank_math_title → «Лицензия управляющего фондом в Эстонии: AIFM и MiFID %currentyear%»
+  RU #4985: thumbnail → WebP #5015 fund-manager-licence-estonia.webp (213 KB → 102 KB)
+== 4986: RU #4986 https://staging.dragonslots-gr.gr/litsenziya-na-gembling-v-estonii/
+  RU #4986: span −89, links fixed 2, unlinked 0
+  RU #4986: rank_math_description fixed
+  RU #4986: content_blocks_3_content fixed
+  RU #4986: content_blocks_11_content fixed
+  RU #4986: content_blocks_12_faq_items_3_answer fixed
+  RU #4986: rank_math_title → «Игорная лицензия в Эстонии: онлайн-казино и ставки %currentyear%»
+  RU #4986: thumbnail → WebP #5016 gambling-licence-estonia.webp (198 KB → 92 KB)
+  4981/en: created #5017 https://staging.dragonslots-gr.gr/amending-articles-of-association-estonia/
+  4981/uk: created #5018 https://staging.dragonslots-gr.gr/zmina-statutu-estonskoyi-kompaniyi/
+  4981/de: created #5019 https://staging.dragonslots-gr.gr/satzungsaenderung-estland/
+  4981/es: created #5020 https://staging.dragonslots-gr.gr/modificacion-de-estatutos-empresa-estonia/
+  4981/fr: created #5021 https://staging.dragonslots-gr.gr/modification-des-statuts-societe-estonienne/
+  4981/pt: created #5022 https://staging.dragonslots-gr.gr/alteracao-dos-estatutos-empresa-estonia/
+  4981/tr: created #5023 https://staging.dragonslots-gr.gr/estonya-esas-sozlesme-degisikligi/
+  4981/zh: created #5024 https://staging.dragonslots-gr.gr/aishaniya-gongsi-zhangcheng-xiugai/
+  4982/en: created #5025 https://staging.dragonslots-gr.gr/company-name-change-estonia/
+  4982/uk: created #5026 https://staging.dragonslots-gr.gr/zmina-nazvy-estonskoyi-kompaniyi/
+  4982/de: created #5027 https://staging.dragonslots-gr.gr/firmenname-aendern-estland/
+  4982/es: created #5028 https://staging.dragonslots-gr.gr/cambio-de-nombre-empresa-estonia/
+  4982/fr: created #5029 https://staging.dragonslots-gr.gr/changement-de-denomination-societe-estonie/
+  4982/pt: created #5030 https://staging.dragonslots-gr.gr/alteracao-do-nome-empresa-estonia/
+  4982/tr: created #5031 https://staging.dragonslots-gr.gr/estonya-sirket-unvan-degisikligi/
+  4982/zh: created #5032 https://staging.dragonslots-gr.gr/aishaniya-gongsi-gengming/
+  4983/en: created #5033 https://staging.dragonslots-gr.gr/ubo-update-estonia/
+  4983/uk: created #5034 https://staging.dragonslots-gr.gr/onovlennya-danykh-pro-beneficiariv-ubo/
+  4983/de: created #5035 https://staging.dragonslots-gr.gr/ubo-aktualisierung-estland/ (1 links → EN)
+  4983/es: created #5036 https://staging.dragonslots-gr.gr/actualizacion-titulares-reales-ubo-estonia/ (1 links → EN)
+  4983/fr: created #5037 https://staging.dragonslots-gr.gr/mise-a-jour-beneficiaires-effectifs-ubo-estonie/ (1 links → EN)
+  4983/pt: created #5038 https://staging.dragonslots-gr.gr/atualizacao-beneficiarios-efetivos-ubo-estonia/ (1 links → EN)
+  4983/tr: created #5039 https://staging.dragonslots-gr.gr/estonya-gercek-faydalanici-ubo-guncelleme/ (1 links → EN)
+  4983/zh: created #5040 https://staging.dragonslots-gr.gr/aishaniya-ubo-xinxi-gengxin/ (1 links → EN)
+  4984/en: created #5041 https://staging.dragonslots-gr.gr/creditor-licence-estonia/
+  4984/uk: created #5042 https://staging.dragonslots-gr.gr/litsenziya-kredytora-v-estoniyi/
+  4984/de: created #5043 https://staging.dragonslots-gr.gr/kreditgeber-lizenz-estland/
+  4984/es: created #5044 https://staging.dragonslots-gr.gr/licencia-de-prestamista-estonia/
+  4984/fr: created #5045 https://staging.dragonslots-gr.gr/licence-de-preteur-estonie/
+  4984/pt: created #5046 https://staging.dragonslots-gr.gr/licenca-de-credito-estonia/
+  4984/tr: created #5047 https://staging.dragonslots-gr.gr/estonya-kredi-veren-lisansi/
+  4984/zh: created #5048 https://staging.dragonslots-gr.gr/aishaniya-daikuan-jigou-paizhao/
+  4985/en: created #5049 https://staging.dragonslots-gr.gr/fund-manager-licence-estonia/
+  4985/uk: created #5050 https://staging.dragonslots-gr.gr/litsenziya-keruyuchogo-fondom/
+  4985/de: created #5051 https://staging.dragonslots-gr.gr/fondsverwalter-lizenz-estland/
+  4985/es: created #5052 https://staging.dragonslots-gr.gr/licencia-gestor-de-fondos-estonia/
+  4985/fr: created #5053 https://staging.dragonslots-gr.gr/licence-gestionnaire-de-fonds-estonie/
+  4985/pt: created #5054 https://staging.dragonslots-gr.gr/licenca-gestor-de-fundos-estonia/
+  4985/tr: created #5055 https://staging.dragonslots-gr.gr/estonya-fon-yoneticisi-lisansi/
+  4985/zh: created #5056 https://staging.dragonslots-gr.gr/aishaniya-jijin-guanliren-paizhao/
+  4986/en: created #5057 https://staging.dragonslots-gr.gr/gambling-licence-estonia/
+  4986/uk: created #5058 https://staging.dragonslots-gr.gr/litsenziya-na-gembling-v-estoniyi/
+  4986/de: created #5059 https://staging.dragonslots-gr.gr/gluecksspiellizenz-estland/
+  4986/es: created #5060 https://staging.dragonslots-gr.gr/licencia-de-juego-estonia/
+  4986/fr: created #5061 https://staging.dragonslots-gr.gr/licence-de-jeux-estonie/
+  4986/pt: created #5062 https://staging.dragonslots-gr.gr/licenca-de-jogo-estonia/
+  4986/tr: created #5063 https://staging.dragonslots-gr.gr/estonya-kumar-lisansi/
+  4986/zh: created #5064 https://staging.dragonslots-gr.gr/aishaniya-bocai-paizhao/
+== post 4988: RU #4988 https://staging.dragonslots-gr.gr/blog-ru/komplaens-kalendar-2026-2027/
+  RU #4988: span −256, links fixed 0, unlinked 0
+  RU #4988: rank_math_title → «Комплаенс-календарь 2026-2027 для эстонской OÜ: все сроки»
+  RU #4988: thumbnail → WebP #5066 compliance-calendar-2026-2027-estonian-company.webp (199 KB → 91 KB)
+  en: created #5067 https://staging.dragonslots-gr.gr/blog/compliance-calendar-2026-2027-estonian-company/
+  uk: created #5068 https://staging.dragonslots-gr.gr/blog-uk/komplayens-kalendar-2026-2027/ (6 links → fallback/unlinked)
+  de: created #5069 https://staging.dragonslots-gr.gr/blog-de/compliance-kalender-2026-2027-estland/ (9 links → fallback/unlinked)
+  es: created #5070 https://staging.dragonslots-gr.gr/blog-es/calendario-de-cumplimiento-2026-2027-estonia/ (10 links → fallback/unlinked)
+  fr: created #5071 https://staging.dragonslots-gr.gr/blogue-fr/calendrier-de-conformite-2026-2027-estonie/ (10 links → fallback/unlinked)
+  pt: created #5072 https://staging.dragonslots-gr.gr/blogue-pt/calendario-de-compliance-2026-2027-estonia/ (10 links → fallback/unlinked)
+  tr: created #5073 https://staging.dragonslots-gr.gr/blog-tr/estonya-sirketi-uyum-takvimi-2026-2027/ (10 links → fallback/unlinked)
+  zh: created #5074 https://staging.dragonslots-gr.gr/blog-cn/aishaniya-gongsi-hegui-rili-2026-2027/ (10 links → fallback/unlinked)
+  relink ru #4844: Изменение устава, Обновление данных UBO
+  relink en #4886: Amendment of the articles, UBO data update
+  relink uk #4887: Зміна статуту, Оновлення даних UBO
+  relink de #4888: Satzungsänderung, Aktualisierung der UBO-Daten
+  relink es #4889: Modificación de estatutos, Actualización de datos UBO
+  relink fr #4890: Modification des statuts, Mise à jour des données UBO
+  relink pt #4891: Alteração dos estatutos, Atualização dos dados UBO
+  relink tr #4892: Esas sözleşme değişikliği, UBO verilerinin güncellenmesi
+  relink zh #4893: 修改章程, 更新UBO信息
+  relink ru #4845: Изменение устава, Обновление данных UBO
+  relink en #4894: Amendment of the articles, UBO data update
+  relink uk #4895: Зміна статуту, Оновлення даних UBO
+  relink de #4896: Satzungsänderung, Aktualisierung der UBO-Daten
+  relink es #4897: Modificación de estatutos, Actualización de datos UBO
+  relink fr #4898: Modification des statuts, Mise à jour des données UBO
+  relink pt #4899: Alteração dos estatutos, Atualização dos dados UBO
+  relink tr #4900: Esas sözleşme değişikliği, UBO verilerinin güncellenmesi
+  relink zh #4901: 修改章程, 更新UBO信息
+  relink ru #4846: Изменение устава, Обновление данных UBO
+  relink en #4902: Amendment of the articles, UBO data update
+  relink uk #4903: Зміна статуту, Оновлення даних UBO
+  relink de #4904: Satzungsänderung, Aktualisierung der UBO-Daten
+  relink es #4905: Modificación de estatutos, Actualización de datos UBO
+  relink fr #4906: Modification des statuts, Mise à jour des données UBO
+  relink pt #4907: Alteração dos estatutos, Atualização dos dados UBO
+  relink tr #4908: Esas sözleşme değişikliği, UBO verilerinin güncellenmesi
+  relink zh #4909: 修改章程, 更新UBO信息
+  relink ru #4847: Изменение устава, Обновление данных UBO
+  relink en #4910: Amendment of the articles, UBO data update
+  relink uk #4911: Зміна статуту, Оновлення даних UBO
+  relink de #4912: Satzungsänderung, Aktualisierung der UBO-Daten
+  relink es #4913: Modificación de estatutos, Actualización de datos UBO
+  relink fr #4914: Modification des statuts, Mise à jour des données UBO
+  relink pt #4915: Alteração dos estatutos, Atualização dos dados UBO
+  relink tr #4916: Esas sözleşme değişikliği, UBO verilerinin güncellenmesi
+  relink zh #4917: 修改章程, 更新UBO信息
+menu: added «Articles Amendment» #5075
+menu: added «Company Name Change» #5076
+menu: added «UBO Update» #5077
+menu: added «Investment Licences» #5078
+menu: added «Gambling Licence» #5079
+menu: added «Creditor Licences» #5080
+menu: reordered (60 items)
+menu sync zh/primary-menu: +6 ~38 -0
+menu sync de/primary-menu: +6 ~38 -0
+menu sync es/primary-menu: +6 ~38 -0
+menu sync fr/primary-menu: +6 ~38 -0
+menu sync ru/primary-menu: +0 ~6 -0
+menu sync pt/primary-menu: +6 ~38 -0
+menu sync tr/primary-menu: +6 ~38 -0
+menu sync uk/primary-menu: +6 ~38 -0
+menu sync zh/mobile_menu: +6 ~38 -0
+menu sync de/mobile_menu: +0 ~0 -0
+menu sync es/mobile_menu: +0 ~0 -0
+menu sync fr/mobile_menu: +0 ~0 -0
+menu sync ru/mobile_menu: +0 ~0 -0
+menu sync pt/mobile_menu: +0 ~0 -0
+menu sync tr/mobile_menu: +0 ~0 -0
+menu sync uk/mobile_menu: +0 ~0 -0

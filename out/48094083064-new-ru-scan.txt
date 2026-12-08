@@ -1,0 +1,70 @@
+#4985 service publish d=2026-12-08 13:47:51 m=2026-12-08 13:47:51 parent=0
+   «Лицензия управляющего фондом и инвестфирмы в Эстонии (EFSA)» https://staging.dragonslots-gr.gr/litsenziya-upravlyayushhego-fondom/
+   tr=[] layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4998 image/jpeg rm_title=«Лицензия управляющего фондом и инвестфирмы в Эстонии (EFSA) под ключ  %currentyear%» kw=«Лицензия управляющего фондом»
+#4982 service publish d=2026-12-08 13:43:22 m=2026-12-08 13:43:22 parent=0
+   «Смена названия эстонской компании» https://staging.dragonslots-gr.gr/smena-nazvaniya-estonskoj-kompanii/
+   tr=[] layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4993 image/jpeg rm_title=«Смена названия эстонской компании (OÜ) — регистрация в Äriregister» kw=«Смена названия эстонской компании»
+#4983 service publish d=2026-12-08 13:39:50 m=2026-12-08 13:39:50 parent=0
+   «Обновление данных о фактических бенефициарах (UBO)» https://staging.dragonslots-gr.gr/obnovlenie-dannyh-o-fakticheskih-benefitsiarah-ubo/
+   tr=[] layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","text_block","service_faq","final_cta"] thumb=5002 image/jpeg rm_title=«Обновление данных о бенефициарах (UBO) — подача и реестр под ключ  %currentyear%» kw=«Обновление данных о бенефициарах»
+#4986 service publish d=2026-12-08 13:32:48 m=2026-12-08 13:35:22 parent=0
+   «Лицензия на гэмблинг в Эстонии — онлайн-казино и букмекерская лицензия» https://staging.dragonslots-gr.gr/litsenziya-na-gembling-v-estonii/
+   tr=[] layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","text_block","img_text","text_block","service_faq","final_cta"] thumb=5000 image/jpeg rm_title=«Игорная лицензия в Эстонии — открыть онлайн-казино в ЕС под ключ  %currentyear%» kw=«Игорная лицензия в Эстонии»
+#4984 service publish d=2026-12-08 13:22:01 m=2026-12-08 13:22:01 parent=0
+   «Лицензия кредитора и кредитного посредника в Эстонии» https://staging.dragonslots-gr.gr/litsenziya-kreditora-i-kreditnogo-posrednika-v-estonii/
+   tr=[] layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4999 image/jpeg rm_title=«Лицензия кредитора и кредитного посредника в Эстонии — получение  %currentyear%» kw=«Лицензия кредитора и кредитного посредника в Эстонии»
+#4981 service publish d=2026-12-08 12:18:17 m=2026-12-08 12:18:17 parent=0
+   «Изменение устава эстонской компании» https://staging.dragonslots-gr.gr/izmenenie-ustava-estonskoj-kompanii/
+   tr=[] layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4997 image/jpeg rm_title=«Изменение устава OÜ в Эстонии — услуга регистрации изменений  %currentyear%» kw=«Изменение устава OÜ в Эстонии»
+#4988 post publish d=2026-12-08 10:01:54 m=2026-12-08 10:02:37 parent=0
+   «Комплаенс-календарь 2026-2027 для эстонской компании» https://staging.dragonslots-gr.gr/blog-ru/komplaens-kalendar-2026-2027/
+   tr=[] layouts=[""] thumb=4989 image/jpeg rm_title=«Комплаенс-календарь 2026-2027 для эстонской OÜ: сроки и изменения» kw=«Комплаенс-календарь»
+#4842 service publish d=2026-11-27 08:50:21 m=2026-11-27 08:50:21 parent=0
+   «VAT-декларации в Эстонии» https://staging.dragonslots-gr.gr/vat-deklaratsii-v-estonii/
+   tr={"en":4870,"uk":4871,"de":4872,"es":4873,"fr":4874,"pt":4875,"tr":4876,"zh":4877} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4864 image/webp rm_title=«Подача VAT-декларации (KMD и KMD INF) в Эстонии %currentyear%» kw=«Подача VAT-декларации (KMD и KMD INF) в Эстонии»
+#4845 service publish d=2026-11-27 08:47:57 m=2026-11-27 08:47:57 parent=0
+   «Продажа и передача долей эстонской OÜ» https://staging.dragonslots-gr.gr/prodazha-i-peredacha-dolej-estonskoj-ou/
+   tr={"en":4894,"uk":4895,"de":4896,"es":4897,"fr":4898,"pt":4899,"tr":4900,"zh":4901} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4867 image/webp rm_title=«Продажа и передача долей компании (OÜ) в Эстонии %currentyear%» kw=«Продажа и передача долей компании (OÜ)»
+#4843 service publish d=2026-11-27 08:38:02 m=2026-11-27 08:43:38 parent=0
+   «Расчёт зарплаты в Эстонии» https://staging.dragonslots-gr.gr/raschyot-zarplaty-v-estonii/
+   tr={"en":4878,"uk":4879,"de":4880,"es":4881,"fr":4882,"pt":4883,"tr":4884,"zh":4885} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4865 image/webp rm_title=«Расчёт зарплаты в Эстонии: налоги и TSD для OÜ %currentyear%» kw=«Расчёт зарплаты в Эстонии»
+#4844 service publish d=2026-11-27 08:34:27 m=2026-11-27 08:35:19 parent=0
+   «Смена члена правления эстонской компании» https://staging.dragonslots-gr.gr/smena-chlena-pravleniya-estonskoj-kompanii/
+   tr={"en":4886,"uk":4887,"de":4888,"es":4889,"fr":4890,"pt":4891,"tr":4892,"zh":4893} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4866 image/webp rm_title=«Смена члена правления компании (OÜ) в Эстонии %currentyear%» kw=«Смена члена правления компании (OÜ)»
+#4846 service publish d=2026-11-27 08:32:39 m=2026-11-27 08:32:39 parent=0
+   «Увеличение капитала эстонской OÜ» https://staging.dragonslots-gr.gr/uvelichenie-kapitala-estonskoj-ou/
+   tr={"en":4902,"uk":4903,"de":4904,"es":4905,"fr":4906,"pt":4907,"tr":4908,"zh":4909} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4868 image/webp rm_title=«Увеличение уставного капитала компании (OÜ) в Эстонии %currentyear%» kw=«Увеличение уставного капитала компании (OÜ)»
+#4847 service publish d=2026-11-27 08:23:40 m=2026-11-27 08:23:40 parent=0
+   «Уменьшение капитала эстонской компании» https://staging.dragonslots-gr.gr/umenshenie-kapitala-estonskoj-kompanii/
+   tr={"en":4910,"uk":4911,"de":4912,"es":4913,"fr":4914,"pt":4915,"tr":4916,"zh":4917} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","img_text","text_img","img_text","text_block","text_block","service_faq","final_cta"] thumb=4869 image/webp rm_title=«Уменьшение уставного капитала компании (OÜ) в Эстонии %currentyear%» kw=«Уменьшение уставного капитала компании (OÜ)»
+#4749 service publish d=2026-11-25 15:30:13 m=2026-11-25 15:34:49 parent=0
+   «Регистрация товарного знака и патента в Эстонии и ЕС» https://staging.dragonslots-gr.gr/registratsiya-tovarnogo-znaka-i-patenta-v-estonii-i-es-zashhita-brenda-ot-razrabotki-strategii-do-polucheniya-svidetelstva/
+   tr={"en":4747,"uk":4800,"de":4801,"es":4802,"fr":4803,"pt":4804,"tr":4805,"zh":4806} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","text_block","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4790 image/jpeg rm_title=«Регистрация товарного знака и патента в Эстонии и ЕС (EUIPO)  %currentyear%» kw=«Регистрация товарного знака и патента в Эстонии»
+#4758 service publish d=2026-11-25 15:23:56 m=2026-11-25 15:23:56 parent=0
+   «Ликвидация компании в Эстонии — закрыть, продать или восстановить OÜ правильно» https://staging.dragonslots-gr.gr/likvidatsiya-kompanii-v-estonii-zakryt-prodat-ili-vosstanovit-o-pravilno/
+   tr={"en":4792,"uk":4793,"de":4794,"es":4795,"fr":4796,"pt":4797,"tr":4798,"zh":4799} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","text_block","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4788 image/jpeg rm_title=«Ликвидация компании (OÜ) в Эстонии под ключ — сроки и стоимость %currentyear%» kw=«Ликвидация компании (OÜ) в Эстонии»
+#4757 target publish d=2026-11-25 15:16:47 m=2026-11-25 15:16:47 parent=0
+   «Эстонская компания (OÜ) для украинцев» https://staging.dragonslots-gr.gr/target/estonskaya-kompaniya-dlya-ukrainskih-predprinimatelej/
+   tr={"en":4807,"uk":4808,"de":4809,"es":4810,"fr":4811,"pt":4812,"tr":4813,"zh":4814} layouts=["text_block","cta","cta","text_block","steps","provider","tariffs","text_block","img_text","text_img","img_text","text_block","service_faq","final_cta"] thumb=4786 image/jpeg rm_title=«Эстонская компания (OÜ) для украинцев в 2026: e-Residency, налоги и КИК» kw=«Эстонская компания (OÜ) для украинцев»
+#4776 post publish d=2026-11-23 10:00:00 m=2026-11-23 10:00:00 parent=0
+   «Криптовалютная компания в Эстонии 2026» https://staging.dragonslots-gr.gr/blog-ru/kriptovalyutnaya-kompaniya-v-estonii-2026/
+   tr={"en":4778,"uk":4779,"de":4780,"es":4781,"fr":4782,"pt":4783,"tr":4784,"zh":4785} layouts=[""] thumb=4777 image/webp rm_title=«Криптовалютная компания в Эстонии 2026: MiCA и CASP» kw=«криптовалютная компания в Эстонии»
+#4751 post publish d=2026-11-16 09:27:48 m=2026-11-24 14:40:49 parent=0
+   «Как вести бухгалтерию OÜ самостоятельно» https://staging.dragonslots-gr.gr/blog-ru/kak-vesti-buhgalteriyu-o-samostoyatelno/
+   tr={"en":4768,"uk":4769,"de":4770,"es":4771,"fr":4772,"pt":4773,"tr":4774,"zh":4775} layouts=[""] thumb=4752 image/jpeg rm_title=«Бухгалтерия OÜ самостоятельно: правила и сроки 2026» kw=«бухгалтерия OÜ самостоятельно»
+
+migration 20261128: applied
+#4842 publish tr=9
+#4843 publish tr=9
+#4844 publish tr=9
+#4845 publish tr=9
+#4846 publish tr=9
+#4847 publish tr=9
+
+RU menu items without EN master counterpart:
+  #5005 [post_type:4981] Услуги › Изменения в компании › «Изменение устава» order=17
+  #5010 [post_type:4982] Услуги › Изменения в компании › «Смена названия» order=18
+  #5009 [post_type:4983] Услуги › Изменения в компании › «Актуализация UBO» order=19
+  #5006 [post_type:4985] Лицензирование › «Инвестиционные лицензии» order=45
+  #5007 [post_type:4986] Лицензирование › «Игорная лицензия» order=46
+  #5008 [post_type:4984] Лицензирование › «Кредиторные лицензии» order=47

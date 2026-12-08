@@ -1,0 +1,93 @@
+== RU
+#4269 «Услуги»
+  #4270 [post_type:2149] «Регистрация компаний» /registratsiya-kompanii-v-estonii/
+    #4271 [post_type:2194] «Для нерезидентов» /target/kompaniya-dlya-osnovatelej-iz-za-predelov-es/
+    #4272 [post_type:2155] «Через e-Residency» /registratsiya-kompanii-v-estonii-cherez-e-residency/
+    #4273 [post_type:2157] «Через нотариуса» /registratsiya-o-cherez-notariusa-v-estonii/
+    #4274 [post_type:1401] «Готовые компании» /gotovye-kompanii-v-estonii/
+    #4410 [post_type:3585] «Регистрация AS» /registratsiya-as-v-estonii/
+    #4409 [post_type:3586] «MTÜ (НКО)» /registratsiya-mt-v-estonii/
+    #4449 [post_type:3587] «Регистрация филиала» /registratsiya-filiala-v-estonii/
+    #4477 [post_type:3588] «По доверенности» /registratsiya-kompanii-po-doverennosti/
+  #4789 [post_type:4758] «Ликвидация компаний» /likvidatsiya-kompanii-v-estonii-zakryt-prodat-ili-vosstanovit-o-pravilno/
+  #4857 [custom] «Изменения в компании» 
+    #4860 [post_type:4845] «Продажа и передача долей» /prodazha-i-peredacha-dolej-estonskoj-ou/
+    #4861 [post_type:4844] «Смена члена правления» /smena-chlena-pravleniya-estonskoj-kompanii/
+    #4862 [post_type:4846] «Увеличение капитала» /uvelichenie-kapitala-estonskoj-ou/
+    #4863 [post_type:4847] «Уменьшение капитала» /umenshenie-kapitala-estonskoj-kompanii/
+    #5005 [post_type:4981] «Изменение устава» /izmenenie-ustava-estonskoj-kompanii/
+    #5010 [post_type:4982] «Смена названия» /smena-nazvaniya-estonskoj-kompanii/
+    #5009 [post_type:4983] «Актуализация UBO» /obnovlenie-dannyh-o-fakticheskih-benefitsiarah-ubo/
+  #4275 [custom] «Юридический адрес» /yuridicheskij-adres-v-estonii/
+    #4276 [post_type:1483] «Смена юридического адреса» /smena-yuridicheskogo-adresa-v-estonii/
+  #4277 [post_type:1377] «Виртуальный офис» /virtualnyj-ofis-v-estonii/
+  #4278 [post_type:2154] «Контактное лицо» /kontaktnoe-litso-v-estonii/
+  #4279 [post_type:2343] «Бухучет и налоги» /buhgalterskoe-obsluzhivanie-v-estonii/
+    #4280 [post_type:2344] «Ежемесячный учет» /ezhemesyachnyj-buhgalterskij-uchet-v-estonii/
+    #4736 [post_type:3627] «Смена бухгалтера» /smena-buhgaltera-estonskoj-kompanii/
+    #4281 [post_type:2345] «Налоговый консалтинг» /nalogovyj-konsalting-v-estonii/
+    #4512 [post_type:3624] «Для е-резидентов» /buhgalteriya-dlya-kompanij-e-rezidentov-estonii/
+    #4605 [post_type:3625] «Восстановление бухучета» /vosstanovlenie-buhgalterskogo-uchyota-v-estonii/
+    #4718 [post_type:3626] «Промежуточная отчетность» /promezhutochnaya-finansovaya-otchetnost-v-estonii/
+    #4282 [post_type:1372] «Годовой отчет» /godovoj-otchet-v-estonii/
+    #4858 [post_type:4842] «VAT-декларации» /vat-deklaratsii-v-estonii/
+    #4859 [post_type:4843] «Расчёт зарплаты» /raschyot-zarplaty-v-estonii/
+  #4283 [custom] «Регистрационные номера» 
+    #4284 [post_type:2156] «Регистрация НДС-номера» /registratsiya-vat-nomera-v-estonii/
+    #4285 [post_type:2346] «Регистрация OSS и IOSS» /oss-i-ioss-v-estonii/
+  #4791 [post_type:4749] «Регистрация товарного знака» /registratsiya-tovarnogo-znaka-i-patenta-v-estonii-i-es-zashhita-brenda-ot-razrabotki-strategii-do-polucheniya-svidetelstva/
+  #4286 [custom] «Проживание и визы» 
+    #4287 [post_type:2342] «Рабочая виза и ВНЖ» /rabochaya-viza-i-vnzh-v-estonii/
+#4288 «Лицензирование»
+  #4289 [post_type:2183] «Финансовые лицензии» /licensing/finansovaya-litsenziya-v-estonii/
+  #4290 [post_type:2188] «Криптолицензия MiCA (CASP)» /licensing/litsenziya-casp-po-mica/
+  #4291 [post_type:2349] «Лицензия EMI» /licensing/litsenziya-emi/
+  #4292 [post_type:2347] «Авторизация в FI (из FIU)» /licensing/perehod-fiu-finansovaya-inspektsiya/
+  #5006 [post_type:4985] «Инвестиционные лицензии» /litsenziya-upravlyayushhego-fondom/
+  #5007 [post_type:4986] «Игорная лицензия» /litsenziya-na-gembling-v-estonii/
+  #5008 [post_type:4984] «Кредиторные лицензии» /litsenziya-kreditora-i-kreditnogo-posrednika-v-estonii/
+== EN
+#2835 «Services»
+  #2837 [post_type:2263] «Company Formation» /company-registration-in-estonia/
+    #2838 [post_type:2250] «For Non-Residents» /target/non-residents/
+    #2841 [post_type:2247] «Via e-Residency» /register-company-in-estonia-via-e-residency/
+    #2839 [post_type:2257] «Via Notary» /company-registration-ou-notary/
+    #2840 [post_type:1415] «Ready-Made Companies» /ready-made-company-in-estonia/
+    #3613 [post_type:3597] «AS Company» /as-registration-in-estonia/
+    #3653 [post_type:3639] «MTÜ (Non-Profit)» /registering-an-mt-in-estonia/
+    #4444 [post_type:4427] «Branch Registration» /branch-office/
+    #4472 [post_type:4457] «By Power of Attorney» /power-of-attorney/
+  #4815 [post_type:4792] «Company Liquidation» /company-liquidation-in-estonia/
+  #4918 [custom] «Company Changes» 
+    #4919 [post_type:4894] «Share Sale and Transfer» /sale-and-transfer-of-shares-estonia/
+    #4920 [post_type:4886] «Change of Board Member» /change-of-board-member-estonia/
+    #4921 [post_type:4902] «Capital Increase» /share-capital-increase-estonia/
+    #4922 [post_type:4910] «Capital Reduction» /share-capital-reduction-estonia/
+  #2843 [custom] «Legal Address» /legal-address/
+    #2844 [post_type:1482] «Change Address» /change-legal-address-in-estonia/
+  #2845 [post_type:1410] «Virtual Office» /virtual-office-in-estonia/
+  #2846 [post_type:2254] «Contact Person» /contact-person-in-estonia/
+  #2847 [post_type:2746] «Accounting & Tax» /accounting-services-in-estonia/
+    #2848 [post_type:2696] «Monthly Accounting» /monthly-accounting-in-estonia/
+    #4731 [post_type:4724] «Change of Accountant» /change-of-accountant-in-estonia/
+    #2849 [post_type:2761] «Tax Consulting» /tax-consulting-in-estonia/
+    #4507 [post_type:4490] «For e-Residents» /accounting-e-residents/
+    #4600 [post_type:4578] «Accounting Reconstruction» /accounting-restoration-in-estonia/
+    #4713 [post_type:4699] «Interim Reports» /interim-reports/
+    #2850 [post_type:1398] «Annual Report» /annual-report-for-estonian-companies/
+    #4923 [post_type:4870] «VAT Returns» /vat-returns-in-estonia/
+    #4924 [post_type:4878] «Payroll» /payroll-in-estonia/
+  #2851 [custom] «Registration Numbers» 
+    #2852 [post_type:2261] «VAT & EORI» /vat-registration/
+    #2853 [post_type:2791] «IOSS & OSS» /oss-and-ioss-registration-in-estonia/
+  #4816 [post_type:4747] «Trademark Registration» /trademark-registration-in-estonia/
+  #2854 [custom] «Residency & Visas» 
+    #2855 [post_type:2776] «Work Visas & Permits» /work-visa-residence-permit/
+#2856 «Licenses»
+  #2860 [post_type:2528] «Financial» /licensing/financial-licence-in-estonia/
+  #2859 [post_type:2543] «MiCA CASP» /licensing/casp-licence-under-mica/
+  #2857 [post_type:2731] «EMI & PI» /licensing/emi-licence-in-estonia/
+  #2858 [post_type:2665] «FIU to FMA» /licensing/fiu-fma-transition/
+#2869 «Other Services»
+  #2870 [post_type:2716] «Corporate Substance» /licensing/substance-in-estonia/
+  #2871 [post_type:2508] «Holding Structures» /licensing/holding-crypto-igaming-projects/

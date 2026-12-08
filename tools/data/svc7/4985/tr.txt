@@ -1,0 +1,277 @@
+## _title
+Estonya'da fon yöneticisi ve yatırım şirketi lisansı (EFSA)
+## _slug
+estonya-fon-yoneticisi-lisansi
+## rank_math_title
+Estonya'da fon yöneticisi lisansı: AIFM ve MiFID %currentyear%
+## rank_math_description
+Estonya'da fon yöneticisi lisansı: küçük yönetici kaydı, tam AIFM ve MiFID yatırım şirketi lisansı Finantsinspektsioon nezdinde, AB pasaportu dahil.
+## rank_math_focus_keyword
+Estonya'da fon yöneticisi lisansı
+## _step_desc
+Lisansa mı ihtiyacınız var yoksa kayıt yeterli mi emin değilseniz stratejinizi anlatın; rejimi ücretsiz seçelim.
+## content_blocks_0_content
+Estonya, özel fonlar için AB'nin en erişilebilir yargı bölgelerinden biridir. Bir girişim sermayesi fonu, club deal, aile ofisi veya gayrimenkul fonu, 25.000 €'dan başlayan sermayeyle kayıtlı bir küçük yönetici üzerinden, tam lisans ve saklayıcı olmadan faaliyet gösterebilir. Büyüyen yöneticiler lisans alır ve pasaportla AB pazarlarına açılır.
+
+Ancak yatırım alanında rejimleri karıştırmak kolaydır. Fon yönetimi, bireysel portföy yönetimi, müşteri emirlerinin alınması ve iletilmesi ve yatırım danışmanlığı; farklı lisans, sermaye ve denetim gerektiren farklı faaliyetlerdir. Küçük yönetici kaydı fonun halka arzına izin vermez, fon yöneticisi lisansı da aracılık hizmeti sunmaya izin vermez.
+<blockquote>Modelinizin hangi rejime ihtiyaç duyduğunu belirliyor, yönetim şirketini ve fonu kuruyor, Finansal Denetim Kurumu'na kayıt veya başvuruyu hazırlıyor ve lansmandan sonra muhasebe ve raporlamayı yürütüyoruz.</blockquote>
+## content_blocks_3_content
+<h3><b>Temel bilgiler</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Konu</b></td>
+<td><b>Pratik açıklama</b></td>
+</tr>
+<tr>
+<td>Düzenleyici</td>
+<td>Finansal Denetim Kurumu (Finantsinspektsioon)</td>
+</tr>
+<tr>
+<td>Kanunlar</td>
+<td>Yatırım Fonları Kanunu; Menkul Kıymetler Piyasası Kanunu (MiFID II)</td>
+</tr>
+<tr>
+<td>Kayıtlı küçük yönetici</td>
+<td>Sermaye genellikle 25.000 €'dan başlar; yalnızca halka açık olmayan alternatif fonlar; AB pasaportu yok</td>
+</tr>
+<tr>
+<td>Küçük yönetici eşikleri</td>
+<td>Yönetilen varlıklar 100 milyon €'ya kadar veya kaldıraçsız ve 5 yıl geri alım hakkı olmadan 500 milyon €'ya kadar</td>
+</tr>
+<tr>
+<td>Kayıtlı yöneticinin denetimi</td>
+<td>Raporların toplanmasıyla sınırlı; günlük denetim yok</td>
+</tr>
+<tr>
+<td>Tam AIFM</td>
+<td>Sermaye genellikle 125.000 €'dan başlar, artı öz kaynak; AS veya SE şekli; profesyonel yatırımcılar için AB pasaportu</td>
+</tr>
+<tr>
+<td>Saklayıcı</td>
+<td>Küçük yönetici fonları için genellikle zorunlu değil; tam AIFM için zorunlu</td>
+</tr>
+<tr>
+<td>Yatırım şirketi</td>
+<td>MiFID II lisansı; hizmetlere göre IFR başlangıç sermayesi 75.000 €, 150.000 € veya 750.000 €</td>
+</tr>
+<tr>
+<td>AB pasaportu</td>
+<td>Lisanslı AIFM ve yatırım şirketinde, bildirimden sonra</td>
+</tr>
+<tr>
+<td>Pazar</td>
+<td>2025'te kurum fon yöneticilerine iki lisans verdi</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Fon yöneticisi nasıl kurulur: 4 adım
+## content_blocks_4_step_1
+Stratejiyi anlatın. Hangi varlıklar, hangi yatırımcılar (profesyonel mi bireysel mi), beklenen hacim, pazarlama ülkeleri ve fonun yanı sıra başkalarının portföylerini de yönetmeniz gerekip gerekmediği.
+## content_blocks_4_step_2
+Yol haritasını alın. Küçük yönetici kaydı, yönetici lisansı, yatırım şirketi lisansı ya da bunların birleşimi; fon şekli: sözleşmeye dayalı fon, OÜ, AS veya komandit ortaklık.
+## content_blocks_4_step_3
+Yönetim şirketini ve fonu kurun. Sermaye, yönetim kurulu, fon kuralları, AML, varlık değerlemesi, yatırımcı sözleşmeleri, kayıt veya başvuru belgeleri.
+## content_blocks_4_step_4
+Kaydı veya lisanslamayı tamamlayın. Finansal Denetim Kurumu'na başvuru, taleplere yanıtlar, lansman, fon muhasebesi ve raporlama.
+## content_blocks_6_tariff_title
+Hizmet paketleri
+## content_blocks_6_tariff_items_0_name
+"Küçük Yönetici" paketi
+## content_blocks_6_tariff_items_0_package_items
+<li>Rejimin ve fon şeklinin seçimi
+<li>25.000 €'dan başlayan sermayeyle yönetim şirketinin kurulması
+<li>Fon kuralları ve yatırımcı belgeleri
+<li>Küçük yöneticinin Finansal Denetim Kurumu'na kaydı
+<li>Kuruma düzenli raporlamanın kurulması</li>
+## content_blocks_6_tariff_items_1_name
+"Anahtar Teslim Fon" paketi (önerilen)
+## content_blocks_6_tariff_items_1_package_items
+<li>"Küçük Yönetici" paketindeki her şey
+<li>Fon yapısı: sözleşmeye dayalı fon, OÜ, AS veya komandit ortaklık
+<li>İşlemler için holding ve SPV şirketleri
+<li>AML prosedürleri ve yatırımcı kontrolü
+<li>Fon ve yönetici muhasebesi, yıllık raporlar
+<li>Yasal adres ve ekonomik varlık</li>
+## content_blocks_6_tariff_items_2_name
+"AIFM veya Yatırım Şirketi Lisansı" paketi
+## content_blocks_6_tariff_items_2_package_items
+<li>Hizmetlerin ve IFR sermaye sınıfının analizi
+<li>AS yapısı, sermaye ve öz kaynaklar
+<li>İş planı, risk, çıkar çatışması ve ücretlendirme politikaları
+<li>Yöneticilerin ve sahiplerin uygunluk değerlendirmesi
+<li>Başvurunun lisanslı hukuk ortaklarıyla birlikte hazırlanması
+<li>Lisans alındıktan sonra AB pasaportu</li>
+## content_blocks_7_title_right
+Kilit nokta: kayıt "hafif lisans" değil, katı sınırları olan başka bir rejimdir
+## content_blocks_7_text_right
+Küçük yönetici kaydı en hızlı giriş yoludur ve çoğu zaman basitleştirilmiş bir lisans olarak algılanır. Ancak aşılması şirketin statüsünü değiştiren sınırları vardır.
+<ul>
+<li><b>Yalnızca halka açık olmayan fonlar.</b> Lisans olmadan payların bireylere halka arzı mümkün değildir.</li>
+<li><b>Uyarılı reklam.</b> Her fon reklamında yöneticinin lisanssız, kayıt temelinde faaliyet gösterdiği ve kurumun onu günlük olarak denetlemediği belirtilmelidir.</li>
+<li><b>Varlık eşikleri.</b> Eşikler aşıldığında yönetici lisansa geçmek zorundadır.</li>
+<li><b>Pasaport yok.</b> Diğer AB ülkelerinde pazarlama her ülkenin kurallarına göre kontrol edilir.</li>
+<li><b>Yalnızca fon yönetimi.</b> Bireysel portföy yönetimi, emir alma ve yatırım danışmanlığı yatırım şirketi lisansı gerektirir.</li>
+<li><b>Yükümlülükler devam eder.</b> Kayıt AML, yaptırım taraması, yatırımcılara bilgilendirme ve raporlamadan muaf tutmaz.</li>
+</ul>
+<b>Pratik sonuç:</b> rejim bir sonraki tur için değil, 3–5 yıllık strateji için seçilir. Yapıyı, büyüdüğünüzde fonu yeniden kurmadan lisansa geçebileceğiniz şekilde tasarlıyoruz.
+## content_blocks_8_title_left
+Lisans ne zaman gerekmez, ne zaman yetmez
+## content_blocks_8_text_left
+<ul>
+<li><b>Kendi paranızı yatırmak.</b> Sahiplerinin fonlarını yatıran bir holding şirketi fon değildir. Ayrıntılar: <a href="{L:2189}">holding yapısı</a>.</li>
+<li><b>Birkaç ortağın ortak işlemi.</b> Her ortak yatırım bir fon değildir. Yatırım politikası, yatırımcılardan sermaye toplama ve onların çıkarına yönetim yoksa fon rejimi uygulanmayabilir; bunun kontrol edilmesi gerekir.</li>
+<li><b>Kitle fonlaması platformu.</b> Bu, ayrı bir AB kitle fonlaması hizmet sağlayıcısı lisansıdır.</li>
+<li><b>Kripto varlıklar.</b> Kripto varlık portföylerinin yönetimi ve ilgili hizmetler MiCA kapsamındadır; bkz. <a href="{L:2188}">CASP lisansı</a>.</li>
+<li><b>Bireysel yatırımcılar.</b> Fonun geniş kitleye sunulması lisans ve ek bilgilendirme gereklilikleri gerektirir.</li>
+</ul>
+## content_blocks_9_title_right
+Sunduğumuz diğer hizmetler
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:2183}">Estonya'da finansal lisanslar</a>: rejimlere genel bakış</li>
+<li><a href="{L:4984}">Kredi veren ve kredi aracısı lisansı</a></li>
+<li><a href="{L:2188}">MiCA kapsamında CASP lisansı</a>: kripto varlıklar</li>
+<li><a href="{L:2189}">Holding yapısı</a>: SPV'ler ve fon holdingleri</li>
+<li><a href="{L:2348}">Estonya'da ekonomik varlık</a></li>
+<li><a href="{L:4529}">Girişim için şirket</a>: yatırım alan taraf</li>
+<li><a href="{L:2344}">Aylık muhasebe</a>: fon ve yönetici muhasebesi</li>
+</ul>
+Fon; yönetici, fonun kendisi ve SPV'ler üzerinden yapılan işlemlerdir. Şirket yapısı, muhasebe ve düzenleyici tarafı tek bir sağlayıcı yürüttüğünde kuruma, yatırımcılara ve vergi idaresine yapılan raporlamalar örtüşür.
+## content_blocks_10_content
+<h2><b>Üç rejim: kayıt, yönetici lisansı, yatırım şirketi lisansı</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Parametre</b></td>
+<td><b>Kayıtlı küçük yönetici</b></td>
+<td><b>Lisanslı yönetici (AIFM)</b></td>
+<td><b>Yatırım şirketi</b></td>
+</tr>
+<tr>
+<td>Ne yapar</td>
+<td>Halka açık olmayan alternatif fonları yönetir</td>
+<td>Alternatif veya halka açık fonları yönetir</td>
+<td>Müşterilere yatırım hizmeti sunar: portföyler, emirler, danışmanlık</td>
+</tr>
+<tr>
+<td>Sermaye</td>
+<td>Genellikle 25.000 €'dan</td>
+<td>Genellikle 125.000 €'dan, artı öz kaynak</td>
+<td>IFR'ye göre 75.000 € / 150.000 € / 750.000 €</td>
+</tr>
+<tr>
+<td>Şekil</td>
+<td>Genellikle OÜ</td>
+<td>AS veya SE</td>
+<td>AS</td>
+</tr>
+<tr>
+<td>Denetim</td>
+<td>Kuruma raporlar</td>
+<td>Tam denetim</td>
+<td>Tam denetim</td>
+</tr>
+<tr>
+<td>Saklayıcı</td>
+<td>Genellikle gerekmez</td>
+<td>Gerekir</td>
+<td>Müşteri varlıklarının korunması</td>
+</tr>
+<tr>
+<td>AB pasaportu</td>
+<td>Hayır</td>
+<td>Evet, profesyonel yatırımcılar için</td>
+<td>Evet</td>
+</tr>
+<tr>
+<td>Başlama süresi</td>
+<td>En hızlı</td>
+<td>Aylar</td>
+<td>Aylar</td>
+</tr>
+<tr>
+<td>Tipik müşteri</td>
+<td>Girişim sermayesi fonu, club deal, aile ofisi</td>
+<td>Büyüyen yönetici, AB pazarı için fon</td>
+<td>Aracı kurum, portföy yöneticisi, danışman</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Estonya'da fon yöneticisi nasıl olunur: uygulamada</b></h2>
+<h3><b>Küçük yönetici kaydı</b></h3>
+Yönettiği varlıklar belirlenen eşikleri aşmayan bir yönetici, lisans almak yerine faaliyetini Finansal Denetim Kurumu'na kaydettirebilir. Eşikler: kaldıraçlı varlıklar dahil 100 milyon €'ya kadar ya da fonlar kaldıraç kullanmıyor ve yatırımcılara beş yıl boyunca geri alım hakkı tanımıyorsa 500 milyon €'ya kadar. Yönetim şirketi genellikle nakit olarak ödenmiş en az 25.000 € sermayeyle kurulur. Kurum düzenli raporlar alır ancak günlük denetim yapmaz.
+<h3><b>Lisanslı küçük yönetici ve tam AIFM</b></h3>
+Eşiklerin altındaki bir yönetici isteğe bağlı olarak küçük yönetici lisansı alabilir: bu yatırımcı güvenini artırır ancak tam AB pasaportu vermez. Tam AIFM, genellikle 125.000 €'dan başlayan sermaye artı öz kaynakla AS veya SE olarak kurulur, bir saklayıcı atar ve bildirim üzerine fonlarını tüm AB'de profesyonel yatırımcılara pazarlayabilir.
+<h3><b>Fon şekilleri</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Şekil</b></td>
+<td><b>Özellik</b></td>
+</tr>
+<tr>
+<td>Sözleşmeye dayalı fon</td>
+<td>Fon varlıkları yöneticiden ayrıdır; tüzel kişilik yoktur</td>
+</tr>
+<tr>
+<td>AS şeklinde fon</td>
+<td>Yatırımcıların hissedar olduğu ayrı bir şirket</td>
+</tr>
+<tr>
+<td>Komandit ortaklık</td>
+<td>Girişim sermayesi ve özel fonlarda yaygın</td>
+</tr>
+<tr>
+<td>OÜ şeklinde SPV</td>
+<td>Fonun altındaki tekil işlemler için</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Yatırım şirketi</b></h3>
+Müşteri portföylerini yönetiyor, emir alıp iletiyor, işlem gerçekleştiriyor, yatırım danışmanlığı yapıyor veya finansal araçları saklıyorsanız MiFID II kapsamında yatırım şirketi lisansı gerekir. IFR sermayesi hizmetlere bağlıdır: müşteri parası tutmadan danışmanlık ve emir alma için 75.000 €, müşteri parası tutulan hizmetler için 150.000 €, kendi hesabına alım satım ve yüklenimli aracılık için 750.000 €. Lisans AB pasaportu sağlar.
+<h3><b>Finansal Denetim Kurumu'ndaki süreç</b></h3>
+Başvuru; iş planı, risk yönetimi, çıkar çatışması ve ücretlendirme politikaları, yöneticiler ve sahiplere ilişkin bilgiler, AML prosedürleri ve sermaye kanıtını içerir. Kurum yöneticilerin uygunluğunu değerlendirir ve ek belge isteyebilir. Karar eksiksiz dosya alındıktan sonra verilir; hazırlık genellikle incelemeden daha uzun sürer.
+<h3><b>Fonun vergilendirilmesi</b></h3>
+Estonya modelinde kurumlar vergisi yalnızca dağıtımda ödenir; bu nedenle gelirlerin fon veya SPV içinde yeniden yatırılması vergi doğurmaz. Yatırımcılar için vergi sonuçları onların mukimliğine ve fon şekline bağlıdır; bu, yapı tasarlanırken kontrol edilir. Bkz. <a href="{L:844}">Estonya'da kurumlar vergisi 2026</a>.
+## content_blocks_11_faq_items_0_question
+Estonya'da lisanssız fon yönetilebilir mi?
+## content_blocks_11_faq_items_0_answer
+Evet, kayıtlı küçük yönetici olarak: yönetilen varlık eşikleri dahilinde halka açık olmayan alternatif fonlar için.
+## content_blocks_11_faq_items_1_question
+Küçük yöneticinin ne kadar sermayeye ihtiyacı var?
+## content_blocks_11_faq_items_1_answer
+Genellikle kuruluşta nakit olarak ödenen en az 25.000 €.
+## content_blocks_11_faq_items_2_question
+Küçük yönetici için eşikler nelerdir?
+## content_blocks_11_faq_items_2_answer
+Kaldıraç dahil 100 milyon €'ya kadar varlık veya kaldıraçsız ve beş yıl geri alım hakkı olmadan 500 milyon €'ya kadar.
+## content_blocks_11_faq_items_3_question
+Saklayıcı gerekli mi?
+## content_blocks_11_faq_items_3_answer
+Küçük yönetici fonları için genellikle hayır. Tam AIFM için evet.
+## content_blocks_11_faq_items_4_question
+Fon diğer AB ülkelerindeki yatırımcılara pazarlanabilir mi?
+## content_blocks_11_faq_items_4_answer
+Tam AIFM, bildirimden sonra pasaportla pazarlayabilir. Küçük yöneticinin her ülkenin kurallarını kontrol etmesi gerekir.
+## content_blocks_11_faq_items_5_question
+Fon yöneticisi ile yatırım şirketi arasındaki fark nedir?
+## content_blocks_11_faq_items_5_answer
+Yönetici bir fonu yönetir. Yatırım şirketi bireysel müşterilere hizmet sunar: portföy yönetimi, emir alma, danışmanlık.
+## content_blocks_11_faq_items_6_question
+Yatırım şirketinin ne kadar sermayeye ihtiyacı var?
+## content_blocks_11_faq_items_6_answer
+IFR'ye göre hizmetlere bağlı olarak 75.000 €, 150.000 € veya 750.000 €.
+## content_blocks_11_faq_items_7_question
+Kripto varlık fonu yönetilebilir mi?
+## content_blocks_11_faq_items_7_answer
+Fon yapısı ve kripto varlık hizmetleri, MiCA dikkate alınarak ayrı ayrı değerlendirilir.
+## content_blocks_11_faq_items_8_question
+Küçük yöneticinin fonuna kimler yatırım yapabilir?
+## content_blocks_11_faq_items_8_answer
+Fon halka açık değildir: yatırımcı tabanı ve pazarlama kuralları somut stratejiye göre kontrol edilmelidir.
+## content_blocks_12_final_cta_title
+Fon stratejinizi anlatın, rejimi ve yapıyı seçelim
+## content_blocks_12_final_cta_text
+Varlıkları, yatırımcıları, beklenen hacmi ve pazarlama ülkelerini belirtin. Bir iş günü içinde kaydın yeterli olup olmadığını ya da lisans gerekip gerekmediğini, hangi fon yapısının uygun olduğunu ve lansmanın ne kadar tutacağını söyleyelim.

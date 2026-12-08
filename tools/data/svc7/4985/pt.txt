@@ -1,0 +1,277 @@
+## _title
+Licença de gestor de fundos e empresa de investimento na Estónia (EFSA)
+## _slug
+licenca-gestor-de-fundos-estonia
+## rank_math_title
+Licença de gestor de fundos na Estónia: AIFM e MiFID %currentyear%
+## rank_math_description
+Licença de gestor de fundos na Estónia: registo de pequeno gestor, AIFM completo e empresa de investimento MiFID junto da Finantsinspektsioon, passaporte UE.
+## rank_math_focus_keyword
+Licença de gestor de fundos na Estónia
+## _step_desc
+Se não tem a certeza se precisa de licença ou se basta um registo, descreva a sua estratégia e escolhemos o regime gratuitamente.
+## content_blocks_0_content
+A Estónia é uma das jurisdições mais acessíveis da UE para fundos privados. Um fundo de capital de risco, um club deal, um family office ou um fundo imobiliário podem operar através de um pequeno gestor registado com capital a partir de 25 000 €, sem licença completa e sem depositário. Os gestores em crescimento obtêm licença e entram nos mercados da UE com passaporte.
+
+Mas no investimento é fácil confundir os regimes. A gestão de fundos, a gestão de carteiras individuais, a receção e transmissão de ordens de clientes e a consultoria de investimento são atividades diferentes, com licenças, capital e supervisão diferentes. O registo de pequeno gestor não permite oferecer o fundo ao público, e a licença de gestor de fundos não permite prestar serviços de corretagem.
+<blockquote>Determinamos o regime de que o seu modelo precisa, constituímos a sociedade gestora e o fundo, preparamos o registo ou o pedido junto da Autoridade de Supervisão Financeira e tratamos da contabilidade e do reporte após o lançamento.</blockquote>
+## content_blocks_3_content
+<h3><b>Factos essenciais</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Tema</b></td>
+<td><b>Explicação prática</b></td>
+</tr>
+<tr>
+<td>Regulador</td>
+<td>Autoridade de Supervisão Financeira (Finantsinspektsioon)</td>
+</tr>
+<tr>
+<td>Leis</td>
+<td>Lei dos fundos de investimento; Lei do mercado de valores mobiliários (MiFID II)</td>
+</tr>
+<tr>
+<td>Pequeno gestor registado</td>
+<td>Capital normalmente a partir de 25 000 €; apenas fundos alternativos não públicos; sem passaporte UE</td>
+</tr>
+<tr>
+<td>Limiares do pequeno gestor</td>
+<td>Ativos sob gestão até 100 milhões €, ou até 500 milhões € sem alavancagem e com 5 anos sem direito de resgate</td>
+</tr>
+<tr>
+<td>Supervisão do registado</td>
+<td>Limitada à receção de relatórios; sem supervisão diária</td>
+</tr>
+<tr>
+<td>AIFM completo</td>
+<td>Capital normalmente a partir de 125 000 € mais fundos próprios; forma AS ou SE; passaporte UE para investidores profissionais</td>
+</tr>
+<tr>
+<td>Depositário</td>
+<td>Normalmente não obrigatório para fundos de pequeno gestor; obrigatório para um AIFM completo</td>
+</tr>
+<tr>
+<td>Empresa de investimento</td>
+<td>Licença MiFID II; capital inicial segundo o IFR de 75 000 €, 150 000 € ou 750 000 € consoante os serviços</td>
+</tr>
+<tr>
+<td>Passaporte UE</td>
+<td>Para o AIFM licenciado e a empresa de investimento, após notificação</td>
+</tr>
+<tr>
+<td>Mercado</td>
+<td>Em 2025 a autoridade concedeu duas licenças de gestor de fundos</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Como lançar um gestor de fundos: 4 passos
+## content_blocks_4_step_1
+Descreva a estratégia. Que ativos, que investidores (profissionais ou não profissionais), volume previsto, países de comercialização e se, além do fundo, precisa de gerir carteiras de terceiros.
+## content_blocks_4_step_2
+Receba o roteiro. Registo de pequeno gestor, licença de gestor, licença de empresa de investimento ou uma combinação; forma do fundo: fundo contratual, OÜ, AS ou sociedade em comandita.
+## content_blocks_4_step_3
+Constitua a sociedade gestora e o fundo. Capital, administração, regulamento do fundo, AML, avaliação de ativos, contratos com investidores, documentos para o registo ou o pedido.
+## content_blocks_4_step_4
+Conclua o registo ou a autorização. Submissão à Autoridade de Supervisão Financeira, respostas a pedidos, lançamento, contabilidade do fundo e reporte.
+## content_blocks_6_tariff_title
+Pacotes de serviços
+## content_blocks_6_tariff_items_0_name
+Pacote «Pequeno gestor»
+## content_blocks_6_tariff_items_0_package_items
+<li>Escolha do regime e da forma do fundo
+<li>Constituição da sociedade gestora com capital a partir de 25 000 €
+<li>Regulamento do fundo e documentos para investidores
+<li>Registo do pequeno gestor junto da Autoridade de Supervisão Financeira
+<li>Configuração do reporte regular ao supervisor</li>
+## content_blocks_6_tariff_items_1_name
+Pacote «Fundo chave na mão» (recomendado)
+## content_blocks_6_tariff_items_1_package_items
+<li>Tudo o que inclui o pacote «Pequeno gestor»
+<li>Estrutura do fundo: fundo contratual, OÜ, AS ou sociedade em comandita
+<li>Sociedades holding e SPV para operações
+<li>Procedimentos AML e verificação de investidores
+<li>Contabilidade do fundo e da gestora, contas anuais
+<li>Morada legal e substância económica</li>
+## content_blocks_6_tariff_items_2_name
+Pacote «Licença AIFM ou de empresa de investimento»
+## content_blocks_6_tariff_items_2_package_items
+<li>Análise dos serviços e da classe de capital segundo o IFR
+<li>Estrutura AS, capital e fundos próprios
+<li>Plano de negócios, políticas de riscos, conflitos de interesses e remuneração
+<li>Avaliação de idoneidade de gestores e proprietários
+<li>Preparação do pedido com parceiros jurídicos licenciados
+<li>Passaporte UE após a obtenção da licença</li>
+## content_blocks_7_title_right
+Ponto-chave: o registo não é uma «licença leve», mas outro regime com limites rígidos
+## content_blocks_7_text_right
+O registo de pequeno gestor é a via de entrada mais rápida e é muitas vezes visto como uma licença simplificada. Mas tem limites cujo incumprimento altera o estatuto da empresa.
+<ul>
+<li><b>Apenas fundos não públicos.</b> Não é possível oferecer unidades de participação ao público sem licença.</li>
+<li><b>Publicidade com aviso.</b> Toda a publicidade do fundo deve indicar que o gestor atua com base num registo, sem licença, e que o supervisor não o acompanha diariamente.</li>
+<li><b>Limiares de ativos.</b> Se forem ultrapassados, o gestor tem de passar para uma licença.</li>
+<li><b>Sem passaporte.</b> A comercialização noutros países da UE rege-se pelas regras de cada país.</li>
+<li><b>Apenas gestão de fundos.</b> Gestão de carteiras individuais, receção de ordens e consultoria exigem licença de empresa de investimento.</li>
+<li><b>As obrigações mantêm-se.</b> O registo não isenta de AML, verificação de sanções, informação aos investidores e reporte.</li>
+</ul>
+<b>Conclusão prática:</b> o regime escolhe-se para uma estratégia de 3–5 anos, não para a próxima ronda. Desenhamos a estrutura para que, ao crescer, possa passar para uma licença sem refazer o fundo.
+## content_blocks_8_title_left
+Quando não é precisa licença e quando não basta
+## content_blocks_8_text_left
+<ul>
+<li><b>Investimento de fundos próprios.</b> Uma holding que investe o dinheiro dos seus proprietários não é um fundo. Saiba mais sobre a <a href="{L:2189}">estrutura de holding</a>.</li>
+<li><b>Operação conjunta de vários parceiros.</b> Nem todo o coinvestimento é um fundo. Sem política de investimento, captação de capital junto de investidores e gestão no seu interesse, o regime de fundos pode não se aplicar; é preciso verificar.</li>
+<li><b>Plataforma de crowdfunding.</b> É uma licença própria da UE de prestador de serviços de financiamento colaborativo.</li>
+<li><b>Criptoativos.</b> A gestão de carteiras de criptoativos e os serviços relacionados regem-se pelo MiCA; veja a <a href="{L:2188}">licença CASP</a>.</li>
+<li><b>Investidores não profissionais.</b> Oferecer o fundo ao grande público exige licença e requisitos adicionais de informação.</li>
+</ul>
+## content_blocks_9_title_right
+Outros serviços que prestamos
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:2183}">Licenças financeiras na Estónia</a>: panorama dos regimes</li>
+<li><a href="{L:4984}">Licença de mutuante e intermediário de crédito</a></li>
+<li><a href="{L:2188}">Licença CASP ao abrigo do MiCA</a>: criptoativos</li>
+<li><a href="{L:2189}">Estrutura de holding</a>: SPV e holdings de fundos</li>
+<li><a href="{L:2348}">Substância económica na Estónia</a></li>
+<li><a href="{L:4529}">Empresa para uma startup</a>: o lado da participada</li>
+<li><a href="{L:2344}">Contabilidade mensal</a>: contabilidade do fundo e da gestora</li>
+</ul>
+Um fundo é a gestora, o próprio fundo e as operações através de SPV. Quando o mesmo prestador trata da estrutura societária, da contabilidade e da parte regulatória, o reporte ao supervisor, aos investidores e às Finanças bate certo.
+## content_blocks_10_content
+<h2><b>Três regimes: registo, licença de gestor e licença de empresa de investimento</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Parâmetro</b></td>
+<td><b>Pequeno gestor registado</b></td>
+<td><b>Gestor licenciado (AIFM)</b></td>
+<td><b>Empresa de investimento</b></td>
+</tr>
+<tr>
+<td>O que faz</td>
+<td>Gere fundos alternativos não públicos</td>
+<td>Gere fundos alternativos ou públicos</td>
+<td>Presta serviços de investimento a clientes: carteiras, ordens, consultoria</td>
+</tr>
+<tr>
+<td>Capital</td>
+<td>Normalmente a partir de 25 000 €</td>
+<td>Normalmente a partir de 125 000 € mais fundos próprios</td>
+<td>75 000 € / 150 000 € / 750 000 € segundo o IFR</td>
+</tr>
+<tr>
+<td>Forma</td>
+<td>Normalmente OÜ</td>
+<td>AS ou SE</td>
+<td>AS</td>
+</tr>
+<tr>
+<td>Supervisão</td>
+<td>Relatórios ao supervisor</td>
+<td>Supervisão completa</td>
+<td>Supervisão completa</td>
+</tr>
+<tr>
+<td>Depositário</td>
+<td>Normalmente não</td>
+<td>Obrigatório</td>
+<td>Proteção dos ativos dos clientes</td>
+</tr>
+<tr>
+<td>Passaporte UE</td>
+<td>Não</td>
+<td>Sim, para investidores profissionais</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Prazo de lançamento</td>
+<td>O mais rápido</td>
+<td>Meses</td>
+<td>Meses</td>
+</tr>
+<tr>
+<td>Cliente típico</td>
+<td>Fundo de capital de risco, club deal, family office</td>
+<td>Gestor em crescimento, fundo para o mercado da UE</td>
+<td>Corretor, gestor de carteiras, consultor</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Como tornar-se gestor de fundos na Estónia: na prática</b></h2>
+<h3><b>Registo de pequeno gestor</b></h3>
+Um gestor cujos ativos sob gestão não excedam os limiares fixados pode registar a atividade junto da Autoridade de Supervisão Financeira em vez de obter licença. Os limiares são: até 100 milhões € incluindo ativos alavancados, ou até 500 milhões € se os fundos não usarem alavancagem nem derem aos investidores direito de resgate durante cinco anos. A sociedade gestora é normalmente constituída com um capital mínimo de 25 000 € realizado em dinheiro. O supervisor recebe relatórios regulares, mas não exerce supervisão diária.
+<h3><b>Pequeno gestor licenciado e AIFM completo</b></h3>
+Um gestor abaixo dos limiares pode optar por uma licença de pequeno gestor: aumenta a confiança dos investidores, mas não dá passaporte UE completo. Um AIFM completo é constituído como AS ou SE, com capital normalmente a partir de 125 000 € mais fundos próprios, nomeia um depositário e, após notificação, pode comercializar fundos junto de investidores profissionais em toda a UE.
+<h3><b>Formas do fundo</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Forma</b></td>
+<td><b>Particularidade</b></td>
+</tr>
+<tr>
+<td>Fundo contratual</td>
+<td>O património do fundo está separado da gestora; sem personalidade jurídica</td>
+</tr>
+<tr>
+<td>Fundo sob a forma de AS</td>
+<td>Sociedade autónoma com investidores como acionistas</td>
+</tr>
+<tr>
+<td>Sociedade em comandita</td>
+<td>Comum em fundos de capital de risco e privados</td>
+</tr>
+<tr>
+<td>SPV sob a forma de OÜ</td>
+<td>Para operações individuais sob o fundo</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Empresa de investimento</b></h3>
+Se gere carteiras de clientes, recebe e transmite ordens, executa operações, presta consultoria de investimento ou guarda instrumentos financeiros, precisa de uma licença de empresa de investimento ao abrigo da MiFID II. O capital segundo o IFR depende dos serviços: 75 000 € para consultoria e receção de ordens sem guarda de fundos de clientes, 150 000 € para serviços com fundos de clientes, 750 000 € para negociação por conta própria e tomada firme. A licença dá passaporte UE.
+<h3><b>Processo junto da Autoridade de Supervisão Financeira</b></h3>
+O pedido inclui o plano de negócios, políticas de gestão de riscos, conflitos de interesses e remuneração, dados sobre gestores e proprietários, procedimentos AML e comprovativo do capital. O supervisor avalia a idoneidade dos gestores e pode pedir documentos adicionais. A decisão é tomada após a receção do dossier completo, e a preparação costuma demorar mais do que a análise.
+<h3><b>Tributação do fundo</b></h3>
+No modelo estónio, o imposto sobre o rendimento das sociedades só é pago na distribuição, pelo que reinvestir os rendimentos dentro do fundo ou de uma SPV não gera imposto. As consequências fiscais para os investidores dependem da sua residência e da forma do fundo; são verificadas ao desenhar a estrutura. Veja <a href="{L:844}">imposto sobre as sociedades na Estónia 2026</a>.
+## content_blocks_11_faq_items_0_question
+É possível gerir um fundo na Estónia sem licença?
+## content_blocks_11_faq_items_0_answer
+Sim, como pequeno gestor registado: para fundos alternativos não públicos dentro dos limiares de ativos sob gestão.
+## content_blocks_11_faq_items_1_question
+Que capital precisa um pequeno gestor?
+## content_blocks_11_faq_items_1_answer
+Normalmente pelo menos 25 000 €, realizados em dinheiro na constituição.
+## content_blocks_11_faq_items_2_question
+Quais são os limiares do pequeno gestor?
+## content_blocks_11_faq_items_2_answer
+Até 100 milhões € em ativos incluindo alavancagem, ou até 500 milhões € sem alavancagem e sem direito de resgate durante cinco anos.
+## content_blocks_11_faq_items_3_question
+É preciso depositário?
+## content_blocks_11_faq_items_3_answer
+Para os fundos de pequeno gestor, normalmente não. Para um AIFM completo, sim.
+## content_blocks_11_faq_items_4_question
+É possível comercializar o fundo junto de investidores de outros países da UE?
+## content_blocks_11_faq_items_4_answer
+Um AIFM completo pode, com passaporte e após notificação. Um pequeno gestor tem de verificar as regras de cada país.
+## content_blocks_11_faq_items_5_question
+Qual a diferença entre um gestor de fundos e uma empresa de investimento?
+## content_blocks_11_faq_items_5_answer
+O gestor gere um fundo. A empresa de investimento presta serviços a clientes individuais: gestão de carteiras, receção de ordens, consultoria.
+## content_blocks_11_faq_items_6_question
+Que capital precisa uma empresa de investimento?
+## content_blocks_11_faq_items_6_answer
+Segundo o IFR, 75 000 €, 150 000 € ou 750 000 € consoante os serviços.
+## content_blocks_11_faq_items_7_question
+É possível gerir um fundo de criptoativos?
+## content_blocks_11_faq_items_7_answer
+A estrutura do fundo e os serviços com criptoativos são avaliados separadamente, tendo em conta o MiCA.
+## content_blocks_11_faq_items_8_question
+Quem pode investir no fundo de um pequeno gestor?
+## content_blocks_11_faq_items_8_answer
+O fundo não é público: a base de investidores e as regras de comercialização devem ser verificadas para a estratégia concreta.
+## content_blocks_12_final_cta_title
+Descreva a estratégia do fundo e escolhemos o regime e a estrutura
+## content_blocks_12_final_cta_text
+Indique os ativos, os investidores, o volume previsto e os países de comercialização. Num dia útil diremos se basta um registo ou se é precisa licença, que estrutura de fundo se adequa e quanto custará o lançamento.

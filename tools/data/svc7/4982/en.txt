@@ -1,0 +1,256 @@
+## _title
+Changing the Name of an Estonian Company
+## _slug
+company-name-change-estonia
+## rank_math_title
+Company Name Change in Estonia: OÜ Registration %currentyear%
+## rank_math_description
+Company name change in Estonia for an OÜ: name and trademark checks, shareholder resolution, amended articles and Business Register entry in 1–2 days.
+## rank_math_focus_keyword
+Company name change in Estonia
+## _step_desc
+Send us your name options and we will check free of charge whether they are available in the register.
+## content_blocks_0_content
+The name of an Estonian company (ärinimi) is recorded in the articles of association and the Commercial Register. You can change it at any time: the registry code, VAT number, contracts and company history stay the same; only the name changes. Companies do this when rebranding, after a sale, when entering a new market, or when the old name gets in the way, for example because it matches someone else's trademark.
+
+The registrar checks the new name: it must be clearly distinguishable from other company names, must not be misleading and must indicate the legal form. But the register check does not protect against the main risk, a conflict with a trademark. A name accepted by the register can still infringe someone else's brand rights.
+<blockquote>We check the new name against the register and trademark databases, prepare the resolution to amend the articles, file the application and help update the company details everywhere they are used.</blockquote>
+## content_blocks_3_content
+<h3><b>Key facts</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Topic</b></td>
+<td><b>Practical explanation</b></td>
+</tr>
+<tr>
+<td>Where the name is recorded</td>
+<td>In the articles of association and the Commercial Register</td>
+</tr>
+<tr>
+<td>How it changes</td>
+<td>Shareholder resolution amending the articles + application to the register</td>
+</tr>
+<tr>
+<td>Name requirements</td>
+<td>Clearly distinguishable, not misleading, indicates the legal form: "osaühing" or "OÜ"</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Latin letters</td>
+</tr>
+<tr>
+<td>Check</td>
+<td>Name search in the e-Business Register before filing</td>
+</tr>
+<tr>
+<td>Trademark</td>
+<td>The register does not check for trademark conflicts; that is the applicant's job</td>
+</tr>
+<tr>
+<td>State fee</td>
+<td>Amending the articles of an OÜ: usually €25</td>
+</tr>
+<tr>
+<td>What does not change</td>
+<td>Registry code, VAT number, contracts, bank accounts, history</td>
+</tr>
+<tr>
+<td>What to update afterwards</td>
+<td>Bank, payment services, invoices, website, contracts, marketplaces</td>
+</tr>
+<tr>
+<td>Rights in e-MTA</td>
+<td>Kept: only the displayed name changes</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+How to change the company name: 4 steps
+## content_blocks_4_step_1
+Send a request. The registry code and two or three new name options, your markets and field of activity.
+## content_blocks_4_step_2
+Get a name check. We check the options against the Commercial Register and the Estonian and EU trademark databases and tell you which is safest.
+## content_blocks_4_step_3
+Sign the resolution and the articles. The shareholder resolution and the new version of the articles, signed digitally.
+## content_blocks_4_step_4
+We file and update the company details. The register entry, a list of places where the name must change, and documents for the bank and payment services.
+## content_blocks_6_tariff_title
+Service packages
+## content_blocks_6_tariff_items_0_name
+"Name Change" package
+## content_blocks_6_tariff_items_0_package_items
+<li>Name check in the Commercial Register
+<li>Shareholder resolution and new version of the articles
+<li>Filing of the application and monitoring of the entry</li>
+## content_blocks_6_tariff_items_1_name
+"Turnkey Rebranding" package (recommended)
+## content_blocks_6_tariff_items_1_package_items
+<li>Everything in the "Name Change" package
+<li>Check of the options in the Estonian and EU trademark databases
+<li>Assessment of the risk of conflict with other brands
+<li>List of company details and documents to update
+<li>Letters for the bank, payment services and counterparties</li>
+## content_blocks_6_tariff_items_2_name
+"Name + Trademark" package
+## content_blocks_6_tariff_items_2_package_items
+<li>Everything in the "Turnkey Rebranding" package
+<li>Trademark application in Estonia or the EU
+<li>Selection of classes for your goods and services
+<li>Support until the trademark is registered</li>
+## content_blocks_7_title_right
+Key insight: the registrar accepting a name does not mean you can use it
+## content_blocks_7_text_right
+The registrar checks the new name only against the Commercial Register: whether a company with the same or a similar name exists. It does not check trademarks, domains or brands abroad.
+<ul>
+<li><b>Trademark conflict.</b> If your new name matches someone else's registered trademark in the same field, the owner can demand that you stop using it, even if the register accepted the name.</li>
+<li><b>Marketplaces and payment services.</b> Amazon, Stripe and banks check that the name in the register matches the account. A mismatch after renaming is a common reason for a block.</li>
+<li><b>Invoices and VAT.</b> Invoices issued after the entry must show the new name. Old templates in the accounting software are a source of errors.</li>
+<li><b>Contracts.</b> Contracts do not need to be re-signed, but counterparties should be notified so that payments and documents go to the new name.</li>
+</ul>
+<b>Practical takeaway:</b> the new name must be checked against the register and trademarks and, after the entry, updated everywhere it is used. We cover all three steps.
+## content_blocks_8_title_left
+When a name change is not needed and when it is not enough
+## content_blocks_8_text_left
+<ul>
+<li><b>You need a new brand, not a new legal name.</b> A company can trade under a brand that differs from its registered name. Then registering the brand as a <a href="{L:4749}">trademark</a> is enough.</li>
+<li><b>The name is taken.</b> If the name already exists in the register, it will not be registered; you need another option.</li>
+<li><b>You need brand protection in the EU.</b> A company name only protects against the same name being registered in Estonia. Market protection requires a trademark.</li>
+<li><b>The owner changes.</b> The buyer of a company often chooses the new name; the renaming then follows the <a href="{L:4845}">share transfer</a>.</li>
+<li><b>The company holds a licence.</b> Licensed companies may need to agree a name change with the regulator.</li>
+</ul>
+## content_blocks_9_title_right
+Other services we provide
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4749}">Trademarks and patents</a>: protecting the new name as a brand</li>
+<li><a href="{L:4981}">Amending the articles</a>: the name is recorded in the articles</li>
+<li><a href="{L:4845}">Sale and transfer of shares</a></li>
+<li><a href="{L:4844}">Change of board member</a></li>
+<li><a href="{L:2149}">Company registration in Estonia</a>: if it is easier to open a new company for the brand</li>
+<li><a href="{L:2156}">VAT number registration</a>: the VAT number stays the same after a name change</li>
+<li><a href="{L:2344}">Monthly accounting</a></li>
+</ul>
+A company name is a register entry, a brand and the details on every invoice. When the renaming, the trademark and the accounting are handled by one provider, the new name appears everywhere at once.
+## content_blocks_10_content
+<h2><b>Company name, brand and trademark are three different things</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>What</b></td>
+<td><b>Where it is recorded</b></td>
+<td><b>What it protects</b></td>
+<td><b>Who checks</b></td>
+</tr>
+<tr>
+<td>Company name (ärinimi)</td>
+<td>Articles and the Commercial Register</td>
+<td>Another Estonian company cannot register under the same or a similar name</td>
+<td>The registrar, against the register only</td>
+</tr>
+<tr>
+<td>Brand</td>
+<td>Website, packaging, advertising</td>
+<td>Nothing until registered</td>
+<td>Nobody</td>
+</tr>
+<tr>
+<td>Trademark</td>
+<td>Patendiamet or EUIPO register</td>
+<td>Exclusive right to the sign for specific goods and services</td>
+<td>The office and owners of earlier marks</td>
+</tr>
+</tbody>
+</table>
+A company name may match the brand or differ from it. But only a trademark gives you the right to stop others from using your sign.
+<h2><b>How to change the name of an Estonian OÜ: in practice</b></h2>
+<h3><b>Step-by-step process</b></h3>
+<ol>
+<li><b>Choosing and checking the name.</b> A search in the e-Business Register and the Estonian and EU trademark databases.</li>
+<li><b>Shareholder resolution.</b> On changing the name and approving the new version of the articles.</li>
+<li><b>Application to the register.</b> Filed by a board member via the e-Business Register.</li>
+<li><b>Entry.</b> Usually 1–2 business days; state fee of about €25.</li>
+<li><b>Updating company details.</b> Bank, payment services, accounting software, website, contracts, marketplaces.</li>
+</ol>
+<h3><b>Name requirements</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Requirement</b></td>
+<td><b>What it means</b></td>
+</tr>
+<tr>
+<td>Distinctiveness</td>
+<td>The name must be clearly distinguishable from other names in the register</td>
+</tr>
+<tr>
+<td>Legal form</td>
+<td>Contains "osaühing" or the abbreviation "OÜ"</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Latin letters; numbers and some symbols are allowed</td>
+</tr>
+<tr>
+<td>Accuracy</td>
+<td>The name must not mislead about the field of activity or status</td>
+</tr>
+<tr>
+<td>Protected words</td>
+<td>Certain words, for example those related to banking or insurance, are allowed only for licensed companies</td>
+</tr>
+</tbody>
+</table>
+<h3><b>What changes and what does not</b></h3>
+The registry code, VAT number, bank accounts, contracts, licences and company history stay the same. Only the name changes: automatically in all state registers, and with banks, payment services and counterparties after you notify them.
+<h3><b>Checklist after renaming</b></h3>
+<ul>
+<li>Bank and payment services: Wise, Revolut, Stripe, PayPal</li>
+<li>Invoice templates and accounting software</li>
+<li>Website, terms of use, privacy policy</li>
+<li>Marketplaces and advertising accounts</li>
+<li>Contracts with key customers and suppliers: notification</li>
+<li>Domain names and e-mail signatures</li>
+</ul>
+<h3><b>Company name and trademark</b></h3>
+If the new name becomes a brand, register it as a trademark in Estonia or the EU. Registering a company gives no exclusive right to the name outside the Commercial Register. Read more on the <a href="{L:4749}">trademarks and patents</a> page.
+## content_blocks_11_faq_items_0_question
+How do I change the name of an Estonian OÜ?
+## content_blocks_11_faq_items_0_answer
+The shareholders adopt a resolution amending the articles and a board member files an application in the e-Business Register. The name changes from the entry.
+## content_blocks_11_faq_items_1_question
+How much does a company name change cost?
+## content_blocks_11_faq_items_1_answer
+The state fee for amending the articles of an OÜ is usually €25. Add the name check and document preparation.
+## content_blocks_11_faq_items_2_question
+Do the registry code or VAT number change?
+## content_blocks_11_faq_items_2_answer
+No. Only the name changes.
+## content_blocks_11_faq_items_3_question
+How do I check whether a name is available?
+## content_blocks_11_faq_items_3_answer
+With a search in the e-Business Register. To be safe, also check the Estonian and EU trademark databases.
+## content_blocks_11_faq_items_4_question
+Can a company use the same name as someone else's brand?
+## content_blocks_11_faq_items_4_answer
+The register may accept such a name if no similar company is registered. But if the brand is protected by a trademark, its owner can demand that you stop using it.
+## content_blocks_11_faq_items_5_question
+Do contracts need to be re-signed?
+## content_blocks_11_faq_items_5_answer
+No. Contracts remain valid, but counterparties should be notified of the new name.
+## content_blocks_11_faq_items_6_question
+Must the name include OÜ?
+## content_blocks_11_faq_items_6_answer
+Yes, the name must contain "osaühing" or the abbreviation "OÜ".
+## content_blocks_11_faq_items_7_question
+How long does a company name change take?
+## content_blocks_11_faq_items_7_answer
+Usually 1–2 business days after the application is filed.
+## content_blocks_11_faq_items_8_question
+Does the new name protect my brand?
+## content_blocks_11_faq_items_8_answer
+Only against another Estonian company registering the same name. Brand protection requires a trademark.
+## content_blocks_12_final_cta_title
+Send us your name options and we will check them in 1 day
+## content_blocks_12_final_cta_text
+Give us the registry code, two or three new name options and the markets you work in. Within a business day we will tell you which options are free in the register, whether there is a trademark conflict and what a turnkey name change costs.

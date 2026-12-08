@@ -1,0 +1,265 @@
+## _title
+Updating Beneficial Owner (UBO) Data
+## _slug
+ubo-update-estonia
+## rank_math_title
+Updating UBO Data of an Estonian Company %currentyear%
+## rank_math_description
+Updating UBO data of an Estonian company: ownership chart, indirect stakes, filing in the e-Business Register and resolving discrepancies with banks.
+## rank_math_focus_keyword
+Updating UBO data
+## _step_desc
+If your bank has reported a discrepancy in your UBO data, send us its letter and we will assess free of charge what needs fixing.
+## content_blocks_0_content
+Every Estonian company must disclose its ultimate beneficial owners (tegelikud kasusaajad) in the Commercial Register: the natural persons who ultimately own or control the company. For a company with a single individual owner this is a formality. For a company with a holding, a trust, several layers of ownership or a nominee shareholder, it is easy to get wrong.
+
+The obligation does not end at registration. If a beneficial owner changes, the management board must update the data within 30 days. Once a year the data is confirmed together with the annual report. And banks and other obliged entities compare the register data with their own and report discrepancies, after which questions come from both the bank and the registrar.
+<blockquote>We identify the beneficial owners from the actual ownership and control structure, calculate indirect stakes, file the data in the e-Business Register and resolve discrepancies with banks and the register.</blockquote>
+## content_blocks_3_content
+<h3><b>Key facts</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Topic</b></td>
+<td><b>Practical explanation</b></td>
+</tr>
+<tr>
+<td>Who is a beneficial owner</td>
+<td>A natural person who directly or indirectly owns or controls the company</td>
+</tr>
+<tr>
+<td>Ownership threshold</td>
+<td>As a rule, more than 25% of shares or votes, directly or through other companies</td>
+</tr>
+<tr>
+<td>Control by other means</td>
+<td>Right to appoint the board, decisive influence, agreements, trust</td>
+</tr>
+<tr>
+<td>If there is no beneficial owner</td>
+<td>Senior management, i.e. the board members, are listed</td>
+</tr>
+<tr>
+<td>Who files the data</td>
+<td>A board member via the e-Business Register; anyone else through a notary</td>
+</tr>
+<tr>
+<td>Deadline after a change</td>
+<td>30 days from when the board learned of the change</td>
+</tr>
+<tr>
+<td>Every year</td>
+<td>Confirmation of the data together with the annual report</td>
+</tr>
+<tr>
+<td>Liability</td>
+<td>Failure to file or false data: fine of up to €32,000</td>
+</tr>
+<tr>
+<td>Discrepancies</td>
+<td>Banks and other obliged entities report discrepancies; the registrar checks them</td>
+</tr>
+<tr>
+<td>Access to the data</td>
+<td>The rules on public access to UBO data changed in 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+How to update UBO data: 4 steps
+## content_blocks_4_step_1
+Send a request. The registry code and the ownership chart: every company and person in the chain, control agreements and trusts, if any.
+## content_blocks_4_step_2
+Get the calculation. We identify the beneficial owners by ownership and control, calculate indirect stakes and check whether the current register data matches reality.
+## content_blocks_4_step_3
+Sign the filing. A board member signs the e-Business Register filing digitally; if the board is not in the system, it goes through a notary.
+## content_blocks_4_step_4
+We file the data and resolve discrepancies. Register update, reply to the bank or registrar, and a reminder about the annual confirmation.
+## content_blocks_6_tariff_title
+Service packages
+## content_blocks_6_tariff_items_0_name
+"UBO Update" package
+## content_blocks_6_tariff_items_0_package_items
+<li>Check of the current register data
+<li>Filing of the updated data in the e-Business Register
+<li>Confirmation of the entry</li>
+## content_blocks_6_tariff_items_1_name
+"Complex Structure" package (recommended)
+## content_blocks_6_tariff_items_1_package_items
+<li>Everything in the "UBO Update" package
+<li>Ownership chart and calculation of indirect stakes
+<li>Analysis of control by other means: agreements, rights to appoint the board
+<li>Trusts, foundations and other complex ownership structures
+<li>Documents evidencing the structure for the bank</li>
+## content_blocks_6_tariff_items_2_name
+"Discrepancies and Reviews" package
+## content_blocks_6_tariff_items_2_package_items
+<li>Analysis of a discrepancy report from the bank or registrar
+<li>Correction of the register data
+<li>Reply to the bank, payment service or registrar
+<li>Restoring confirmations for past years where annual reports were not filed</li>
+## content_blocks_7_title_right
+Key insight: UBO problems start at the bank, not in the register
+## content_blocks_7_text_right
+The register accepts whatever data the board files. Others check it, and you will most likely learn about an error from someone other than the registrar.
+<ul>
+<li><b>Banks and payment services compare data.</b> During a customer review the bank compares the register data with its own. If they do not match, the bank reports a discrepancy to the register and asks the company for an explanation, sometimes restricting transactions.</li>
+<li><b>Changes within 30 days.</b> You transferred a stake, set up a holding or changed a control agreement: the clock is running. Many companies only learn of this duty at the next annual report.</li>
+<li><b>Annual confirmation.</b> The data is confirmed together with the annual report. An unfiled report also means unconfirmed UBO data.</li>
+<li><b>Holding abroad.</b> If the shareholder is a foreign company, you list the people behind it, not the company itself. Listing the holding instead of individuals is a common mistake.</li>
+</ul>
+<b>Practical takeaway:</b> your UBO data must match what the bank sees. We build the ownership chart the way the bank builds it and file data that withstands the review.
+## content_blocks_8_title_left
+When a UBO update is not needed and when it is not enough
+## content_blocks_8_text_left
+<ul>
+<li><b>Only the board changes.</b> If owners and control stay the same, the UBO data does not need updating, unless senior management was listed as the beneficial owner.</li>
+<li><b>The stake changes but stays on the same side of the threshold.</b> If a 40% shareholder becomes a 35% shareholder, the beneficial owner does not change, but the size of the holding should be updated.</li>
+<li><b>The beneficial owner is a Ukrainian resident.</b> Besides the Estonian register, they have CFC obligations in Ukraine. More on the page <a href="{L:4757}">for Ukrainian entrepreneurs</a>.</li>
+<li><b>The company is being sold.</b> The UBO update is part of the deal; see <a href="{L:4845}">share transfer</a>.</li>
+<li><b>The structure is complex and changes often.</b> A one-off filing is not enough; you need regular checks with every change in the group.</li>
+</ul>
+## content_blocks_9_title_right
+Other services we provide
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4845}">Sale and transfer of shares</a>: the main reason for a UBO update</li>
+<li><a href="{L:4846}">Capital increase and share issue</a>: a new shareholder comes in</li>
+<li><a href="{L:4847}">Capital reduction</a>: a shareholder exits</li>
+<li><a href="{L:4844}">Change of board member</a></li>
+<li><a href="{L:2189}">Holding structure</a></li>
+<li><a href="{L:1372}">Annual report</a>: the annual confirmation</li>
+<li><a href="{L:1620}">How to open a bank account for an Estonian company</a></li>
+</ul>
+Beneficial ownership data changes together with shares, capital and the group structure. When one provider handles all these changes, the UBO data is updated in the same transaction, not six months later after a letter from the bank.
+## content_blocks_10_content
+<h2><b>Who counts as a beneficial owner: direct and indirect ownership</b></h2>
+A beneficial owner is always a natural person. If a company holds the shares, follow the chain up to the people and multiply the stakes at each level.
+<table>
+<tbody>
+<tr>
+<td><b>Structure</b></td>
+<td><b>How to calculate</b></td>
+<td><b>Result</b></td>
+</tr>
+<tr>
+<td>Ivan owns 100% of the OÜ directly</td>
+<td>Direct stake</td>
+<td>Ivan is a beneficial owner</td>
+</tr>
+<tr>
+<td>Ivan owns 60% of a holding, the holding owns 100% of the OÜ</td>
+<td>60% × 100% = 60%</td>
+<td>Ivan is a beneficial owner</td>
+</tr>
+<tr>
+<td>Anna owns 70% of company B, company B owns 30% of OÜ A</td>
+<td>70% × 30% = 21%</td>
+<td>On its own, Anna's stake is below the threshold</td>
+</tr>
+<tr>
+<td>Anna also owns 10% of OÜ A directly</td>
+<td>21% + 10% = 31%</td>
+<td>Anna is a beneficial owner</td>
+</tr>
+<tr>
+<td>Nobody has more than 25% or control</td>
+<td>—</td>
+<td>Board members are listed as senior management</td>
+</tr>
+</tbody>
+</table>
+Besides shares, control by other means counts: the right to appoint the majority of the board, decisive influence under an agreement, a role in a trust. A nominee shareholder is not a beneficial owner; the beneficial owner is the person on whose behalf the nominee acts.
+## content_blocks_11_content
+<h2><b>How to update beneficial owner data of an Estonian company: in practice</b></h2>
+<h3><b>When the data must be updated</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Event</b></td>
+<td><b>Is a UBO update needed</b></td>
+</tr>
+<tr>
+<td>Transfer of a stake to a new shareholder</td>
+<td>Yes, if the set of persons with more than 25% or control changes</td>
+</tr>
+<tr>
+<td>An investor comes in through a capital increase</td>
+<td>Yes, if the distribution of stakes or control changes</td>
+</tr>
+<tr>
+<td>A holding is set up above the OÜ</td>
+<td>Yes: the beneficial owners are the same, but the form of ownership changes</td>
+</tr>
+<tr>
+<td>A shareholder exits</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Change of board member</td>
+<td>Only if senior management was listed as the beneficial owner</td>
+</tr>
+<tr>
+<td>Change of a beneficial owner's name or citizenship</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Nothing has changed</td>
+<td>Confirmation once a year with the annual report</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Filing procedure</b></h3>
+<ol>
+<li>Ownership and control chart up to the natural persons.</li>
+<li>Calculation of direct and indirect stakes.</li>
+<li>Identification of the beneficial owners and the form of control.</li>
+<li>Filing of the data by a board member via the e-Business Register, or through a notary if someone else files.</li>
+<li>Check that the data is displayed correctly.</li>
+</ol>
+<h3><b>Deadlines and liability</b></h3>
+Changes are filed within 30 days from when the board became aware of them. If the data is unchanged, its accuracy is confirmed once a year together with the annual report. Failure to provide beneficial owner data, or providing false data, carries a fine of up to €32,000.
+<h3><b>Discrepancies</b></h3>
+When banks, payment institutions and other obliged entities find that the register data does not match their own, they report a discrepancy. The registrar reviews the report and asks the company for clarification. Meanwhile, the bank may request documents and restrict transactions. That is why it is faster to correct the data before the bank's review than after.
+<h3><b>Access to beneficial owner data</b></h3>
+After the EU Court of Justice ruling on public UBO registers, Estonia has been reviewing who can see UBO data and how. The access rules changed in 2026, and some changes were postponed. This does not affect the company's duty to file and update the data.
+## content_blocks_12_faq_items_0_question
+Who is an ultimate beneficial owner?
+## content_blocks_12_faq_items_0_answer
+A natural person who directly or indirectly owns more than 25% of the company's shares or votes or controls it by other means.
+## content_blocks_12_faq_items_1_question
+What if the company has no beneficial owner with more than 25%?
+## content_blocks_12_faq_items_1_answer
+Senior management is listed, usually the board members.
+## content_blocks_12_faq_items_2_question
+What is the deadline for updating the data?
+## content_blocks_12_faq_items_2_answer
+30 days from when the board became aware of the change.
+## content_blocks_12_faq_items_3_question
+Must the data be confirmed if nothing has changed?
+## content_blocks_12_faq_items_3_answer
+Yes, once a year together with the annual report.
+## content_blocks_12_faq_items_4_question
+Who files the data?
+## content_blocks_12_faq_items_4_answer
+A board member via the e-Business Register. Anyone else only through a notary.
+## content_blocks_12_faq_items_5_question
+What is the fine for not filing the data?
+## content_blocks_12_faq_items_5_answer
+Up to €32,000 for failing to provide data or providing false data.
+## content_blocks_12_faq_items_6_question
+Should a foreign holding company be listed?
+## content_blocks_12_faq_items_6_answer
+No. You list the natural persons behind the holding.
+## content_blocks_12_faq_items_7_question
+The bank has reported a discrepancy in our UBO data. What should we do?
+## content_blocks_12_faq_items_7_answer
+Check the register data, correct it if necessary and reply to the bank with documents on the ownership structure.
+## content_blocks_12_faq_items_8_question
+Does UBO data change when a board member changes?
+## content_blocks_12_faq_items_8_answer
+Usually not, only if senior management was listed as the beneficial owner.
+## content_blocks_13_final_cta_title
+Send us your ownership chart and we will check your UBO data in 1 day
+## content_blocks_13_final_cta_text
+Give us the registry code and every shareholder up the chain, companies and people. Within a business day we will tell you who must be listed as a beneficial owner, whether the register data matches reality and what the update costs.

@@ -1,0 +1,278 @@
+## _title
+Licencia de prestamista e intermediario de crédito en Estonia
+## _slug
+licencia-de-prestamista-estonia
+## rank_math_title
+Licencia de prestamista en Estonia: requisitos %currentyear%
+## rank_math_description
+Licencia de prestamista en Estonia para crédito al consumo e intermediarios: análisis del perímetro, plan de negocio, políticas y trámite ante el supervisor.
+## rank_math_focus_keyword
+Licencia de prestamista en Estonia
+## _step_desc
+Si no está seguro de si su producto requiere licencia (por ejemplo, pago a plazos en una tienda online), describa el modelo y evaluaremos gratis el perímetro.
+## content_blocks_0_content
+En Estonia, conceder crédito a consumidores, pagos a plazos con coste o crédito con pago aplazado solo es posible con una licencia de la Autoridad de Supervisión Financiera (Finantsinspektsioon). Sin ella, esta actividad es un negocio sin licencia con todas sus consecuencias, y los tribunales lo confirman incluso para volúmenes pequeños. La misma lógica se aplica a los intermediarios de crédito que, a cambio de una remuneración, buscan crédito para un consumidor o celebran contratos en nombre de un prestamista.
+
+El mercado es estrecho y exigente. En 2025 la Autoridad de Supervisión Financiera concedió una nueva licencia de prestamista y una de intermediario de crédito. La autoridad evalúa el plan de negocio, las fuentes de financiación, la dirección y los propietarios, y los procesos de evaluación de solvencia y protección del consumidor. Desde el 20 de noviembre de 2026 se aplican las normas de la nueva directiva de la UE sobre crédito al consumo, que amplían la regulación a los pagos a plazos, los préstamos pequeños y los intermediarios.
+<blockquote>Evaluamos si necesita una licencia de prestamista, de intermediario o ninguna, adaptamos la empresa a los requisitos del supervisor, preparamos la solicitud y la documentación, y le acompañamos en el procedimiento y en el trabajo tras obtener la licencia.</blockquote>
+## content_blocks_3_content
+<h3><b>Datos clave</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Tema</b></td>
+<td><b>Explicación práctica</b></td>
+</tr>
+<tr>
+<td>Regulador</td>
+<td>Autoridad de Supervisión Financiera (Finantsinspektsioon)</td>
+</tr>
+<tr>
+<td>Ley</td>
+<td>Ley de prestamistas e intermediarios de crédito (KAVS) y Ley de obligaciones (VÕS)</td>
+</tr>
+<tr>
+<td>Quién necesita licencia de prestamista</td>
+<td>Quien concede de forma profesional crédito a consumidores, pago aplazado con coste o financiación similar</td>
+</tr>
+<tr>
+<td>Quién necesita licencia de intermediario</td>
+<td>Quien, a cambio de remuneración, ofrece crédito a un consumidor o celebra contratos en nombre de un prestamista</td>
+</tr>
+<tr>
+<td>Tasa de tramitación</td>
+<td>1000 €; 500 € por una licencia adicional</td>
+</tr>
+<tr>
+<td>Presentación</td>
+<td>A través del portal de la Autoridad de Supervisión Financiera (desde el 18 de marzo de 2026), en estonio; documentos en inglés previo acuerdo</td>
+</tr>
+<tr>
+<td>Vigencia</td>
+<td>Indefinida</td>
+</tr>
+<tr>
+<td>Ubicación</td>
+<td>Registro y sede central en Estonia</td>
+</tr>
+<tr>
+<td>Crédito hipotecario</td>
+<td>Estatus independiente de prestamista o intermediario hipotecario</td>
+</tr>
+<tr>
+<td>Nueva directiva</td>
+<td>Las normas de la Directiva (UE) 2023/2225 se aplican desde el 20 de noviembre de 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Cómo obtener una licencia de prestamista: 4 pasos
+## content_blocks_4_step_1
+Describa el modelo. Qué créditos, a quién, con qué plazos e importes, de dónde sale la financiación, online u offline, solo Estonia u otros países de la UE.
+## content_blocks_4_step_2
+Reciba el análisis del perímetro. Determinamos si necesita licencia de prestamista, de intermediario o estatus hipotecario, o si el modelo puede funcionar sin licencia, por ejemplo a través de un socio autorizado.
+## content_blocks_4_step_3
+Prepare la empresa y el expediente. Estructura y capital, dirección y personal en Estonia, plan de negocio, normas de evaluación de solvencia, AML, contratos e información al consumidor.
+## content_blocks_4_step_4
+Presente la solicitud y complete el procedimiento. Presentación por el portal del supervisor, respuestas a requerimientos, evaluación de directivos y propietarios y, después, inicio de la actividad bajo supervisión.
+## content_blocks_6_tariff_title
+Paquetes de servicios
+## content_blocks_6_tariff_items_0_name
+Paquete «Análisis del perímetro»
+## content_blocks_6_tariff_items_0_package_items
+<li>Análisis del producto: crédito, pago aplazado, plazos, intermediación
+<li>Dictamen escrito sobre si hace falta licencia y cuál
+<li>Alternativas: alianza con un prestamista autorizado, actuación como intermediario vinculado
+<li>Estimación del presupuesto y los plazos del proyecto de licencia</li>
+## content_blocks_6_tariff_items_1_name
+Paquete «Licencia llave en mano» (recomendado)
+## content_blocks_6_tariff_items_1_package_items
+<li>Todo lo del paquete «Análisis del perímetro»
+<li>Constitución o preparación de la empresa en Estonia, sede central
+<li>Plan de negocio, modelo financiero, fuentes de financiación
+<li>Políticas: evaluación de solvencia, riesgos, AML, reclamaciones, protección de datos
+<li>Cuestionarios de idoneidad de directivos y propietarios
+<li>Presentación de la solicitud y respuestas a los requerimientos del supervisor
+<li>Trabajamos junto con socios jurídicos autorizados</li>
+## content_blocks_6_tariff_items_2_name
+Paquete «Acompañamiento tras la licencia»
+## content_blocks_6_tariff_items_2_package_items
+<li>Contabilidad e informes para la Autoridad de Supervisión Financiera
+<li>Actualización de las políticas a la nueva directiva de crédito al consumo
+<li>Cambios en la dirección y los propietarios con notificación al supervisor
+<li>Domicilio legal, oficina y sustancia económica en Estonia</li>
+## content_blocks_7_title_right
+Clave: una licencia no es un documento, sino una empresa de crédito en funcionamiento
+## content_blocks_7_text_right
+La Autoridad de Supervisión Financiera concede muy pocas licencias de prestamista al año. Las denegaciones y los retrasos suelen deberse a las mismas causas.
+<ul>
+<li><b>Sin presencia real.</b> El registro y la sede central deben estar en Estonia, y la dirección debe gestionar la empresa de verdad. Un domicilio legal no basta.</li>
+<li><b>Procesos de solvencia débiles.</b> El supervisor examina cómo comprueba la empresa los ingresos y obligaciones del prestatario. Los tribunales resuelven con regularidad litigios por incumplir el principio de préstamo responsable.</li>
+<li><b>Coste excesivo del crédito.</b> El derecho estonio limita el coste del crédito al consumo en relación con el tipo medio del mercado. Un producto basado en intereses y penalizaciones altos genera dudas ya en la fase de solicitud.</li>
+<li><b>Financiación opaca.</b> De dónde sale el dinero para prestar, quiénes son los propietarios y de dónde procede su capital es una de las preguntas principales de la revisión.</li>
+<li><b>Directivos sin experiencia.</b> Los miembros del consejo pasan una evaluación de idoneidad: experiencia profesional y reputación intachable.</li>
+</ul>
+<b>Conclusión práctica:</b> la solicitud describe una empresa que ya está lista para operar. Empezamos por el modelo y los procesos, y los documentos se redactan a partir de ellos.
+## content_blocks_8_title_left
+Cuándo no hace falta licencia y cuándo no basta
+## content_blocks_8_text_left
+<ul>
+<li><b>Crédito solo a empresas.</b> La licencia de prestamista de la KAVS se refiere al crédito al consumo. Financiar empresas no suele requerir esta licencia, pero se mantienen los requisitos AML.</li>
+<li><b>Trabaja a través de un socio autorizado.</b> Una tienda online puede ofrecer el pago a plazos de un prestamista autorizado sin convertirse en prestamista; hay que revisar el papel y la remuneración.</li>
+<li><b>Necesita captar depósitos.</b> Solo una entidad de crédito puede captar depósitos del público; eso es una licencia bancaria, no de prestamista.</li>
+<li><b>Necesita servicios de pago.</b> Conceder préstamos y ofrecer cuentas de pago son licencias distintas. Para pagos: <a href="{L:2349}">licencia EMI o de entidad de pago</a>.</li>
+<li><b>Actividad en otros países de la UE.</b> Una licencia estonia de prestamista no da un «pasaporte» automático como la bancaria; operar en otros países exige analizar sus normas por separado.</li>
+</ul>
+## content_blocks_9_title_right
+Otros servicios que prestamos
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:2183}">Licencias financieras en Estonia</a>: panorama de todos los regímenes</li>
+<li><a href="{L:2349}">Licencia EMI</a>: servicios de pago y dinero electrónico</li>
+<li><a href="{L:4985}">Gestor de fondos y empresa de inversión</a></li>
+<li><a href="{L:2348}">Sustancia económica en Estonia</a>: oficina, dirección, personal</li>
+<li><a href="{L:2189}">Estructura holding</a>: titularidad de una empresa autorizada</li>
+<li><a href="{L:2344}">Contabilidad mensual</a> e <a href="{L:4699}">informes intermedios</a></li>
+<li><a href="{L:4844}">Cambios en la empresa</a>: cambio de consejo y propietarios con notificación al supervisor</li>
+</ul>
+Una empresa autorizada es a la vez la licencia, las personas, la oficina y los informes. Cuando la parte societaria, la contabilidad y la solicitud se gestionan juntas, el supervisor ve un cuadro coherente y no un conjunto de documentos.
+## content_blocks_10_content
+<h2><b>Prestamista, intermediario o ninguno</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Modelo</b></td>
+<td><b>Estatus</b></td>
+<td><b>Licencia del supervisor</b></td>
+</tr>
+<tr>
+<td>La empresa presta a consumidores con fondos propios</td>
+<td>Prestamista</td>
+<td>Sí</td>
+</tr>
+<tr>
+<td>Una tienda online ofrece pago a plazos con coste en nombre propio</td>
+<td>Prestamista</td>
+<td>Por regla general, sí</td>
+</tr>
+<tr>
+<td>Una plataforma compara créditos y cobra de los prestamistas</td>
+<td>Intermediario de crédito</td>
+<td>Por regla general, sí</td>
+</tr>
+<tr>
+<td>La empresa celebra contratos de crédito en nombre de un prestamista</td>
+<td>Intermediario de crédito</td>
+<td>Sí</td>
+</tr>
+<tr>
+<td>Crédito hipotecario o su intermediación</td>
+<td>Prestamista o intermediario hipotecario</td>
+<td>Sí, estatus propio</td>
+</tr>
+<tr>
+<td>Préstamos solo a empresas</td>
+<td>No es crédito al consumo</td>
+<td>Normalmente no, pero hace falta revisión AML</td>
+</tr>
+<tr>
+<td>Pago a plazos sin intereses ni coste</td>
+<td>Depende de las condiciones</td>
+<td>Requiere un análisis aparte</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Cómo obtener una licencia de prestamista en Estonia: en la práctica</b></h2>
+<h3><b>Proceso paso a paso</b></h3>
+<ol>
+<li><b>Calificación del producto.</b> Crédito, pago aplazado, plazos, intermediación, hipoteca.</li>
+<li><b>Estructura.</b> Empresa en Estonia, sede central, dirección, personal, propietarios y origen del capital.</li>
+<li><b>Plan de negocio.</b> Productos, clientes, canales, financiación, previsión a varios años.</li>
+<li><b>Políticas y procesos.</b> Evaluación de solvencia, gestión de riesgos, AML, reclamaciones, información al consumidor, recobro.</li>
+<li><b>Evaluación de directivos.</b> Cuestionarios de idoneidad para miembros del consejo y personas clave.</li>
+<li><b>Presentación de la solicitud.</b> A través del portal del supervisor, en estonio; tasa de 1000 €.</li>
+<li><b>Procedimiento.</b> Requerimientos del supervisor, aclaraciones, decisión.</li>
+</ol>
+<h3><b>Qué incluye la solicitud</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Documento</b></td>
+<td><b>Qué demuestra</b></td>
+</tr>
+<tr>
+<td>Documentos constitutivos y datos del capital</td>
+<td>Quién es propietario de la empresa y con qué responde</td>
+</tr>
+<tr>
+<td>Plan de negocio</td>
+<td>Modelo, clientes, financiación, previsión</td>
+</tr>
+<tr>
+<td>Dirección de la sede central</td>
+<td>Que la dirección está en Estonia</td>
+</tr>
+<tr>
+<td>Datos de los directivos</td>
+<td>Experiencia y reputación de los miembros del consejo</td>
+</tr>
+<tr>
+<td>Datos de los propietarios significativos</td>
+<td>Transparencia de la propiedad y origen de los fondos</td>
+</tr>
+<tr>
+<td>Normas internas</td>
+<td>Solvencia, riesgos, AML, reclamaciones</td>
+</tr>
+<tr>
+<td>Justificante del pago de la tasa</td>
+<td>1000 €</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Plazos</b></h3>
+La Autoridad de Supervisión Financiera decide tras recibir el expediente completo; en la práctica, con la preparación, el proyecto dura varios meses. Cada requerimiento del supervisor alarga el procedimiento, así que la calidad del primer expediente influye directamente en el plazo.
+<h3><b>La nueva directiva de crédito al consumo</b></h3>
+Desde el 20 de noviembre de 2026 se aplican en la UE las normas de la Directiva (UE) 2023/2225. Moderniza las reglas de información, evaluación de solvencia y publicidad, abarca nuevas formas de crédito como los pagos a plazos y los préstamos pequeños, e introduce requisitos para los intermediarios. Estonia ya había extendido antes la regulación a los préstamos de menos de 200 €. Para los nuevos prestamistas, esto significa redactar las políticas desde el principio según las nuevas normas.
+<h3><b>Tras obtener la licencia</b></h3>
+El prestamista está bajo supervisión continua: informes al supervisor, notificaciones de cambios en la dirección y los propietarios, control interno y cumplimiento de las normas de préstamo responsable. Los costes de cumplimiento tras la licencia suelen superar los de la propia preparación.
+## content_blocks_11_faq_items_0_question
+¿Quién necesita una licencia de prestamista en Estonia?
+## content_blocks_11_faq_items_0_answer
+Las empresas que conceden de forma profesional crédito a consumidores, pago aplazado con coste o financiación similar.
+## content_blocks_11_faq_items_1_question
+¿Necesita licencia un intermediario de crédito?
+## content_blocks_11_faq_items_1_answer
+Sí, si la empresa, a cambio de remuneración, ofrece crédito a un consumidor o celebra contratos en nombre de un prestamista.
+## content_blocks_11_faq_items_2_question
+¿Cuánto cuesta la tramitación de la solicitud?
+## content_blocks_11_faq_items_2_answer
+La tasa del supervisor es de 1000 €, o 500 € por una licencia adicional. A ello se suman los costes de preparación, capital y oficina.
+## content_blocks_11_faq_items_3_question
+¿Cuánto se tarda en obtener la licencia?
+## content_blocks_11_faq_items_3_answer
+Varios meses, contando la preparación y los requerimientos del supervisor. El plazo depende de la calidad del primer expediente.
+## content_blocks_11_faq_items_4_question
+¿Puede obtener licencia una empresa con el consejo en el extranjero?
+## content_blocks_11_faq_items_4_answer
+La sede central debe estar en Estonia y la dirección debe gestionar la empresa realmente desde aquí. Un domicilio legal no basta.
+## content_blocks_11_faq_items_5_question
+¿Hace falta licencia para prestar a empresas?
+## content_blocks_11_faq_items_5_answer
+La licencia de prestamista de la KAVS se refiere al crédito al consumo. La financiación empresarial no suele requerirla, pero hay que revisar el modelo y los requisitos AML.
+## content_blocks_11_faq_items_6_question
+¿Qué cambia desde el 20 de noviembre de 2026?
+## content_blocks_11_faq_items_6_answer
+Se aplican las normas de la nueva directiva de la UE sobre crédito al consumo: nuevas reglas de información, evaluación de solvencia, publicidad e intermediación.
+## content_blocks_11_faq_items_7_question
+¿Es válida la licencia estonia en otros países de la UE?
+## content_blocks_11_faq_items_7_answer
+No automáticamente. Operar en otros países exige analizar sus normas.
+## content_blocks_11_faq_items_8_question
+¿Se puede comprar una empresa con licencia de prestamista?
+## content_blocks_11_faq_items_8_answer
+El cambio de propietarios de una empresa autorizada exige que el supervisor evalúe a los nuevos propietarios. No se puede comprar la licencia al margen de esa revisión.
+## content_blocks_12_final_cta_title
+Describa su producto de crédito y evaluaremos si necesita licencia
+## content_blocks_12_final_cta_text
+Indique qué créditos ofrece, a quién y cómo se financian. En un día hábil le diremos qué estatus necesita, si es realista y con qué plazos y presupuesto debe contar.

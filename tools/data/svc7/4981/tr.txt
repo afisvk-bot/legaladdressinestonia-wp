@@ -1,0 +1,243 @@
+## _title
+Estonya şirketinde esas sözleşme değişikliği
+## _slug
+estonya-esas-sozlesme-degisikligi
+## rank_math_title
+Estonya OÜ'da esas sözleşme değişikliği %currentyear%
+## rank_math_description
+Estonya OÜ'da esas sözleşme değişikliği: ortaklar kurulu kararı, yeni metin, e-Business Register başvurusu ve tescil; yapınıza uygun hükümlerle.
+## rank_math_focus_keyword
+esas sözleşme değişikliği
+## _step_desc
+Sicil kodunu gönderin, esas sözleşmenizin şirketin bugünkü yapısına hâlâ uyup uymadığını ücretsiz kontrol edelim.
+## content_blocks_0_content
+E-mukimlerin şirketlerinin çoğu, e-Business Register'daki standart esas sözleşmeyle kuruldu. Tek kurucu için iyidir, ancak sonradan gelenler için tasarlanmamıştır: ikinci ortak, yatırımcı, opsiyonlar, pay satışları, sermaye artışı. İş değiştikçe «varsayılan» esas sözleşme engel olmaya ya da daha kötüsü, korumamaya başlar.
+
+İşlemin kendisi basittir: ortaklar kurulu kararı, yeni esas sözleşme metni, sicile başvuru ve harç. Esas sözleşme tescilden itibaren yürürlüğe girer. Zorluk içeriktedir: tam olarak hangi hükümlere ihtiyacınız var, hangileri oybirliği gerektirir ve esas sözleşmeyi her seferinde değiştirmemek için neyin ortaklık sözleşmesine konulması daha iyidir.
+<blockquote>Mevcut esas sözleşmenizi inceler, hedefinize uygun değişiklikler önerir, ortaklar kurulu kararını ve yeni metni hazırlar, e-Business Register'a başvurur ve tescili takip ederiz.</blockquote>
+## content_blocks_3_content
+<h3><b>Temel bilgiler</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Konu</b></td>
+<td><b>Pratik açıklama</b></td>
+</tr>
+<tr>
+<td>Kim karar verir</td>
+<td>Ortaklar, esas sözleşme daha fazlasını gerektirmiyorsa temsil edilen oyların en az 2/3'üyle</td>
+</tr>
+<tr>
+<td>Oybirliği</td>
+<td>Bazı değişiklikler için gerekir, örneğin pay devrinde noter şeklinin dışlanması</td>
+</tr>
+<tr>
+<td>Ne verilir</td>
+<td>Ortaklar kurulu kararı, yeni esas sözleşmenin tam metni, yönetim kurulu üyesinin başvurusu</td>
+</tr>
+<tr>
+<td>Yürürlük</td>
+<td>Ticaret Sicilindeki tescilden itibaren</td>
+</tr>
+<tr>
+<td>Harç</td>
+<td>Genellikle 25 €</td>
+</tr>
+<tr>
+<td>Tescil süresi</td>
+<td>Genellikle 1–2 iş günü</td>
+</tr>
+<tr>
+<td>Noter</td>
+<td>Kural olarak gerekmez: imzalar dijitaldir</td>
+</tr>
+<tr>
+<td>Standart esas sözleşme</td>
+<td>Her zaman şirkete özel bir esas sözleşmeyle değiştirilebilir</td>
+</tr>
+<tr>
+<td>Ortaklık sözleşmesi</td>
+<td>İç kurallar burada belirlenebilir; esas sözleşme değişikliği ve harç gerekmez</td>
+</tr>
+<tr>
+<td>Her zaman esas sözleşme gerektiren değişiklikler</td>
+<td>Ticaret unvanı, belirtilen aralık dışındaki sermaye, pay sınıfları</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Esas sözleşme nasıl değiştirilir: 4 adım
+## content_blocks_4_step_1
+Talep gönderin. Sicil kodu ve neyin değişmesi gerektiği: sermaye, unvan, yönetim kurulu, ortak hakları, pay devri kuralları.
+## content_blocks_4_step_2
+Taslağı alın. Mevcut esas sözleşmeyi inceler, ifadeler önerir ve neyin esas sözleşmeye, neyin ortaklık sözleşmesine konulacağını söyleriz.
+## content_blocks_4_step_3
+Kararı ve esas sözleşmeyi imzalayın. Ortaklar yazılı karar almayı kabul ederse dijital imzayla, toplantısız.
+## content_blocks_4_step_4
+Başvuruyu veririz. Yönetim kurulu üyesi imzalar, tescili takip eder ve gerekirse sicil memuruna yanıt veririz.
+## content_blocks_6_tariff_title
+Hizmet paketleri
+## content_blocks_6_tariff_items_0_name
+«Tekil değişiklik» paketi
+## content_blocks_6_tariff_items_0_package_items
+<li>Mevcut esas sözleşmenin incelenmesi
+<li>Ortaklar kurulu kararı ve yeni metin
+<li>Başvurunun verilmesi ve tescilin takibi</li>
+## content_blocks_6_tariff_items_1_name
+«Şirkete özel esas sözleşme» paketi (önerilen)
+## content_blocks_6_tariff_items_1_package_items
+<li>«Tekil değişiklik» paketindeki her şey
+<li>Pay devri ve önalım hakkı hükümleri
+<li>Yönetim kurulunun atanması, görev süresi, temsil
+<li>Koşullar sağlanıyorsa pay devrinde noter şeklinin dışlanması
+<li>Ortaklık sözleşmesi için öneriler</li>
+## content_blocks_6_tariff_items_2_name
+«Yatırımcıya hazır esas sözleşme» paketi
+## content_blocks_6_tariff_items_2_package_items
+<li>«Şirkete özel esas sözleşme» paketindeki her şey
+<li>Farklı oy ve kâr haklarına sahip pay sınıfları
+<li>Denetim kurulu ve yatırımcı hakları
+<li>Sulandırmaya karşı koruma, devir kısıtlamaları
+<li>Sermaye artırımı ve UBO verileriyle uyum</li>
+## content_blocks_7_title_right
+Asıl mesele: standart esas sözleşme tek ortak olduğu sürece işler
+## content_blocks_7_text_right
+e-Business Register'ın standart esas sözleşmesi asgari düzeydedir: ortaklar arası anlaşmazlığa karşı koruma, çıkış kuralları, yatırımcı için araçlar yoktur. Tek ortak varken bunun önemi yoktur. Sorunlar şu durumlarda başlar:
+<ul>
+<li><b>İkinci ortak geliyor.</b> Önalım hakkı ve devre onay hükümleri olmadan ortak, payını dışarıdan birine satabilir.</li>
+<li><b>Yatırımcı geliyor.</b> Pay sınıflarına, denetim kuruluna, sulandırmaya karşı korumaya ihtiyacı vardır; standart esas sözleşmede bunların hiçbiri yoktur.</li>
+<li><b>Ortaklar ayrılıyor.</b> Çıkış kuralları olmadan anlaşmazlık yalnızca müzakereyle veya mahkemede çözülür.</li>
+<li><b>Payların hızlı devri gerekiyor.</b> Noter şekli dışlanmadan her işlem noterden geçer.</li>
+</ul>
+Yine de her şey esas sözleşmeye girmemelidir. İç kurallar (karar alma, bütçe, ortakların yükümlülükleri) ortaklık sözleşmesinde daha iyi durur: kamuya açık değildir ve sicil ve harç olmadan değişir.
+
+<b>Pratik sonuç:</b> ortak yapısı her değiştiğinde esas sözleşmeyi gözden geçirin. Neyin esas sözleşmeye, neyin ortaklık sözleşmesine gireceğini biz öneririz.
+## content_blocks_8_title_left
+Esas sözleşme değişikliği ne zaman gerekmez, ne zaman yetmez
+## content_blocks_8_text_left
+<ul>
+<li><b>Değişen bilgiler esas sözleşmede yok.</b> Adres, e-posta, irtibat kişisi ve faaliyet alanı yeni esas sözleşme olmadan sicile başvuruyla değiştirilir.</li>
+<li><b>Yalnızca yönetim kurulu üyesi değişiyor.</b> Üye sayısı ve yetkileri değişmiyorsa <a href="{L:4844}">yönetim kurulu üyesi değişikliği</a> yeterlidir.</li>
+<li><b>Sermaye bir aralık içinde değişiyor.</b> Esas sözleşme asgari ve azami sermaye belirliyorsa yeni esas sözleşme gerekmez.</li>
+<li><b>Ortakların kendi aralarında anlaşmalara ihtiyacı var.</b> Esas sözleşme ortaklık sözleşmesinin yerini tutmaz: bilgi alma hakları, yükümlülükler, çıkış ve rekabet yasağı genellikle orada düzenlenir.</li>
+<li><b>Sahip değişiyor.</b> Esas sözleşme değişikliği pay devretmez; bunun için <a href="{L:4845}">pay devri</a> gerekir.</li>
+</ul>
+## content_blocks_9_title_right
+Sunduğumuz diğer hizmetler
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4982}">Unvan değişikliği</a>: her zaman esas sözleşme değişikliğiyle</li>
+<li><a href="{L:4846}">Sermaye artırımı ve ihraç</a></li>
+<li><a href="{L:4847}">Sermaye azaltımı</a></li>
+<li><a href="{L:4845}">Pay satışı ve devri</a>: noter şeklinin dışlanması</li>
+<li><a href="{L:4844}">Yönetim kurulu üyesi değişikliği</a></li>
+<li><a href="{L:4983}">UBO verilerinin güncellenmesi</a></li>
+<li><a href="{L:4529}">Startup için şirket</a>: yatırımcıya hazır esas sözleşme</li>
+<li><a href="{L:2341}">Hukuki hizmetler</a>: ortaklık sözleşmesi</li>
+</ul>
+Esas sözleşme, şirketteki diğer tüm değişikliklerin temelidir. Onu, pay ve sermaye işlemlerini yürüten aynı sağlayıcı hazırladığında metni her işlem için yeniden yazmak gerekmez.
+## content_blocks_10_content
+<h2><b>OÜ esas sözleşmesinde genellikle neler değiştirilir</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Değişiklik</b></td>
+<td><b>Neden</b></td>
+<td><b>Özellik</b></td>
+</tr>
+<tr>
+<td>Sermaye tutarı</td>
+<td>Sermaye artırımı veya azaltımı</td>
+<td>Esas sözleşme bir aralık belirliyorsa, aralık içindeki değişiklik yeni esas sözleşme gerektirmez</td>
+</tr>
+<tr>
+<td>Unvan</td>
+<td>Yeniden markalaşma, bir markayla çakışma</td>
+<td>Unvan ayırt edicilik açısından kontrol edilir</td>
+</tr>
+<tr>
+<td>Yönetim kurulu</td>
+<td>Üye sayısı, görev süresi, müşterek temsil</td>
+<td>e-MTA ve bankadaki yetkileri etkiler</td>
+</tr>
+<tr>
+<td>Denetim kurulu</td>
+<td>Yatırımcının yönetim kurulu üzerindeki kontrolü</td>
+<td>Denetim kurulu yönetim kurulunu atar ve görevden alır</td>
+</tr>
+<tr>
+<td>Pay sınıfları</td>
+<td>Farklı oy ve kâr hakları</td>
+<td>Yatırım işlemlerinin temeli</td>
+</tr>
+<tr>
+<td>Pay devri</td>
+<td>Önalım hakkı, ortakların onayı</td>
+<td>Dışarıdan kişilerin girişine karşı korur</td>
+</tr>
+<tr>
+<td>Noter şeklinin dışlanması</td>
+<td>e-Business Register üzerinden pay devri</td>
+<td>Oybirliğiyle; sermaye 10.000 €'dan itibaren, tamamen ödenmiş</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Estonya OÜ'sunun esas sözleşmesi nasıl değiştirilir: uygulama</b></h2>
+<h3><b>Adım adım süreç</b></h3>
+<ol>
+<li><b>Mevcut esas sözleşmenin incelenmesi.</b> Neler var, neler eksik, hangi değişiklikler nitelikli çoğunluk veya oybirliği gerektirir.</li>
+<li><b>Yeni metnin taslağı.</b> Sicile değişiklik listesi değil, esas sözleşmenin tam metni verilir.</li>
+<li><b>Ortaklar kurulu kararı.</b> Toplantıda veya toplantısız yazılı olarak alınır; dijital imzayla imzalanır.</li>
+<li><b>Sicile başvuru.</b> Yönetim kurulu üyesi e-Business Register üzerinden verir; dijital imza yoksa noter aracılığıyla.</li>
+<li><b>Tescil.</b> Genellikle 1–2 iş günü; esas sözleşme tescilden itibaren yürürlüğe girer.</li>
+</ol>
+<h3><b>Esas sözleşme değişikliği için çoğunluk</b></h3>
+Genel kural olarak OÜ esas sözleşmesinin değiştirilmesi kararı, esas sözleşme daha fazlasını gerektirmiyorsa toplantıda temsil edilen oyların en az üçte ikisiyle alınır. Bazı değişiklikler tüm ortakların ya da hakları etkilenen ortakların onayını gerektirir; örneğin pay devrinde noter şeklinin dışlanması.
+<h3><b>Toplantısız karar</b></h3>
+Ortakların hepsi kabul ederse karar, toplantıya çağrı yapılmadan yazılı olarak alınabilir. Ortakları farklı ülkelerde olan şirketler için standart yol budur: karar bir günde dijital imzayla imzalanır.
+<h3><b>Standart ve şirkete özel esas sözleşme</b></h3>
+Hızlandırılmış usulle kurulan şirketler standart esas sözleşme kullanır. Her zaman şirkete özel bir esas sözleşmeyle değiştirilebilir; birden fazla ortak varsa, pay işlemleri planlanıyorsa veya yatırımcı geliyorsa bu gereklidir.
+<h3><b>Esas sözleşmeye konulması gerekmeyenler</b></h3>
+İç işleyiş (bütçeler, görev dağılımı, operasyonel karar kuralları) ortaklık sözleşmesinde veya iç yönetmeliklerde daha iyi düzenlenir. Böylece esas sözleşme her küçük düzeltmede değişmez ve harç yeniden ödenmez.
+<h3><b>Esas sözleşme değişikliğinden sonra</b></h3>
+Değişiklik yönetim kurulunu, kontrolü veya sermayeyi etkiliyorsa ilgili verileri kontrol edin: e-MTA yetkileri, bankadaki imza yetkilileri, UBO verileri. Unvan değişikliği, tüm belgelerde ve faturalarda şirket bilgilerinin güncellenmesini gerektirir.
+## content_blocks_11_faq_items_0_question
+Estonya OÜ'sunun esas sözleşmesi nasıl değiştirilir?
+## content_blocks_11_faq_items_0_answer
+Ortaklar karar alır ve yeni metni onaylar, yönetim kurulu üyesi e-Business Register'a başvurur. Esas sözleşme tescilden itibaren yürürlüğe girer.
+## content_blocks_11_faq_items_1_question
+Esas sözleşme değişikliği ne kadar tutar?
+## content_blocks_11_faq_items_1_answer
+Harç genellikle 25 €'dur. Buna yeni metnin hazırlanması eklenir.
+## content_blocks_11_faq_items_2_question
+Esas sözleşme değişikliği için kaç oy gerekir?
+## content_blocks_11_faq_items_2_answer
+Esas sözleşme daha fazlasını gerektirmiyorsa temsil edilen oyların en az üçte ikisi. Bazı değişiklikler oybirliği gerektirir.
+## content_blocks_11_faq_items_3_question
+Esas sözleşme değişikliği için noter gerekir mi?
+## content_blocks_11_faq_items_3_answer
+Kural olarak hayır: karar ve başvuru dijital imzayla imzalanır.
+## content_blocks_11_faq_items_4_question
+Standart esas sözleşme şirkete özel olanla değiştirilebilir mi?
+## content_blocks_11_faq_items_4_answer
+Evet, her zaman, aynı esas sözleşme değişikliği usulüyle.
+## content_blocks_11_faq_items_5_question
+Adres değişince esas sözleşmeyi değiştirmek gerekir mi?
+## content_blocks_11_faq_items_5_answer
+Hayır. Adres, e-posta ve irtibat kişisi yeni esas sözleşme olmadan sicile başvuruyla değiştirilir.
+## content_blocks_11_faq_items_6_question
+Yeni esas sözleşme ne zaman yürürlüğe girer?
+## content_blocks_11_faq_items_6_answer
+Ortaklar kurulu kararının tarihinden değil, Ticaret Sicilindeki tescilden itibaren.
+## content_blocks_11_faq_items_7_question
+Hangisi daha iyi: esas sözleşme mi, ortaklık sözleşmesi mi?
+## content_blocks_11_faq_items_7_answer
+Esas sözleşme, kamuya açık ve herkes için bağlayıcı olması gerekenler içindir. Ortaklık sözleşmesi ise açıklanması gerekmeyen iç anlaşmalar içindir.
+## content_blocks_11_faq_items_8_question
+Paylar notersiz nasıl devredilir?
+## content_blocks_11_faq_items_8_answer
+Tamamen ödenmiş en az 10.000 € sermayeyle, oybirliği kararıyla esas sözleşmeye noter şeklinin dışlandığını ekleyerek.
+## content_blocks_12_final_cta_title
+Sicil kodunu gönderin, esas sözleşmenizi ücretsiz kontrol edelim
+## content_blocks_12_final_cta_text
+Neyi ve neden değiştirmek istediğinizi belirtin. Bir iş günü içinde hangi değişikliklerin gerektiğini, hangi çoğunluğun aranacağını ve sicil başvurusuyla birlikte yeni metnin maliyetini söyleriz.

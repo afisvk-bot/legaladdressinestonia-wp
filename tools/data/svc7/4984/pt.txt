@@ -1,0 +1,278 @@
+## _title
+Licença de mutuante e intermediário de crédito na Estónia
+## _slug
+licenca-de-credito-estonia
+## rank_math_title
+Licença de crédito na Estónia: mutuantes e mediadores %currentyear%
+## rank_math_description
+Licença de crédito na Estónia para crédito ao consumo e intermediários: análise do perímetro, plano de negócios, políticas e processo junto do supervisor.
+## rank_math_focus_keyword
+Licença de crédito na Estónia
+## _step_desc
+Se não tem a certeza de que o seu produto exige licença (por exemplo, pagamento em prestações numa loja online), descreva o modelo e avaliamos gratuitamente o perímetro.
+## content_blocks_0_content
+Na Estónia, conceder crédito a consumidores, prestações com custo ou crédito com pagamento diferido só é possível com uma licença da Autoridade de Supervisão Financeira (Finantsinspektsioon). Sem ela, essa atividade é exercício sem licença com todas as consequências, e os tribunais confirmam-no mesmo para volumes pequenos. A mesma lógica aplica-se aos intermediários de crédito que, mediante remuneração, encontram crédito para um consumidor ou celebram contratos em nome de um mutuante.
+
+O mercado é estreito e exigente. Em 2025 a Autoridade de Supervisão Financeira concedeu uma nova licença de mutuante e uma de intermediário de crédito. A autoridade avalia o plano de negócios, as fontes de financiamento, a gestão e os proprietários, e os processos de avaliação de solvabilidade e de proteção do consumidor. A partir de 20 de novembro de 2026 aplicam-se as regras da nova diretiva da UE sobre crédito ao consumo, que alargam a regulação às prestações, aos pequenos empréstimos e aos intermediários.
+<blockquote>Avaliamos se precisa de licença de mutuante, de intermediário ou de nenhuma, estruturamos a empresa segundo os requisitos do supervisor, preparamos o pedido e os documentos e acompanhamos o processo e o trabalho após a obtenção da licença.</blockquote>
+## content_blocks_3_content
+<h3><b>Factos essenciais</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Tema</b></td>
+<td><b>Explicação prática</b></td>
+</tr>
+<tr>
+<td>Regulador</td>
+<td>Autoridade de Supervisão Financeira (Finantsinspektsioon)</td>
+</tr>
+<tr>
+<td>Lei</td>
+<td>Lei dos mutuantes e intermediários de crédito (KAVS) e Lei das obrigações (VÕS)</td>
+</tr>
+<tr>
+<td>Quem precisa de licença de mutuante</td>
+<td>Quem concede profissionalmente crédito a consumidores, pagamento diferido com custo ou financiamento semelhante</td>
+</tr>
+<tr>
+<td>Quem precisa de licença de intermediário</td>
+<td>Quem, mediante remuneração, oferece crédito a um consumidor ou celebra contratos em nome de um mutuante</td>
+</tr>
+<tr>
+<td>Taxa de apreciação</td>
+<td>1000 €; 500 € por licença adicional</td>
+</tr>
+<tr>
+<td>Apresentação</td>
+<td>Pelo portal da Autoridade de Supervisão Financeira (desde 18 de março de 2026), em estónio; documentos em inglês mediante acordo</td>
+</tr>
+<tr>
+<td>Validade</td>
+<td>Ilimitada</td>
+</tr>
+<tr>
+<td>Localização</td>
+<td>Registo e sede na Estónia</td>
+</tr>
+<tr>
+<td>Crédito hipotecário</td>
+<td>Estatuto próprio de mutuante ou intermediário hipotecário</td>
+</tr>
+<tr>
+<td>Nova diretiva</td>
+<td>As regras da Diretiva (UE) 2023/2225 aplicam-se a partir de 20 de novembro de 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Como obter uma licença de crédito: 4 passos
+## content_blocks_4_step_1
+Descreva o modelo. Que créditos, a quem, com que prazos e montantes, de onde vem o financiamento, online ou offline, só a Estónia ou outros países da UE.
+## content_blocks_4_step_2
+Receba a análise do perímetro. Determinamos se precisa de licença de mutuante, de intermediário ou estatuto hipotecário, ou se o modelo pode funcionar sem licença, por exemplo através de um parceiro licenciado.
+## content_blocks_4_step_3
+Prepare a empresa e o dossier. Estrutura e capital, gestão e pessoal na Estónia, plano de negócios, regras de avaliação de solvabilidade, AML, contratos e informação ao consumidor.
+## content_blocks_4_step_4
+Apresente o pedido e conclua o processo. Submissão pelo portal do supervisor, respostas a pedidos de informação, avaliação de gestores e proprietários e, depois, arranque sob supervisão.
+## content_blocks_6_tariff_title
+Pacotes de serviços
+## content_blocks_6_tariff_items_0_name
+Pacote «Análise do perímetro»
+## content_blocks_6_tariff_items_0_package_items
+<li>Análise do produto: crédito, pagamento diferido, prestações, intermediação
+<li>Parecer escrito sobre se é necessária licença e qual
+<li>Alternativas: parceria com um mutuante licenciado, atuação como intermediário vinculado
+<li>Estimativa do orçamento e dos prazos do projeto de licença</li>
+## content_blocks_6_tariff_items_1_name
+Pacote «Licença chave na mão» (recomendado)
+## content_blocks_6_tariff_items_1_package_items
+<li>Tudo o que inclui o pacote «Análise do perímetro»
+<li>Constituição ou preparação da empresa na Estónia, sede
+<li>Plano de negócios, modelo financeiro, fontes de financiamento
+<li>Políticas: avaliação de solvabilidade, riscos, AML, reclamações, proteção de dados
+<li>Questionários de idoneidade de gestores e proprietários
+<li>Apresentação do pedido e respostas aos pedidos do supervisor
+<li>Trabalhamos com parceiros jurídicos licenciados</li>
+## content_blocks_6_tariff_items_2_name
+Pacote «Acompanhamento após a licença»
+## content_blocks_6_tariff_items_2_package_items
+<li>Contabilidade e reporte à Autoridade de Supervisão Financeira
+<li>Atualização das políticas para a nova diretiva de crédito ao consumo
+<li>Alterações na gestão e nos proprietários com notificação ao supervisor
+<li>Morada legal, escritório e substância económica na Estónia</li>
+## content_blocks_7_title_right
+Ponto-chave: uma licença não é um documento, mas uma empresa de crédito em funcionamento
+## content_blocks_7_text_right
+A Autoridade de Supervisão Financeira concede muito poucas licenças de mutuante por ano. As recusas e os atrasos devem-se normalmente às mesmas razões.
+<ul>
+<li><b>Sem presença real.</b> O registo e a sede devem estar na Estónia, e a gestão deve dirigir de facto a empresa. Uma morada legal não basta.</li>
+<li><b>Processos de solvabilidade fracos.</b> O supervisor analisa como a empresa verifica os rendimentos e as obrigações do mutuário. Os tribunais apreciam regularmente litígios por violação do princípio do crédito responsável.</li>
+<li><b>Custo do crédito excessivo.</b> O direito estónio limita o custo do crédito ao consumo face à taxa média de mercado. Um produto assente em juros e penalizações elevados levanta dúvidas logo na fase do pedido.</li>
+<li><b>Financiamento opaco.</b> De onde vem o dinheiro para emprestar, quem são os proprietários e de onde vem o seu capital é uma das principais questões da análise.</li>
+<li><b>Gestores sem experiência.</b> Os membros da administração passam por uma avaliação de idoneidade: experiência profissional e reputação irrepreensível.</li>
+</ul>
+<b>Conclusão prática:</b> o pedido descreve uma empresa já pronta a operar. Começamos pelo modelo e pelos processos, e os documentos são redigidos a partir deles.
+## content_blocks_8_title_left
+Quando não é precisa licença e quando não basta
+## content_blocks_8_text_left
+<ul>
+<li><b>Crédito só a empresas.</b> A licença de mutuante da KAVS diz respeito ao crédito ao consumo. Financiar empresas normalmente não exige esta licença, mas mantêm-se os requisitos AML.</li>
+<li><b>Trabalha através de um parceiro licenciado.</b> Uma loja online pode oferecer prestações de um mutuante licenciado sem se tornar mutuante; é preciso verificar o papel e a remuneração.</li>
+<li><b>Precisa de aceitar depósitos.</b> Só uma instituição de crédito pode captar depósitos do público; trata-se de uma licença bancária, não de mutuante.</li>
+<li><b>Precisa de serviços de pagamento.</b> Conceder empréstimos e ter contas de pagamento são licenças diferentes. Para pagamentos: <a href="{L:2349}">licença EMI ou de instituição de pagamento</a>.</li>
+<li><b>Atividade noutros países da UE.</b> Uma licença estónia de mutuante não dá um «passaporte» automático como a bancária; entrar noutros países exige analisar as suas regras.</li>
+</ul>
+## content_blocks_9_title_right
+Outros serviços que prestamos
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:2183}">Licenças financeiras na Estónia</a>: panorama de todos os regimes</li>
+<li><a href="{L:2349}">Licença EMI</a>: serviços de pagamento e moeda eletrónica</li>
+<li><a href="{L:4985}">Gestor de fundos e empresa de investimento</a></li>
+<li><a href="{L:2348}">Substância económica na Estónia</a>: escritório, gestão, pessoal</li>
+<li><a href="{L:2189}">Estrutura de holding</a>: detenção de uma empresa licenciada</li>
+<li><a href="{L:2344}">Contabilidade mensal</a> e <a href="{L:4699}">relatórios intercalares</a></li>
+<li><a href="{L:4844}">Alterações na empresa</a>: mudança de administração e proprietários com notificação ao supervisor</li>
+</ul>
+Uma empresa licenciada é, ao mesmo tempo, a licença, as pessoas, o escritório e o reporte. Quando a parte societária, a contabilidade e a preparação do pedido são tratadas em conjunto, o supervisor vê um quadro coerente e não um conjunto de documentos.
+## content_blocks_10_content
+<h2><b>Mutuante, intermediário ou nenhum dos dois</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Modelo</b></td>
+<td><b>Estatuto</b></td>
+<td><b>Licença do supervisor</b></td>
+</tr>
+<tr>
+<td>A empresa empresta a consumidores com fundos próprios</td>
+<td>Mutuante</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Uma loja online oferece prestações com custo em nome próprio</td>
+<td>Mutuante</td>
+<td>Em regra, sim</td>
+</tr>
+<tr>
+<td>Uma plataforma compara créditos e é paga pelos mutuantes</td>
+<td>Intermediário de crédito</td>
+<td>Em regra, sim</td>
+</tr>
+<tr>
+<td>A empresa celebra contratos de crédito em nome de um mutuante</td>
+<td>Intermediário de crédito</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Crédito hipotecário ou a sua intermediação</td>
+<td>Mutuante ou intermediário hipotecário</td>
+<td>Sim, estatuto próprio</td>
+</tr>
+<tr>
+<td>Empréstimos só a empresas</td>
+<td>Não é crédito ao consumo</td>
+<td>Normalmente não, mas é necessária verificação AML</td>
+</tr>
+<tr>
+<td>Prestações sem juros e sem custo</td>
+<td>Depende das condições</td>
+<td>Exige análise própria</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Como obter uma licença de crédito na Estónia: na prática</b></h2>
+<h3><b>Processo passo a passo</b></h3>
+<ol>
+<li><b>Qualificação do produto.</b> Crédito, pagamento diferido, prestações, intermediação, hipoteca.</li>
+<li><b>Estrutura.</b> Empresa na Estónia, sede, gestão, pessoal, proprietários e origem do capital.</li>
+<li><b>Plano de negócios.</b> Produtos, clientes, canais, financiamento, previsão a vários anos.</li>
+<li><b>Políticas e processos.</b> Avaliação de solvabilidade, gestão de riscos, AML, reclamações, informação ao consumidor, cobrança.</li>
+<li><b>Avaliação dos gestores.</b> Questionários de idoneidade para membros da administração e pessoas-chave.</li>
+<li><b>Apresentação do pedido.</b> Pelo portal do supervisor, em estónio; taxa de 1000 €.</li>
+<li><b>Processo.</b> Pedidos de informação do supervisor, esclarecimentos, decisão.</li>
+</ol>
+<h3><b>O que inclui o pedido</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Documento</b></td>
+<td><b>O que demonstra</b></td>
+</tr>
+<tr>
+<td>Documentos constitutivos e dados do capital</td>
+<td>Quem detém a empresa e com que responde</td>
+</tr>
+<tr>
+<td>Plano de negócios</td>
+<td>Modelo, clientes, financiamento, previsão</td>
+</tr>
+<tr>
+<td>Morada da sede</td>
+<td>Que a gestão está na Estónia</td>
+</tr>
+<tr>
+<td>Dados dos gestores</td>
+<td>Experiência e reputação dos membros da administração</td>
+</tr>
+<tr>
+<td>Dados dos principais proprietários</td>
+<td>Transparência da propriedade e origem dos fundos</td>
+</tr>
+<tr>
+<td>Regras internas</td>
+<td>Solvabilidade, riscos, AML, reclamações</td>
+</tr>
+<tr>
+<td>Comprovativo do pagamento da taxa</td>
+<td>1000 €</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Prazos</b></h3>
+A Autoridade de Supervisão Financeira decide após receber o processo completo; na prática, com a preparação, o projeto demora vários meses. Cada pedido do supervisor prolonga o processo, pelo que a qualidade do primeiro dossier influencia diretamente o prazo.
+<h3><b>A nova diretiva de crédito ao consumo</b></h3>
+A partir de 20 de novembro de 2026 aplicam-se na UE as regras da Diretiva (UE) 2023/2225. Moderniza as regras de informação, avaliação de solvabilidade e publicidade, abrange novas formas de crédito como as prestações e os pequenos empréstimos e introduz requisitos para os intermediários. A Estónia já tinha alargado a regulação aos empréstimos abaixo de 200 €. Para novos mutuantes, isto significa redigir as políticas desde o início segundo as novas regras.
+<h3><b>Após a obtenção da licença</b></h3>
+O mutuante fica sob supervisão contínua: reporte ao supervisor, notificações de alterações na gestão e nos proprietários, controlo interno e cumprimento das regras de crédito responsável. Os custos de compliance após a licença são muitas vezes superiores aos da própria preparação.
+## content_blocks_11_faq_items_0_question
+Quem precisa de licença de mutuante na Estónia?
+## content_blocks_11_faq_items_0_answer
+As empresas que concedem profissionalmente crédito a consumidores, pagamento diferido com custo ou financiamento semelhante.
+## content_blocks_11_faq_items_1_question
+Um intermediário de crédito precisa de licença?
+## content_blocks_11_faq_items_1_answer
+Sim, se a empresa, mediante remuneração, oferece crédito a um consumidor ou celebra contratos em nome de um mutuante.
+## content_blocks_11_faq_items_2_question
+Quanto custa a apreciação do pedido?
+## content_blocks_11_faq_items_2_answer
+A taxa do supervisor é de 1000 €, ou 500 € por licença adicional. A isto somam-se os custos de preparação, capital e escritório.
+## content_blocks_11_faq_items_3_question
+Quanto tempo demora a obter a licença?
+## content_blocks_11_faq_items_3_answer
+Vários meses, contando com a preparação e os pedidos do supervisor. O prazo depende da qualidade do primeiro dossier.
+## content_blocks_11_faq_items_4_question
+Uma empresa com administração no estrangeiro pode obter licença?
+## content_blocks_11_faq_items_4_answer
+A sede deve estar na Estónia e a gestão deve dirigir de facto a empresa a partir daqui. Uma morada legal não basta.
+## content_blocks_11_faq_items_5_question
+É precisa licença para emprestar a empresas?
+## content_blocks_11_faq_items_5_answer
+A licença de mutuante da KAVS diz respeito ao crédito ao consumo. O financiamento empresarial normalmente não a exige, mas é preciso verificar o modelo e os requisitos AML.
+## content_blocks_11_faq_items_6_question
+O que muda a partir de 20 de novembro de 2026?
+## content_blocks_11_faq_items_6_answer
+Aplicam-se as regras da nova diretiva da UE sobre crédito ao consumo: novas regras de informação, avaliação de solvabilidade, publicidade e intermediação.
+## content_blocks_11_faq_items_7_question
+A licença estónia é válida noutros países da UE?
+## content_blocks_11_faq_items_7_answer
+Não automaticamente. Entrar noutros países exige analisar as suas regras.
+## content_blocks_11_faq_items_8_question
+É possível comprar uma empresa com licença de mutuante?
+## content_blocks_11_faq_items_8_answer
+A mudança de proprietários de uma empresa licenciada exige a avaliação dos novos proprietários pelo supervisor. Não é possível comprar a licença à margem dessa análise.
+## content_blocks_12_final_cta_title
+Descreva o seu produto de crédito e avaliamos se precisa de licença
+## content_blocks_12_final_cta_text
+Indique que créditos oferece, a quem e como são financiados. Num dia útil diremos que estatuto precisa, se é realista e com que prazos e orçamento deve contar.

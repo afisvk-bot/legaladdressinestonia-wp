@@ -1,0 +1,278 @@
+## _title
+Creditor and Credit Intermediary Licence in Estonia
+## _slug
+creditor-licence-estonia
+## rank_math_title
+Creditor Licence in Estonia: Lenders and Intermediaries %currentyear%
+## rank_math_description
+Creditor licence in Estonia for consumer lenders and credit intermediaries: scope assessment, business plan, policies and the Finantsinspektsioon procedure.
+## rank_math_focus_keyword
+Creditor licence in Estonia
+## _step_desc
+If you are not sure whether your product requires a licence (for example, instalments in an online shop), describe the model and we will assess the scope free of charge.
+## content_blocks_0_content
+In Estonia, lending to consumers, paid instalment plans and deferred payment credit are only allowed with a licence from the Financial Supervision Authority (Finantsinspektsioon). Without one, this is unlicensed business activity with all the consequences, and courts confirm this even for small volumes. The same logic applies to credit intermediaries who, for a fee, find credit for a consumer or conclude agreements on behalf of a lender.
+
+The market is narrow and strict. In 2025 the Financial Supervision Authority issued one new creditor licence and one credit intermediary licence. The authority assesses the business plan, sources of funding, management and owners, and the processes for creditworthiness assessment and consumer protection. From 20 November 2026 the rules of the new EU Consumer Credit Directive apply, extending regulation to instalments, small loans and intermediaries.
+<blockquote>We assess whether you need a creditor licence, an intermediary licence or neither, build the company around the authority's requirements, prepare the application and documents, and support the procedure and the work after the licence is granted.</blockquote>
+## content_blocks_3_content
+<h3><b>Key facts</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Topic</b></td>
+<td><b>Practical explanation</b></td>
+</tr>
+<tr>
+<td>Regulator</td>
+<td>Financial Supervision Authority (Finantsinspektsioon)</td>
+</tr>
+<tr>
+<td>Law</td>
+<td>Creditors and Credit Intermediaries Act (KAVS) and Law of Obligations Act (VÕS)</td>
+</tr>
+<tr>
+<td>Who needs a creditor licence</td>
+<td>Those who professionally lend to consumers, grant paid deferred payment or similar financing</td>
+</tr>
+<tr>
+<td>Who needs an intermediary licence</td>
+<td>Those who, for a fee, offer credit to a consumer or conclude agreements on behalf of a lender</td>
+</tr>
+<tr>
+<td>Application fee</td>
+<td>€1,000; €500 for an additional licence</td>
+</tr>
+<tr>
+<td>Filing</td>
+<td>Via the Financial Supervision Authority portal (since 18 March 2026), in Estonian; documents in English by agreement</td>
+</tr>
+<tr>
+<td>Validity</td>
+<td>Unlimited</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Registration and head office in Estonia</td>
+</tr>
+<tr>
+<td>Mortgage lending</td>
+<td>A separate status of mortgage creditor or intermediary</td>
+</tr>
+<tr>
+<td>New directive</td>
+<td>The rules of Directive (EU) 2023/2225 apply from 20 November 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+How to obtain a creditor licence: 4 steps
+## content_blocks_4_step_1
+Describe the model. What credit, to whom, for what terms and amounts, where the funding comes from, online or offline, Estonia only or other EU countries.
+## content_blocks_4_step_2
+Get a scope assessment. We determine whether you need a creditor licence, an intermediary licence or mortgage status, or whether the model can work without a licence, for example through a licensed partner.
+## content_blocks_4_step_3
+Prepare the company and the package. Structure and capital, management and staff in Estonia, business plan, creditworthiness rules, AML, agreements and consumer information.
+## content_blocks_4_step_4
+File the application and go through the procedure. Filing via the authority's portal, replies to requests, assessment of managers and owners, then launch under supervision.
+## content_blocks_6_tariff_title
+Service packages
+## content_blocks_6_tariff_items_0_name
+"Scope Assessment" package
+## content_blocks_6_tariff_items_0_package_items
+<li>Product analysis: credit, deferred payment, instalments, intermediation
+<li>Written opinion on whether a licence is needed and which one
+<li>Alternatives: partnering with a licensed lender, working as a tied intermediary
+<li>Estimate of the budget and timeline of the licensing project</li>
+## content_blocks_6_tariff_items_1_name
+"Turnkey Licence" package (recommended)
+## content_blocks_6_tariff_items_1_package_items
+<li>Everything in the "Scope Assessment" package
+<li>Registration or preparation of the company in Estonia, head office
+<li>Business plan, financial model, sources of funding
+<li>Policies: creditworthiness assessment, risk, AML, complaints, data protection
+<li>Fit and proper questionnaires for managers and owners
+<li>Filing of the application and replies to the authority's requests
+<li>We work together with licensed legal partners</li>
+## content_blocks_6_tariff_items_2_name
+"Post-Licence Support" package
+## content_blocks_6_tariff_items_2_package_items
+<li>Accounting and reporting to the Financial Supervision Authority
+<li>Updating policies for the new Consumer Credit Directive
+<li>Changes in management and owners with notification to the authority
+<li>Legal address, office and economic substance in Estonia</li>
+## content_blocks_7_title_right
+Key insight: a licence is not a document but a working credit company
+## content_blocks_7_text_right
+The Financial Supervision Authority grants only a handful of creditor licences a year. Refusals and delays usually come down to the same reasons.
+<ul>
+<li><b>No real presence.</b> Registration and the head office must be in Estonia, and management must actually run the company. A legal address is not enough.</li>
+<li><b>Weak creditworthiness processes.</b> The authority looks at how the company checks the borrower's income and obligations. Courts regularly hear disputes over breaches of responsible lending.</li>
+<li><b>Excessive cost of credit.</b> Estonian law limits the cost of consumer credit relative to the average market rate. A product built on high interest and penalties raises questions as early as the application stage.</li>
+<li><b>Opaque funding.</b> Where the money for lending comes from, who the owners are and where their capital comes from is one of the main questions of the review.</li>
+<li><b>Inexperienced managers.</b> Board members undergo a fit and proper assessment: professional experience and an impeccable reputation.</li>
+</ul>
+<b>Practical takeaway:</b> the application describes a company that is already ready to operate. We start with the model and processes, and the documents are written around them.
+## content_blocks_8_title_left
+When a licence is not needed and when it is not enough
+## content_blocks_8_text_left
+<ul>
+<li><b>Lending to businesses only.</b> The KAVS creditor licence concerns consumer credit. Financing companies usually does not require this licence, but AML requirements remain.</li>
+<li><b>You work through a licensed partner.</b> An online shop can offer a licensed lender's instalments without becoming a lender itself; the role and the fee need to be checked.</li>
+<li><b>You need to take deposits.</b> Only a credit institution may take deposits from the public; that is a banking licence, not a creditor licence.</li>
+<li><b>You need payment services.</b> Lending and payment accounts are different licences. For payments, see the <a href="{L:2349}">EMI or payment institution licence</a>.</li>
+<li><b>Operating in other EU countries.</b> An Estonian creditor licence does not give an automatic "passport" like a banking licence; entering other countries requires a separate analysis of their rules.</li>
+</ul>
+## content_blocks_9_title_right
+Other services we provide
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:2183}">Financial licences in Estonia</a>: an overview of all regimes</li>
+<li><a href="{L:2349}">EMI licence</a>: payment services and e-money</li>
+<li><a href="{L:4985}">Fund manager and investment firm</a></li>
+<li><a href="{L:2348}">Economic substance in Estonia</a>: office, management, staff</li>
+<li><a href="{L:2189}">Holding structure</a>: owning a licensed company</li>
+<li><a href="{L:2344}">Monthly accounting</a> and <a href="{L:4699}">interim reporting</a></li>
+<li><a href="{L:4844}">Company changes</a>: changes of board and owners with notification to the authority</li>
+</ul>
+A licensed company is the licence, the people, the office and the reporting all at once. When the corporate side, the accounting and the application are handled together, the authority sees a consistent picture rather than a set of documents.
+## content_blocks_10_content
+<h2><b>Creditor, intermediary or neither</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Model</b></td>
+<td><b>Status</b></td>
+<td><b>Financial Supervision Authority licence</b></td>
+</tr>
+<tr>
+<td>The company lends to consumers from its own funds</td>
+<td>Creditor</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>An online shop offers paid instalments in its own name</td>
+<td>Creditor</td>
+<td>As a rule, yes</td>
+</tr>
+<tr>
+<td>A platform compares loans and is paid by lenders</td>
+<td>Credit intermediary</td>
+<td>As a rule, yes</td>
+</tr>
+<tr>
+<td>The company concludes credit agreements on behalf of a lender</td>
+<td>Credit intermediary</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Mortgage credit or its intermediation</td>
+<td>Mortgage creditor or intermediary</td>
+<td>Yes, a separate status</td>
+</tr>
+<tr>
+<td>Loans to companies only</td>
+<td>Not consumer credit</td>
+<td>Usually not, but an AML check is needed</td>
+</tr>
+<tr>
+<td>Interest-free instalments without a fee</td>
+<td>Depends on the terms</td>
+<td>Requires a separate analysis</td>
+</tr>
+</tbody>
+</table>
+<h2><b>How to obtain a creditor licence in Estonia: in practice</b></h2>
+<h3><b>Step-by-step process</b></h3>
+<ol>
+<li><b>Product qualification.</b> Credit, deferred payment, instalments, intermediation, mortgage.</li>
+<li><b>Structure.</b> Company in Estonia, head office, management, staff, owners and sources of capital.</li>
+<li><b>Business plan.</b> Products, customers, channels, funding, a forecast for several years.</li>
+<li><b>Policies and processes.</b> Creditworthiness assessment, risk management, AML, complaints, consumer information, debt collection.</li>
+<li><b>Assessment of managers.</b> Fit and proper questionnaires for board members and key persons.</li>
+<li><b>Filing of the application.</b> Via the Financial Supervision Authority portal, in Estonian; fee €1,000.</li>
+<li><b>Procedure.</b> Requests from the authority, clarifications, decision.</li>
+</ol>
+<h3><b>What the application includes</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Document</b></td>
+<td><b>What it shows</b></td>
+</tr>
+<tr>
+<td>Founding documents and capital details</td>
+<td>Who owns the company and what it is backed by</td>
+</tr>
+<tr>
+<td>Business plan</td>
+<td>Model, customers, funding, forecast</td>
+</tr>
+<tr>
+<td>Head office address</td>
+<td>That management is located in Estonia</td>
+</tr>
+<tr>
+<td>Information on managers</td>
+<td>Experience and reputation of the board members</td>
+</tr>
+<tr>
+<td>Information on major owners</td>
+<td>Transparency of ownership and source of funds</td>
+</tr>
+<tr>
+<td>Internal rules</td>
+<td>Creditworthiness, risk, AML, complaints</td>
+</tr>
+<tr>
+<td>Proof of payment of the fee</td>
+<td>€1,000</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Timeline</b></h3>
+The Financial Supervision Authority decides after receiving a complete set of documents; in practice, including preparation, the project takes several months. Every request from the authority extends the procedure, so the quality of the first package directly affects the timeline.
+<h3><b>The new Consumer Credit Directive</b></h3>
+From 20 November 2026 the rules of Directive (EU) 2023/2225 apply in the EU. It modernises the rules on information, creditworthiness assessment and advertising, covers new forms of credit such as instalments and small loans, and introduces requirements for intermediaries. Estonia had already extended regulation to loans under €200. For new lenders, this means writing policies for the new rules from the start.
+<h3><b>After the licence is granted</b></h3>
+A creditor is under ongoing supervision: reporting to the authority, notifications of changes in management and owners, internal control and compliance with responsible lending rules. Compliance costs after the licence is granted are often higher than the cost of preparation itself.
+## content_blocks_11_faq_items_0_question
+Who needs a creditor licence in Estonia?
+## content_blocks_11_faq_items_0_answer
+Companies that professionally lend to consumers, grant paid deferred payment or provide similar financing.
+## content_blocks_11_faq_items_1_question
+Does a credit intermediary need a licence?
+## content_blocks_11_faq_items_1_answer
+Yes, if the company, for a fee, offers credit to a consumer or concludes agreements on behalf of a lender.
+## content_blocks_11_faq_items_2_question
+How much does the application review cost?
+## content_blocks_11_faq_items_2_answer
+The Financial Supervision Authority fee is €1,000, or €500 for an additional licence. Add the costs of preparation, capital and office.
+## content_blocks_11_faq_items_3_question
+How long does it take to obtain a licence?
+## content_blocks_11_faq_items_3_answer
+Several months including preparation and the authority's requests. The timeline depends on the quality of the first document package.
+## content_blocks_11_faq_items_4_question
+Can a company with a board abroad obtain a licence?
+## content_blocks_11_faq_items_4_answer
+The head office must be in Estonia and management must actually run the company from here. A legal address is not enough.
+## content_blocks_11_faq_items_5_question
+Is a licence needed for lending to companies?
+## content_blocks_11_faq_items_5_answer
+The KAVS creditor licence concerns consumer credit. Business financing usually does not require it, but the model and AML requirements need to be checked.
+## content_blocks_11_faq_items_6_question
+What changes from 20 November 2026?
+## content_blocks_11_faq_items_6_answer
+The rules of the new EU Consumer Credit Directive apply: new rules on information, creditworthiness assessment, advertising and intermediation.
+## content_blocks_11_faq_items_7_question
+Is an Estonian licence valid in other EU countries?
+## content_blocks_11_faq_items_7_answer
+Not automatically. Entering other countries requires an analysis of their rules.
+## content_blocks_11_faq_items_8_question
+Can I buy a company with a creditor licence?
+## content_blocks_11_faq_items_8_answer
+A change of owners of a licensed company requires the authority to assess the new owners. A licence cannot be bought separately from that review.
+## content_blocks_12_final_cta_title
+Describe your credit product and we will assess whether you need a licence
+## content_blocks_12_final_cta_text
+Tell us what credit you offer, to whom and how it is funded. Within a business day we will tell you which status you need, whether it is realistic and what timeline and budget to plan for.

@@ -1,0 +1,256 @@
+## _title
+Changement de dénomination d'une société estonienne
+## _slug
+changement-de-denomination-societe-estonie
+## rank_math_title
+Changement de dénomination en Estonie : OÜ %currentyear%
+## rank_math_description
+Changement de dénomination en Estonie pour une OÜ : contrôle du nom et des marques, décision des associés, nouveaux statuts et inscription en 1 à 2 jours.
+## rank_math_focus_keyword
+Changement de dénomination en Estonie
+## _step_desc
+Envoyez-nous vos options de nom : nous vérifions gratuitement leur disponibilité au registre.
+## content_blocks_0_content
+La dénomination d'une société estonienne (ärinimi) figure dans les statuts et au registre du commerce. Elle peut être modifiée à tout moment : le code d'immatriculation, le numéro de TVA, les contrats et l'historique de la société restent inchangés ; seul le nom change. On le fait lors d'un rebranding, après la vente de la société, à l'entrée sur un nouveau marché ou lorsque l'ancien nom gêne, par exemple parce qu'il reprend la marque d'un tiers.
+
+Le greffe contrôle le nouveau nom : il doit se distinguer clairement des autres dénominations, ne pas être trompeur et indiquer la forme juridique. Mais ce contrôle ne protège pas du risque principal : le conflit avec une marque. Un nom accepté par le registre peut tout de même porter atteinte aux droits d'un tiers.
+<blockquote>Nous vérifions le nouveau nom au registre et dans les bases de marques, préparons la décision de modification des statuts, déposons la demande et vous aidons à mettre à jour les coordonnées de la société partout où elles figurent.</blockquote>
+## content_blocks_3_content
+<h3><b>Points clés</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Sujet</b></td>
+<td><b>Explication pratique</b></td>
+</tr>
+<tr>
+<td>Où figure le nom</td>
+<td>Dans les statuts et au registre du commerce</td>
+</tr>
+<tr>
+<td>Comment il change</td>
+<td>Décision des associés modifiant les statuts + demande au registre</td>
+</tr>
+<tr>
+<td>Exigences</td>
+<td>Nettement distinct, non trompeur, avec la forme juridique : « osaühing » ou « OÜ »</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Lettres latines</td>
+</tr>
+<tr>
+<td>Vérification</td>
+<td>Recherche du nom dans l'e-Business Register avant le dépôt</td>
+</tr>
+<tr>
+<td>Marque</td>
+<td>Le registre ne vérifie pas les conflits de marques ; c'est au demandeur de le faire</td>
+</tr>
+<tr>
+<td>Droit d'État</td>
+<td>Modification des statuts d'une OÜ : généralement 25 €</td>
+</tr>
+<tr>
+<td>Ce qui ne change pas</td>
+<td>Code d'immatriculation, numéro de TVA, contrats, comptes, historique</td>
+</tr>
+<tr>
+<td>À mettre à jour ensuite</td>
+<td>Banque, services de paiement, factures, site, contrats, marketplaces</td>
+</tr>
+<tr>
+<td>Droits dans e-MTA</td>
+<td>Conservés : seul le nom affiché change</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Comment changer de dénomination : 4 étapes
+## content_blocks_4_step_1
+Envoyez une demande. Le code d'immatriculation et deux ou trois options de nouveau nom, vos marchés et votre activité.
+## content_blocks_4_step_2
+Recevez la vérification. Nous contrôlons les options au registre du commerce et dans les bases de marques estoniennes et européennes, et indiquons la plus sûre.
+## content_blocks_4_step_3
+Signez la décision et les statuts. Décision des associés et nouvelle version des statuts, par signature électronique.
+## content_blocks_4_step_4
+Nous déposons et mettons à jour les coordonnées. Inscription au registre, liste des endroits où changer le nom, documents pour la banque et les services de paiement.
+## content_blocks_6_tariff_title
+Formules de service
+## content_blocks_6_tariff_items_0_name
+Formule « Changement de nom »
+## content_blocks_6_tariff_items_0_package_items
+<li>Vérification du nom au registre du commerce
+<li>Décision des associés et nouvelle version des statuts
+<li>Dépôt de la demande et suivi de l'inscription</li>
+## content_blocks_6_tariff_items_1_name
+Formule « Rebranding clé en main » (recommandée)
+## content_blocks_6_tariff_items_1_package_items
+<li>Tout le contenu de la formule « Changement de nom »
+<li>Vérification des options dans les bases de marques estoniennes et européennes
+<li>Évaluation du risque de conflit avec d'autres marques
+<li>Liste des coordonnées et documents à mettre à jour
+<li>Courriers pour la banque, les services de paiement et les partenaires</li>
+## content_blocks_6_tariff_items_2_name
+Formule « Nom + marque »
+## content_blocks_6_tariff_items_2_package_items
+<li>Tout le contenu de la formule « Rebranding clé en main »
+<li>Dépôt de marque en Estonie ou dans l'UE
+<li>Choix des classes pour vos produits et services
+<li>Accompagnement jusqu'à l'enregistrement de la marque</li>
+## content_blocks_7_title_right
+À retenir : un nom accepté par le greffe n'est pas forcément utilisable
+## content_blocks_7_text_right
+Le greffe ne vérifie le nouveau nom qu'au regard du registre du commerce : existe-t-il une société au nom identique ou proche ? Il ne vérifie ni les marques, ni les domaines, ni les marques à l'étranger.
+<ul>
+<li><b>Conflit de marque.</b> Si votre nouveau nom reprend une marque enregistrée par un tiers dans le même secteur, le titulaire peut exiger que vous cessiez de l'utiliser, même si le registre l'a accepté.</li>
+<li><b>Marketplaces et services de paiement.</b> Amazon, Stripe et les banques vérifient que le nom au registre correspond au compte. Un écart après le changement est une cause fréquente de blocage.</li>
+<li><b>Factures et TVA.</b> Les factures émises après l'inscription doivent porter le nouveau nom. Les anciens modèles du logiciel comptable sont une source d'erreurs.</li>
+<li><b>Contrats.</b> Inutile de les signer à nouveau, mais prévenez vos partenaires pour que paiements et documents soient établis au nouveau nom.</li>
+</ul>
+<b>Conclusion pratique :</b> le nouveau nom doit être vérifié au registre et parmi les marques puis, après l'inscription, mis à jour partout où il est utilisé. Nous prenons en charge ces trois étapes.
+## content_blocks_8_title_left
+Quand le changement de nom est inutile et quand il ne suffit pas
+## content_blocks_8_text_left
+<ul>
+<li><b>Il vous faut une nouvelle marque, pas une nouvelle dénomination.</b> Une société peut exercer sous une marque différente de son nom au registre. Il suffit alors de déposer la marque comme <a href="{L:4749}">marque déposée</a>.</li>
+<li><b>Le nom est pris.</b> S'il existe déjà au registre, il ne sera pas inscrit ; il faut une autre option.</li>
+<li><b>Il vous faut une protection dans l'UE.</b> La dénomination ne protège que contre l'inscription du même nom en Estonie. Protéger le marché exige une marque.</li>
+<li><b>Le propriétaire change.</b> Le nouveau nom est souvent choisi par l'acquéreur ; le changement intervient alors après la <a href="{L:4845}">cession de parts</a>.</li>
+<li><b>La société détient une licence.</b> Les sociétés agréées peuvent devoir faire valider le changement de nom par le régulateur.</li>
+</ul>
+## content_blocks_9_title_right
+Nos autres services
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4749}">Marques et brevets</a> : protéger le nouveau nom comme marque</li>
+<li><a href="{L:4981}">Modification des statuts</a> : le nom figure dans les statuts</li>
+<li><a href="{L:4845}">Vente et cession de parts</a></li>
+<li><a href="{L:4844}">Changement de membre du conseil</a></li>
+<li><a href="{L:2149}">Création de société en Estonie</a> : s'il est plus simple d'ouvrir une nouvelle société pour la marque</li>
+<li><a href="{L:2156}">Immatriculation à la TVA</a> : le numéro de TVA est conservé lors d'un changement de nom</li>
+<li><a href="{L:2344}">Comptabilité mensuelle</a></li>
+</ul>
+La dénomination est à la fois une inscription au registre, une marque et une mention sur chaque facture. Quand changement de nom, marque et comptabilité sont gérés par un même prestataire, le nouveau nom apparaît partout en même temps.
+## content_blocks_10_content
+<h2><b>Dénomination, marque commerciale et marque déposée : trois choses différentes</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Quoi</b></td>
+<td><b>Où c'est inscrit</b></td>
+<td><b>Ce que cela protège</b></td>
+<td><b>Qui vérifie</b></td>
+</tr>
+<tr>
+<td>Dénomination (ärinimi)</td>
+<td>Statuts et registre du commerce</td>
+<td>Une autre société estonienne ne peut pas s'inscrire sous un nom identique ou proche</td>
+<td>Le greffe, au regard du registre uniquement</td>
+</tr>
+<tr>
+<td>Marque commerciale</td>
+<td>Site, emballage, publicité</td>
+<td>Rien tant qu'elle n'est pas déposée</td>
+<td>Personne</td>
+</tr>
+<tr>
+<td>Marque déposée</td>
+<td>Registre de Patendiamet ou de l'EUIPO</td>
+<td>Droit exclusif sur le signe pour des produits et services précis</td>
+<td>L'office et les titulaires de marques antérieures</td>
+</tr>
+</tbody>
+</table>
+La dénomination peut coïncider avec la marque ou non. Mais seule une marque déposée vous permet d'interdire à d'autres l'usage de votre signe.
+<h2><b>Changer la dénomination d'une OÜ estonienne : en pratique</b></h2>
+<h3><b>Étapes</b></h3>
+<ol>
+<li><b>Choix et vérification du nom.</b> Recherche dans l'e-Business Register et dans les bases de marques estoniennes et européennes.</li>
+<li><b>Décision des associés.</b> Sur le changement de nom et l'approbation de la nouvelle version des statuts.</li>
+<li><b>Demande au registre.</b> Déposée par un membre du conseil via l'e-Business Register.</li>
+<li><b>Inscription.</b> Généralement 1 à 2 jours ouvrés ; droit d'État d'environ 25 €.</li>
+<li><b>Mise à jour des coordonnées.</b> Banque, services de paiement, logiciel comptable, site, contrats, marketplaces.</li>
+</ol>
+<h3><b>Exigences relatives au nom</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Exigence</b></td>
+<td><b>Signification</b></td>
+</tr>
+<tr>
+<td>Caractère distinctif</td>
+<td>Le nom doit se distinguer nettement des autres noms du registre</td>
+</tr>
+<tr>
+<td>Forme juridique</td>
+<td>Contient « osaühing » ou l'abréviation « OÜ »</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Lettres latines ; chiffres et certains signes autorisés</td>
+</tr>
+<tr>
+<td>Exactitude</td>
+<td>Le nom ne doit pas induire en erreur sur l'activité ou le statut</td>
+</tr>
+<tr>
+<td>Mots protégés</td>
+<td>Certains mots, liés par exemple à la banque ou à l'assurance, sont réservés aux sociétés agréées</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Ce qui change et ce qui ne change pas</b></h3>
+Le code d'immatriculation, le numéro de TVA, les comptes bancaires, les contrats, les licences et l'historique de la société restent inchangés. Seul le nom change : automatiquement dans tous les registres publics, et auprès des banques, services de paiement et partenaires après notification.
+<h3><b>Check-list après le changement</b></h3>
+<ul>
+<li>Banque et services de paiement : Wise, Revolut, Stripe, PayPal</li>
+<li>Modèles de factures et logiciel comptable</li>
+<li>Site, conditions d'utilisation, politique de confidentialité</li>
+<li>Marketplaces et comptes publicitaires</li>
+<li>Contrats avec les clients et fournisseurs clés : notification</li>
+<li>Noms de domaine et signatures e-mail</li>
+</ul>
+<h3><b>Dénomination et marque</b></h3>
+Si le nouveau nom devient une marque, déposez-le en Estonie ou dans l'UE. L'immatriculation d'une société ne confère aucun droit exclusif sur le nom en dehors du registre du commerce. Plus d'informations sur la page <a href="{L:4749}">marques et brevets</a>.
+## content_blocks_11_faq_items_0_question
+Comment changer la dénomination d'une OÜ estonienne ?
+## content_blocks_11_faq_items_0_answer
+Les associés adoptent une décision modifiant les statuts et un membre du conseil dépose la demande dans l'e-Business Register. Le nom change à compter de l'inscription.
+## content_blocks_11_faq_items_1_question
+Combien coûte un changement de dénomination ?
+## content_blocks_11_faq_items_1_answer
+Le droit d'État pour modifier les statuts d'une OÜ est généralement de 25 €. S'y ajoutent la vérification du nom et la préparation des documents.
+## content_blocks_11_faq_items_2_question
+Le code d'immatriculation ou le numéro de TVA changent-ils ?
+## content_blocks_11_faq_items_2_answer
+Non. Seul le nom change.
+## content_blocks_11_faq_items_3_question
+Comment vérifier qu'un nom est disponible ?
+## content_blocks_11_faq_items_3_answer
+Par une recherche dans l'e-Business Register. Par sécurité, consultez aussi les bases de marques estoniennes et européennes.
+## content_blocks_11_faq_items_4_question
+Une société peut-elle porter le nom d'une marque appartenant à un tiers ?
+## content_blocks_11_faq_items_4_answer
+Le registre peut accepter ce nom si aucune société similaire n'est inscrite. Mais si la marque est protégée, son titulaire peut exiger que vous cessiez de l'utiliser.
+## content_blocks_11_faq_items_5_question
+Faut-il signer à nouveau les contrats ?
+## content_blocks_11_faq_items_5_answer
+Non. Les contrats restent valables, mais informez vos partenaires du nouveau nom.
+## content_blocks_11_faq_items_6_question
+Le nom doit-il comporter OÜ ?
+## content_blocks_11_faq_items_6_answer
+Oui, le nom doit contenir « osaühing » ou l'abréviation « OÜ ».
+## content_blocks_11_faq_items_7_question
+Combien de temps prend un changement de dénomination ?
+## content_blocks_11_faq_items_7_answer
+Généralement 1 à 2 jours ouvrés après le dépôt de la demande.
+## content_blocks_11_faq_items_8_question
+Le nouveau nom protège-t-il ma marque ?
+## content_blocks_11_faq_items_8_answer
+Seulement contre l'inscription du même nom par une autre société estonienne. Protéger la marque exige une marque déposée.
+## content_blocks_12_final_cta_title
+Envoyez vos options de nom : nous les vérifions en 1 jour
+## content_blocks_12_final_cta_text
+Indiquez le code d'immatriculation, deux ou trois options de nouveau nom et vos marchés. En un jour ouvré, nous vous dirons quelles options sont libres au registre, s'il existe un conflit de marque et combien coûte un changement de nom clé en main.

@@ -1,0 +1,265 @@
+## _title
+Mise à jour des bénéficiaires effectifs (UBO)
+## _slug
+mise-a-jour-beneficiaires-effectifs-ubo-estonie
+## rank_math_title
+Mise à jour des données UBO d'une société estonienne %currentyear%
+## rank_math_description
+Mise à jour des données UBO d'une société estonienne : schéma de détention, parts indirectes, déclaration au registre et résolution des écarts avec la banque.
+## rank_math_focus_keyword
+Mise à jour des données UBO
+## _step_desc
+Si votre banque a signalé un écart dans vos données UBO, envoyez-nous son courrier : nous évaluons gratuitement ce qu'il faut corriger.
+## content_blocks_0_content
+Toute société estonienne doit déclarer au registre du commerce ses bénéficiaires effectifs (tegelikud kasusaajad) : les personnes physiques qui, en dernier ressort, la détiennent ou la contrôlent. Pour une société détenue par une seule personne physique, c'est une formalité. Pour une société avec holding, trust, plusieurs niveaux de détention ou un associé prête-nom, l'erreur est facile.
+
+L'obligation ne s'arrête pas à l'immatriculation. Si un bénéficiaire effectif change, le conseil doit mettre à jour les données dans les 30 jours. Une fois par an, les données sont confirmées avec les comptes annuels. Et les banques et autres entités assujetties comparent les données du registre avec les leurs et signalent les écarts ; viennent ensuite les questions de la banque et du greffe.
+<blockquote>Nous identifions les bénéficiaires effectifs selon la structure réelle de détention et de contrôle, calculons les parts indirectes, déclarons les données dans l'e-Business Register et résolvons les écarts avec les banques et le registre.</blockquote>
+## content_blocks_3_content
+<h3><b>Points clés</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Sujet</b></td>
+<td><b>Explication pratique</b></td>
+</tr>
+<tr>
+<td>Qui est bénéficiaire effectif</td>
+<td>Une personne physique qui détient ou contrôle la société, directement ou indirectement</td>
+</tr>
+<tr>
+<td>Seuil de détention</td>
+<td>En règle générale, plus de 25 % des parts ou des droits de vote, directement ou via d'autres sociétés</td>
+</tr>
+<tr>
+<td>Contrôle par d'autres moyens</td>
+<td>Droit de nommer le conseil, influence déterminante, contrats, trust</td>
+</tr>
+<tr>
+<td>En l'absence de bénéficiaire</td>
+<td>Les dirigeants, c'est-à-dire les membres du conseil, sont déclarés</td>
+</tr>
+<tr>
+<td>Qui déclare</td>
+<td>Un membre du conseil via l'e-Business Register ; toute autre personne, devant notaire</td>
+</tr>
+<tr>
+<td>Délai en cas de changement</td>
+<td>30 jours à compter de la prise de connaissance par le conseil</td>
+</tr>
+<tr>
+<td>Chaque année</td>
+<td>Confirmation des données avec les comptes annuels</td>
+</tr>
+<tr>
+<td>Sanction</td>
+<td>Absence de déclaration ou données fausses : amende jusqu'à 32 000 €</td>
+</tr>
+<tr>
+<td>Écarts</td>
+<td>Les banques et autres entités assujetties les signalent ; le greffe les vérifie</td>
+</tr>
+<tr>
+<td>Accès aux données</td>
+<td>Les règles d'accès public aux données UBO ont changé en 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Comment mettre à jour les données UBO : 4 étapes
+## content_blocks_4_step_1
+Envoyez une demande. Le code d'immatriculation et le schéma de détention : toutes les sociétés et personnes de la chaîne, contrats de contrôle et trusts éventuels.
+## content_blocks_4_step_2
+Recevez le calcul. Nous identifions les bénéficiaires par la détention et le contrôle, calculons les parts indirectes et vérifions si les données actuelles du registre correspondent à la réalité.
+## content_blocks_4_step_3
+Signez la déclaration. Un membre du conseil la signe électroniquement dans l'e-Business Register ; si le conseil n'est pas dans le système, elle passe par un notaire.
+## content_blocks_4_step_4
+Nous déclarons et réglons les écarts. Mise à jour au registre, réponse à la banque ou au greffe, rappel de la confirmation annuelle.
+## content_blocks_6_tariff_title
+Formules de service
+## content_blocks_6_tariff_items_0_name
+Formule « Mise à jour UBO »
+## content_blocks_6_tariff_items_0_package_items
+<li>Vérification des données actuelles du registre
+<li>Déclaration des données mises à jour dans l'e-Business Register
+<li>Confirmation de l'inscription</li>
+## content_blocks_6_tariff_items_1_name
+Formule « Structure complexe » (recommandée)
+## content_blocks_6_tariff_items_1_package_items
+<li>Tout le contenu de la formule « Mise à jour UBO »
+<li>Schéma de détention et calcul des parts indirectes
+<li>Analyse du contrôle par d'autres moyens : contrats, droits de nomination du conseil
+<li>Trusts, fondations et autres structures de détention complexes
+<li>Justificatifs de la structure pour la banque</li>
+## content_blocks_6_tariff_items_2_name
+Formule « Écarts et contrôles »
+## content_blocks_6_tariff_items_2_package_items
+<li>Analyse d'un signalement d'écart de la banque ou du greffe
+<li>Correction des données du registre
+<li>Réponse à la banque, au service de paiement ou au greffe
+<li>Régularisation des confirmations des années passées en cas de comptes annuels non déposés</li>
+## content_blocks_7_title_right
+À retenir : les problèmes d'UBO commencent à la banque, pas au registre
+## content_blocks_7_text_right
+Le registre enregistre les données déclarées par le conseil. D'autres les contrôlent, et vous apprendrez sans doute l'erreur par quelqu'un d'autre que le greffe.
+<ul>
+<li><b>Banques et services de paiement comparent les données.</b> Lors de la revue client, la banque compare les données du registre avec les siennes. En cas de divergence, elle signale l'écart au registre et demande des explications à la société, parfois en limitant les opérations.</li>
+<li><b>Changements sous 30 jours.</b> Cession de parts, création d'une holding, modification d'un contrat de contrôle : le délai court. Beaucoup découvrent cette obligation au moment des comptes annuels suivants.</li>
+<li><b>Confirmation annuelle.</b> Les données sont confirmées avec les comptes annuels. Des comptes non déposés signifient aussi des données UBO non confirmées.</li>
+<li><b>Holding à l'étranger.</b> Si l'associé est une société étrangère, on déclare non pas elle mais les personnes derrière elle. Déclarer la holding au lieu des personnes physiques est une erreur fréquente.</li>
+</ul>
+<b>Conclusion pratique :</b> vos données UBO doivent correspondre à ce que voit la banque. Nous établissons le schéma de détention comme le fait la banque et déclarons des données qui résistent au contrôle.
+## content_blocks_8_title_left
+Quand la mise à jour UBO est inutile et quand elle ne suffit pas
+## content_blocks_8_text_left
+<ul>
+<li><b>Seul le conseil change.</b> Si les propriétaires et le contrôle restent les mêmes, inutile de mettre à jour les données UBO, sauf si les dirigeants étaient déclarés comme bénéficiaires effectifs.</li>
+<li><b>La part change sans franchir le seuil.</b> Si un associé passe de 40 % à 35 %, le bénéficiaire ne change pas, mais il convient d'actualiser le niveau de participation.</li>
+<li><b>Le bénéficiaire réside en Ukraine.</b> Outre le registre estonien, il a des obligations au titre des sociétés étrangères contrôlées en Ukraine. Plus d'informations sur la page <a href="{L:4757}">pour les entrepreneurs ukrainiens</a>.</li>
+<li><b>La société est vendue.</b> La mise à jour UBO fait partie de l'opération ; voir <a href="{L:4845}">cession de parts</a>.</li>
+<li><b>La structure est complexe et change souvent.</b> Une déclaration ponctuelle ne suffit pas ; il faut un suivi à chaque changement dans le groupe.</li>
+</ul>
+## content_blocks_9_title_right
+Nos autres services
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4845}">Vente et cession de parts</a> : la première raison d'une mise à jour UBO</li>
+<li><a href="{L:4846}">Augmentation de capital et émission</a> : arrivée d'un nouvel associé</li>
+<li><a href="{L:4847}">Réduction de capital</a> : sortie d'un associé</li>
+<li><a href="{L:4844}">Changement de membre du conseil</a></li>
+<li><a href="{L:2189}">Structure holding</a></li>
+<li><a href="{L:1372}">Comptes annuels</a> : la confirmation annuelle</li>
+<li><a href="{L:1620}">Comment ouvrir un compte bancaire pour une société estonienne</a></li>
+</ul>
+Les données sur les bénéficiaires effectifs évoluent avec les parts, le capital et la structure du groupe. Quand un même prestataire gère tous ces changements, l'UBO est mis à jour dans la même opération, et non six mois plus tard après un courrier de la banque.
+## content_blocks_10_content
+<h2><b>Qui est bénéficiaire effectif : détention directe et indirecte</b></h2>
+Le bénéficiaire effectif est toujours une personne physique. Si les parts sont détenues par une société, il faut remonter la chaîne jusqu'aux personnes et multiplier les parts à chaque niveau.
+<table>
+<tbody>
+<tr>
+<td><b>Structure</b></td>
+<td><b>Calcul</b></td>
+<td><b>Résultat</b></td>
+</tr>
+<tr>
+<td>Ivan détient directement 100 % de l'OÜ</td>
+<td>Part directe</td>
+<td>Ivan est bénéficiaire effectif</td>
+</tr>
+<tr>
+<td>Ivan détient 60 % d'une holding, la holding 100 % de l'OÜ</td>
+<td>60 % × 100 % = 60 %</td>
+<td>Ivan est bénéficiaire effectif</td>
+</tr>
+<tr>
+<td>Anna détient 70 % de la société B, la société B 30 % de l'OÜ A</td>
+<td>70 % × 30 % = 21 %</td>
+<td>À elle seule, Anna reste sous le seuil</td>
+</tr>
+<tr>
+<td>Anna détient aussi 10 % de l'OÜ A directement</td>
+<td>21 % + 10 % = 31 %</td>
+<td>Anna est bénéficiaire effective</td>
+</tr>
+<tr>
+<td>Personne n'a plus de 25 % ni le contrôle</td>
+<td>—</td>
+<td>Les membres du conseil sont déclarés comme dirigeants</td>
+</tr>
+</tbody>
+</table>
+Outre les parts, le contrôle par d'autres moyens compte : droit de nommer la majorité du conseil, influence déterminante par contrat, rôle dans un trust. Un associé prête-nom n'est pas bénéficiaire effectif ; c'est la personne pour le compte de laquelle il agit qui l'est.
+## content_blocks_11_content
+<h2><b>Mettre à jour les bénéficiaires effectifs d'une société estonienne : en pratique</b></h2>
+<h3><b>Quand les données doivent être mises à jour</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Événement</b></td>
+<td><b>Mise à jour UBO nécessaire ?</b></td>
+</tr>
+<tr>
+<td>Cession d'une part à un nouvel associé</td>
+<td>Oui, si le cercle des personnes détenant plus de 25 % ou le contrôle change</td>
+</tr>
+<tr>
+<td>Entrée d'un investisseur par augmentation de capital</td>
+<td>Oui, si la répartition des parts ou le contrôle change</td>
+</tr>
+<tr>
+<td>Création d'une holding au-dessus de l'OÜ</td>
+<td>Oui : les bénéficiaires restent les mêmes, mais le mode de détention change</td>
+</tr>
+<tr>
+<td>Sortie d'un associé</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Changement de membre du conseil</td>
+<td>Seulement si les dirigeants étaient déclarés comme bénéficiaires</td>
+</tr>
+<tr>
+<td>Changement de nom ou de nationalité du bénéficiaire</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Rien n'a changé</td>
+<td>Confirmation une fois par an avec les comptes annuels</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Procédure de déclaration</b></h3>
+<ol>
+<li>Schéma de détention et de contrôle jusqu'aux personnes physiques.</li>
+<li>Calcul des parts directes et indirectes.</li>
+<li>Identification des bénéficiaires et du mode de contrôle.</li>
+<li>Déclaration par un membre du conseil via l'e-Business Register, ou devant notaire si une autre personne déclare.</li>
+<li>Vérification de l'affichage correct des données.</li>
+</ol>
+<h3><b>Délais et sanctions</b></h3>
+Les changements sont déclarés dans les 30 jours suivant leur prise de connaissance par le conseil. Si les données ne changent pas, leur exactitude est confirmée une fois par an avec les comptes annuels. L'absence de déclaration des bénéficiaires effectifs ou la déclaration de données fausses est passible d'une amende pouvant atteindre 32 000 €.
+<h3><b>Écarts</b></h3>
+Lorsque les banques, établissements de paiement et autres entités assujetties constatent que les données du registre ne correspondent pas aux leurs, elles signalent un écart. Le greffe examine le signalement et demande des précisions à la société. Pendant ce temps, la banque peut exiger des documents et limiter les opérations. Il est donc plus rapide de corriger les données avant le contrôle de la banque qu'après.
+<h3><b>Accès aux données des bénéficiaires</b></h3>
+Après l'arrêt de la Cour de justice de l'UE sur la publicité des registres des bénéficiaires effectifs, l'Estonie revoit qui peut consulter les données UBO et comment. Les règles d'accès ont changé en 2026, et une partie des modifications a été reportée. Cela n'affecte pas l'obligation de la société de déclarer et de mettre à jour les données.
+## content_blocks_12_faq_items_0_question
+Qui est le bénéficiaire effectif ?
+## content_blocks_12_faq_items_0_answer
+Une personne physique qui détient, directement ou indirectement, plus de 25 % des parts ou des droits de vote de la société ou qui la contrôle par d'autres moyens.
+## content_blocks_12_faq_items_1_question
+Et si personne ne détient plus de 25 % ?
+## content_blocks_12_faq_items_1_answer
+Les dirigeants sont déclarés, en général les membres du conseil.
+## content_blocks_12_faq_items_2_question
+Dans quel délai faut-il mettre à jour les données ?
+## content_blocks_12_faq_items_2_answer
+Dans les 30 jours suivant la prise de connaissance du changement par le conseil.
+## content_blocks_12_faq_items_3_question
+Faut-il confirmer les données si rien n'a changé ?
+## content_blocks_12_faq_items_3_answer
+Oui, une fois par an avec les comptes annuels.
+## content_blocks_12_faq_items_4_question
+Qui déclare les données ?
+## content_blocks_12_faq_items_4_answer
+Un membre du conseil via l'e-Business Register. Toute autre personne, uniquement devant notaire.
+## content_blocks_12_faq_items_5_question
+Quelle amende en cas de non-déclaration ?
+## content_blocks_12_faq_items_5_answer
+Jusqu'à 32 000 € pour absence de déclaration ou données fausses.
+## content_blocks_12_faq_items_6_question
+Faut-il déclarer la holding étrangère ?
+## content_blocks_12_faq_items_6_answer
+Non. On déclare les personnes physiques qui se trouvent derrière la holding.
+## content_blocks_12_faq_items_7_question
+La banque a signalé un écart dans nos données UBO. Que faire ?
+## content_blocks_12_faq_items_7_answer
+Vérifier les données du registre, les corriger si nécessaire et répondre à la banque avec des justificatifs de la structure de détention.
+## content_blocks_12_faq_items_8_question
+Les données UBO changent-elles lors d'un changement de membre du conseil ?
+## content_blocks_12_faq_items_8_answer
+En général non, seulement si les dirigeants étaient déclarés comme bénéficiaires.
+## content_blocks_13_final_cta_title
+Envoyez votre schéma de détention : nous vérifions vos données UBO en 1 jour
+## content_blocks_13_final_cta_text
+Indiquez le code d'immatriculation et tous les associés de la chaîne, sociétés et personnes. En un jour ouvré, nous vous dirons qui doit être déclaré comme bénéficiaire effectif, si les données du registre sont exactes et combien coûte la mise à jour.

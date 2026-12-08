@@ -1,0 +1,278 @@
+## _title
+Licence de prêteur et d'intermédiaire de crédit en Estonie
+## _slug
+licence-de-preteur-estonie
+## rank_math_title
+Licence de prêteur en Estonie : prêteurs et courtiers %currentyear%
+## rank_math_description
+Licence de prêteur en Estonie pour le crédit à la consommation et les intermédiaires : périmètre, business plan, politiques et procédure auprès du superviseur.
+## rank_math_focus_keyword
+Licence de prêteur en Estonie
+## _step_desc
+Si vous ne savez pas si votre produit relève d'une licence (par exemple un paiement en plusieurs fois en ligne), décrivez le modèle : nous évaluons gratuitement le périmètre.
+## content_blocks_0_content
+En Estonie, accorder des crédits aux consommateurs, des paiements échelonnés payants ou des crédits à paiement différé n'est possible qu'avec une licence de l'Autorité de surveillance financière (Finantsinspektsioon). Sans elle, cette activité constitue une activité commerciale sans licence, avec toutes les conséquences, et les tribunaux le confirment même pour de petits volumes. La même logique s'applique aux intermédiaires de crédit qui, contre rémunération, trouvent un crédit pour un consommateur ou concluent des contrats au nom d'un prêteur.
+
+Le marché est étroit et exigeant. En 2025, l'Autorité de surveillance financière a délivré une nouvelle licence de prêteur et une licence d'intermédiaire de crédit. Elle évalue le business plan, les sources de financement, les dirigeants et les propriétaires, ainsi que les processus d'évaluation de la solvabilité et de protection des consommateurs. À partir du 20 novembre 2026 s'appliquent les règles de la nouvelle directive européenne sur le crédit à la consommation, qui étendent la réglementation au paiement échelonné, aux petits prêts et aux intermédiaires.
+<blockquote>Nous déterminons si vous avez besoin d'une licence de prêteur, d'intermédiaire ou d'aucune des deux, structurons la société selon les exigences du superviseur, préparons la demande et les documents, et vous accompagnons pendant la procédure et après l'obtention de la licence.</blockquote>
+## content_blocks_3_content
+<h3><b>Points clés</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Sujet</b></td>
+<td><b>Explication pratique</b></td>
+</tr>
+<tr>
+<td>Régulateur</td>
+<td>Autorité de surveillance financière (Finantsinspektsioon)</td>
+</tr>
+<tr>
+<td>Loi</td>
+<td>Loi sur les prêteurs et intermédiaires de crédit (KAVS) et loi sur les obligations (VÕS)</td>
+</tr>
+<tr>
+<td>Qui a besoin d'une licence de prêteur</td>
+<td>Ceux qui accordent à titre professionnel des crédits aux consommateurs, un paiement différé payant ou un financement similaire</td>
+</tr>
+<tr>
+<td>Qui a besoin d'une licence d'intermédiaire</td>
+<td>Ceux qui, contre rémunération, proposent un crédit à un consommateur ou concluent des contrats au nom d'un prêteur</td>
+</tr>
+<tr>
+<td>Frais d'examen</td>
+<td>1 000 € ; 500 € pour une licence supplémentaire</td>
+</tr>
+<tr>
+<td>Dépôt</td>
+<td>Via le portail de l'Autorité de surveillance financière (depuis le 18 mars 2026), en estonien ; documents en anglais sur accord</td>
+</tr>
+<tr>
+<td>Durée de validité</td>
+<td>Illimitée</td>
+</tr>
+<tr>
+<td>Localisation</td>
+<td>Immatriculation et siège en Estonie</td>
+</tr>
+<tr>
+<td>Crédit immobilier</td>
+<td>Statut distinct de prêteur ou d'intermédiaire en crédit immobilier</td>
+</tr>
+<tr>
+<td>Nouvelle directive</td>
+<td>Les règles de la directive (UE) 2023/2225 s'appliquent à partir du 20 novembre 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Comment obtenir une licence de prêteur : 4 étapes
+## content_blocks_4_step_1
+Décrivez le modèle. Quels crédits, à qui, pour quelles durées et quels montants, d'où vient le financement, en ligne ou hors ligne, l'Estonie seule ou d'autres pays de l'UE.
+## content_blocks_4_step_2
+Obtenez l'analyse du périmètre. Nous déterminons s'il vous faut une licence de prêteur, d'intermédiaire ou un statut de crédit immobilier, ou si le modèle peut fonctionner sans licence, par exemple via un partenaire agréé.
+## content_blocks_4_step_3
+Préparez la société et le dossier. Structure et capital, dirigeants et personnel en Estonie, business plan, règles d'évaluation de la solvabilité, LCB-FT, contrats et information du consommateur.
+## content_blocks_4_step_4
+Déposez la demande et suivez la procédure. Dépôt via le portail du superviseur, réponses aux demandes, évaluation des dirigeants et des propriétaires, puis lancement sous surveillance.
+## content_blocks_6_tariff_title
+Formules de service
+## content_blocks_6_tariff_items_0_name
+Formule « Analyse du périmètre »
+## content_blocks_6_tariff_items_0_package_items
+<li>Analyse du produit : crédit, paiement différé, paiement échelonné, intermédiation
+<li>Avis écrit sur la nécessité d'une licence et laquelle
+<li>Alternatives : partenariat avec un prêteur agréé, activité d'intermédiaire lié
+<li>Estimation du budget et du calendrier du projet de licence</li>
+## content_blocks_6_tariff_items_1_name
+Formule « Licence clé en main » (recommandée)
+## content_blocks_6_tariff_items_1_package_items
+<li>Tout le contenu de la formule « Analyse du périmètre »
+<li>Création ou préparation de la société en Estonie, siège
+<li>Business plan, modèle financier, sources de financement
+<li>Politiques : évaluation de la solvabilité, risques, LCB-FT, réclamations, protection des données
+<li>Questionnaires d'honorabilité et de compétence des dirigeants et propriétaires
+<li>Dépôt de la demande et réponses aux demandes du superviseur
+<li>Nous travaillons avec des partenaires juridiques agréés</li>
+## content_blocks_6_tariff_items_2_name
+Formule « Accompagnement après licence »
+## content_blocks_6_tariff_items_2_package_items
+<li>Comptabilité et reporting pour l'Autorité de surveillance financière
+<li>Mise à jour des politiques pour la nouvelle directive sur le crédit à la consommation
+<li>Changements de dirigeants et de propriétaires avec notification au superviseur
+<li>Adresse légale, bureau et substance économique en Estonie</li>
+## content_blocks_7_title_right
+À retenir : une licence n'est pas un document, mais une société de crédit opérationnelle
+## content_blocks_7_text_right
+L'Autorité de surveillance financière ne délivre que quelques licences de prêteur par an. Les refus et les retards tiennent généralement aux mêmes raisons.
+<ul>
+<li><b>Pas de présence réelle.</b> L'immatriculation et le siège doivent être en Estonie, et les dirigeants doivent réellement gérer la société. Une adresse légale ne suffit pas.</li>
+<li><b>Processus d'évaluation de la solvabilité insuffisants.</b> Le superviseur examine comment la société vérifie les revenus et les engagements de l'emprunteur. Les tribunaux tranchent régulièrement des litiges pour manquement au principe du prêt responsable.</li>
+<li><b>Coût du crédit excessif.</b> Le droit estonien plafonne le coût du crédit à la consommation par rapport au taux moyen du marché. Un produit fondé sur des intérêts et pénalités élevés suscite des questions dès la demande.</li>
+<li><b>Financement opaque.</b> L'origine des fonds prêtés, l'identité des propriétaires et la provenance de leur capital sont parmi les principales questions de l'examen.</li>
+<li><b>Dirigeants sans expérience.</b> Les membres du conseil font l'objet d'une évaluation d'honorabilité et de compétence : expérience professionnelle et réputation irréprochable.</li>
+</ul>
+<b>Conclusion pratique :</b> la demande décrit une société déjà prête à fonctionner. Nous partons du modèle et des processus, et les documents sont rédigés en conséquence.
+## content_blocks_8_title_left
+Quand la licence est inutile et quand elle ne suffit pas
+## content_blocks_8_text_left
+<ul>
+<li><b>Crédits aux entreprises uniquement.</b> La licence de prêteur au titre de la KAVS concerne le crédit à la consommation. Le financement d'entreprises ne l'exige généralement pas, mais les obligations LCB-FT demeurent.</li>
+<li><b>Vous passez par un partenaire agréé.</b> Une boutique en ligne peut proposer le paiement échelonné d'un prêteur agréé sans devenir prêteur ; le rôle et la rémunération doivent être vérifiés.</li>
+<li><b>Vous devez recevoir des dépôts.</b> Seul un établissement de crédit peut collecter des dépôts du public : c'est une licence bancaire, pas une licence de prêteur.</li>
+<li><b>Vous avez besoin de services de paiement.</b> Le crédit et les comptes de paiement relèvent de licences différentes. Pour les paiements : <a href="{L:2349}">licence EMI ou d'établissement de paiement</a>.</li>
+<li><b>Activité dans d'autres pays de l'UE.</b> Une licence estonienne de prêteur ne donne pas de « passeport » automatique comme une licence bancaire ; s'implanter ailleurs exige d'analyser les règles locales.</li>
+</ul>
+## content_blocks_9_title_right
+Nos autres services
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:2183}">Licences financières en Estonie</a> : panorama de tous les régimes</li>
+<li><a href="{L:2349}">Licence EMI</a> : services de paiement et monnaie électronique</li>
+<li><a href="{L:4985}">Gestionnaire de fonds et entreprise d'investissement</a></li>
+<li><a href="{L:2348}">Substance économique en Estonie</a> : bureau, dirigeants, personnel</li>
+<li><a href="{L:2189}">Structure holding</a> : détention d'une société agréée</li>
+<li><a href="{L:2344}">Comptabilité mensuelle</a> et <a href="{L:4699}">reporting intermédiaire</a></li>
+<li><a href="{L:4844}">Modifications de la société</a> : changement de conseil et de propriétaires avec notification au superviseur</li>
+</ul>
+Une société agréée, c'est à la fois la licence, les personnes, le bureau et le reporting. Quand le volet sociétaire, la comptabilité et la préparation de la demande sont gérés ensemble, le superviseur voit un ensemble cohérent et non une pile de documents.
+## content_blocks_10_content
+<h2><b>Prêteur, intermédiaire ou ni l'un ni l'autre</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Modèle</b></td>
+<td><b>Statut</b></td>
+<td><b>Licence du superviseur</b></td>
+</tr>
+<tr>
+<td>La société prête aux consommateurs sur ses fonds propres</td>
+<td>Prêteur</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Une boutique en ligne propose en son nom un paiement échelonné payant</td>
+<td>Prêteur</td>
+<td>En règle générale, oui</td>
+</tr>
+<tr>
+<td>Une plateforme compare des crédits et est rémunérée par les prêteurs</td>
+<td>Intermédiaire de crédit</td>
+<td>En règle générale, oui</td>
+</tr>
+<tr>
+<td>La société conclut des contrats de crédit au nom d'un prêteur</td>
+<td>Intermédiaire de crédit</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td>Crédit immobilier ou son intermédiation</td>
+<td>Prêteur ou intermédiaire en crédit immobilier</td>
+<td>Oui, statut distinct</td>
+</tr>
+<tr>
+<td>Prêts aux entreprises uniquement</td>
+<td>Pas de crédit à la consommation</td>
+<td>En général non, mais un contrôle LCB-FT est nécessaire</td>
+</tr>
+<tr>
+<td>Paiement échelonné sans intérêts ni frais</td>
+<td>Selon les conditions</td>
+<td>Nécessite une analyse spécifique</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Obtenir une licence de prêteur en Estonie : en pratique</b></h2>
+<h3><b>Étapes</b></h3>
+<ol>
+<li><b>Qualification du produit.</b> Crédit, paiement différé, paiement échelonné, intermédiation, crédit immobilier.</li>
+<li><b>Structure.</b> Société en Estonie, siège, dirigeants, personnel, propriétaires et origine du capital.</li>
+<li><b>Business plan.</b> Produits, clients, canaux, financement, prévisions sur plusieurs années.</li>
+<li><b>Politiques et processus.</b> Évaluation de la solvabilité, gestion des risques, LCB-FT, réclamations, information du consommateur, recouvrement.</li>
+<li><b>Évaluation des dirigeants.</b> Questionnaires d'honorabilité pour les membres du conseil et les personnes clés.</li>
+<li><b>Dépôt de la demande.</b> Via le portail du superviseur, en estonien ; frais de 1 000 €.</li>
+<li><b>Procédure.</b> Demandes du superviseur, précisions, décision.</li>
+</ol>
+<h3><b>Contenu de la demande</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Document</b></td>
+<td><b>Ce qu'il montre</b></td>
+</tr>
+<tr>
+<td>Documents constitutifs et informations sur le capital</td>
+<td>Qui détient la société et sur quoi elle s'appuie</td>
+</tr>
+<tr>
+<td>Business plan</td>
+<td>Modèle, clients, financement, prévisions</td>
+</tr>
+<tr>
+<td>Adresse du siège</td>
+<td>Que la direction se trouve en Estonie</td>
+</tr>
+<tr>
+<td>Informations sur les dirigeants</td>
+<td>Expérience et réputation des membres du conseil</td>
+</tr>
+<tr>
+<td>Informations sur les principaux propriétaires</td>
+<td>Transparence de la détention et origine des fonds</td>
+</tr>
+<tr>
+<td>Règles internes</td>
+<td>Solvabilité, risques, LCB-FT, réclamations</td>
+</tr>
+<tr>
+<td>Preuve du paiement des frais</td>
+<td>1 000 €</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Délais</b></h3>
+L'Autorité de surveillance financière statue après réception d'un dossier complet ; en pratique, préparation comprise, le projet prend plusieurs mois. Chaque demande du superviseur allonge la procédure : la qualité du premier dossier influe donc directement sur le délai.
+<h3><b>La nouvelle directive sur le crédit à la consommation</b></h3>
+À partir du 20 novembre 2026, les règles de la directive (UE) 2023/2225 s'appliquent dans l'UE. Elle modernise les règles d'information, d'évaluation de la solvabilité et de publicité, couvre de nouvelles formes de crédit comme le paiement échelonné et les petits prêts, et instaure des exigences pour les intermédiaires. L'Estonie avait déjà étendu la réglementation aux prêts de moins de 200 €. Pour les nouveaux prêteurs, il faut donc rédiger les politiques d'emblée selon les nouvelles règles.
+<h3><b>Après l'obtention de la licence</b></h3>
+Le prêteur est sous surveillance permanente : reporting au superviseur, notifications des changements de dirigeants et de propriétaires, contrôle interne, respect des règles du prêt responsable. Les coûts de conformité après la licence dépassent souvent ceux de la préparation.
+## content_blocks_11_faq_items_0_question
+Qui a besoin d'une licence de prêteur en Estonie ?
+## content_blocks_11_faq_items_0_answer
+Les sociétés qui accordent à titre professionnel des crédits aux consommateurs, un paiement différé payant ou un financement similaire.
+## content_blocks_11_faq_items_1_question
+Un intermédiaire de crédit a-t-il besoin d'une licence ?
+## content_blocks_11_faq_items_1_answer
+Oui, si la société, contre rémunération, propose un crédit à un consommateur ou conclut des contrats au nom d'un prêteur.
+## content_blocks_11_faq_items_2_question
+Combien coûte l'examen de la demande ?
+## content_blocks_11_faq_items_2_answer
+Les frais du superviseur s'élèvent à 1 000 €, ou 500 € pour une licence supplémentaire. S'y ajoutent les coûts de préparation, de capital et de bureau.
+## content_blocks_11_faq_items_3_question
+Combien de temps faut-il pour obtenir la licence ?
+## content_blocks_11_faq_items_3_answer
+Plusieurs mois, préparation et demandes du superviseur comprises. Le délai dépend de la qualité du premier dossier.
+## content_blocks_11_faq_items_4_question
+Une société dont le conseil est à l'étranger peut-elle obtenir une licence ?
+## content_blocks_11_faq_items_4_answer
+Le siège doit être en Estonie et les dirigeants doivent réellement gérer la société depuis l'Estonie. Une adresse légale ne suffit pas.
+## content_blocks_11_faq_items_5_question
+Faut-il une licence pour prêter à des entreprises ?
+## content_blocks_11_faq_items_5_answer
+La licence de prêteur au titre de la KAVS concerne le crédit à la consommation. Le financement des entreprises ne l'exige généralement pas, mais il faut vérifier le modèle et les obligations LCB-FT.
+## content_blocks_11_faq_items_6_question
+Qu'est-ce qui change à partir du 20 novembre 2026 ?
+## content_blocks_11_faq_items_6_answer
+Les règles de la nouvelle directive européenne sur le crédit à la consommation s'appliquent : nouvelles règles d'information, d'évaluation de la solvabilité, de publicité et d'intermédiation.
+## content_blocks_11_faq_items_7_question
+La licence estonienne est-elle valable dans les autres pays de l'UE ?
+## content_blocks_11_faq_items_7_answer
+Pas automatiquement. S'implanter dans d'autres pays exige d'analyser leurs règles.
+## content_blocks_11_faq_items_8_question
+Peut-on acheter une société titulaire d'une licence de prêteur ?
+## content_blocks_11_faq_items_8_answer
+Un changement de propriétaires d'une société agréée exige l'évaluation des nouveaux propriétaires par le superviseur. Impossible d'acheter la licence en dehors de cet examen.
+## content_blocks_12_final_cta_title
+Décrivez votre produit de crédit : nous évaluons s'il faut une licence
+## content_blocks_12_final_cta_text
+Indiquez quels crédits vous proposez, à qui et comment ils sont financés. En un jour ouvré, nous vous dirons quel statut il vous faut, s'il est réaliste et quels délais et budget prévoir.

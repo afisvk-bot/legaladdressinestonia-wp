@@ -1,0 +1,256 @@
+## _title
+Cambio de nombre de una empresa estonia
+## _slug
+cambio-de-nombre-empresa-estonia
+## rank_math_title
+Cambio de nombre de empresa en Estonia: OÜ %currentyear%
+## rank_math_description
+Cambio de nombre de empresa en Estonia para una OÜ: control de nombre y marcas, acuerdo de socios, nuevos estatutos e inscripción en el registro en 1–2 días.
+## rank_math_focus_keyword
+Cambio de nombre de empresa en Estonia
+## _step_desc
+Envíenos sus opciones de nombre y comprobaremos gratis si están libres en el registro.
+## content_blocks_0_content
+El nombre de una empresa estonia (ärinimi) figura en los estatutos y en el Registro Mercantil. Puede cambiarse en cualquier momento: el código de registro, el número de IVA, los contratos y el historial de la empresa se mantienen; solo cambia el nombre. Se hace al cambiar de marca, tras la venta de la empresa, al entrar en un nuevo mercado o cuando el nombre antiguo estorba, por ejemplo porque coincide con una marca ajena.
+
+El registrador comprueba el nuevo nombre: debe distinguirse claramente de los de otras empresas, no inducir a error e indicar la forma jurídica. Pero el control del registro no protege del riesgo principal: el conflicto con una marca. Un nombre aceptado por el registro puede infringir igualmente derechos de marca ajenos.
+<blockquote>Comprobamos el nuevo nombre en el registro y en las bases de marcas, preparamos el acuerdo de modificación de estatutos, presentamos la solicitud y le ayudamos a actualizar los datos de la empresa allí donde se usan.</blockquote>
+## content_blocks_3_content
+<h3><b>Datos clave</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Tema</b></td>
+<td><b>Explicación práctica</b></td>
+</tr>
+<tr>
+<td>Dónde figura el nombre</td>
+<td>En los estatutos y en el Registro Mercantil</td>
+</tr>
+<tr>
+<td>Cómo se cambia</td>
+<td>Acuerdo de socios de modificación de estatutos + solicitud al registro</td>
+</tr>
+<tr>
+<td>Requisitos del nombre</td>
+<td>Claramente distinguible, no engañoso, con la forma jurídica: «osaühing» u «OÜ»</td>
+</tr>
+<tr>
+<td>Alfabeto</td>
+<td>Letras latinas</td>
+</tr>
+<tr>
+<td>Comprobación</td>
+<td>Búsqueda del nombre en el e-Business Register antes de presentar</td>
+</tr>
+<tr>
+<td>Marca</td>
+<td>El registro no comprueba conflictos con marcas; eso corresponde al solicitante</td>
+</tr>
+<tr>
+<td>Tasa estatal</td>
+<td>Modificación de estatutos de una OÜ: normalmente 25 €</td>
+</tr>
+<tr>
+<td>Qué no cambia</td>
+<td>Código de registro, número de IVA, contratos, cuentas, historial</td>
+</tr>
+<tr>
+<td>Qué actualizar después</td>
+<td>Banco, servicios de pago, facturas, sitio web, contratos, marketplaces</td>
+</tr>
+<tr>
+<td>Derechos en e-MTA</td>
+<td>Se conservan: solo cambia el nombre mostrado</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Cómo cambiar el nombre de la empresa: 4 pasos
+## content_blocks_4_step_1
+Envíe una solicitud. El código de registro y dos o tres opciones de nombre nuevo, sus mercados y actividad.
+## content_blocks_4_step_2
+Reciba la comprobación. Revisamos las opciones en el Registro Mercantil y en las bases de marcas de Estonia y la UE y le decimos cuál es la más segura.
+## content_blocks_4_step_3
+Firme el acuerdo y los estatutos. Acuerdo de socios y nueva redacción de los estatutos, con firma digital.
+## content_blocks_4_step_4
+Presentamos y actualizamos los datos. Inscripción en el registro, lista de lugares donde cambiar el nombre y documentos para el banco y los servicios de pago.
+## content_blocks_6_tariff_title
+Paquetes de servicios
+## content_blocks_6_tariff_items_0_name
+Paquete «Cambio de nombre»
+## content_blocks_6_tariff_items_0_package_items
+<li>Comprobación del nombre en el Registro Mercantil
+<li>Acuerdo de socios y nueva redacción de los estatutos
+<li>Presentación de la solicitud y seguimiento de la inscripción</li>
+## content_blocks_6_tariff_items_1_name
+Paquete «Rebranding llave en mano» (recomendado)
+## content_blocks_6_tariff_items_1_package_items
+<li>Todo lo del paquete «Cambio de nombre»
+<li>Comprobación de las opciones en las bases de marcas de Estonia y la UE
+<li>Evaluación del riesgo de conflicto con otras marcas
+<li>Lista de datos y documentos que actualizar
+<li>Cartas para el banco, los servicios de pago y las contrapartes</li>
+## content_blocks_6_tariff_items_2_name
+Paquete «Nombre + marca»
+## content_blocks_6_tariff_items_2_package_items
+<li>Todo lo del paquete «Rebranding llave en mano»
+<li>Solicitud de marca en Estonia o la UE
+<li>Selección de clases para sus productos y servicios
+<li>Acompañamiento hasta el registro de la marca</li>
+## content_blocks_7_title_right
+Clave: que el registro acepte un nombre no significa que pueda usarlo
+## content_blocks_7_text_right
+El registrador comprueba el nuevo nombre solo frente al Registro Mercantil: si existe una empresa con el mismo nombre o uno similar. No comprueba marcas, dominios ni marcas en el extranjero.
+<ul>
+<li><b>Conflicto con una marca.</b> Si su nuevo nombre coincide con una marca registrada ajena en el mismo sector, el titular puede exigirle que deje de usarlo, aunque el registro lo haya aceptado.</li>
+<li><b>Marketplaces y servicios de pago.</b> Amazon, Stripe y los bancos comprueban que el nombre del registro coincida con el de la cuenta. Una discrepancia tras el cambio es motivo habitual de bloqueo.</li>
+<li><b>Facturas e IVA.</b> Las facturas emitidas tras la inscripción deben llevar el nuevo nombre. Las plantillas antiguas del programa contable son fuente de errores.</li>
+<li><b>Contratos.</b> No hace falta volver a firmarlos, pero conviene avisar a las contrapartes para que pagos y documentos vayan al nuevo nombre.</li>
+</ul>
+<b>Conclusión práctica:</b> el nuevo nombre debe comprobarse en el registro y en las marcas y, tras la inscripción, actualizarse en todos los lugares donde se usa. Nos ocupamos de los tres pasos.
+## content_blocks_8_title_left
+Cuándo no hace falta cambiar el nombre y cuándo no basta
+## content_blocks_8_text_left
+<ul>
+<li><b>Necesita una marca nueva, no un nombre legal nuevo.</b> Una empresa puede operar con una marca distinta de su nombre registrado. Entonces basta con registrar la marca como <a href="{L:4749}">marca comercial</a>.</li>
+<li><b>El nombre está ocupado.</b> Si ya existe en el registro, no se inscribirá; necesita otra opción.</li>
+<li><b>Necesita proteger la marca en la UE.</b> El nombre de la empresa solo protege frente a la inscripción del mismo nombre en Estonia. Para proteger el mercado hace falta una marca.</li>
+<li><b>Cambia el propietario.</b> El nuevo nombre suele elegirlo el comprador; el cambio llega entonces tras la <a href="{L:4845}">transmisión de participaciones</a>.</li>
+<li><b>La empresa tiene una licencia.</b> Las empresas con licencia pueden tener que acordar el cambio de nombre con el regulador.</li>
+</ul>
+## content_blocks_9_title_right
+Otros servicios que prestamos
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4749}">Marcas y patentes</a>: proteger el nuevo nombre como marca</li>
+<li><a href="{L:4981}">Modificación de estatutos</a>: el nombre figura en los estatutos</li>
+<li><a href="{L:4845}">Venta y transmisión de participaciones</a></li>
+<li><a href="{L:4844}">Cambio de miembro del consejo</a></li>
+<li><a href="{L:2149}">Registro de empresa en Estonia</a>: si es más sencillo abrir una empresa nueva para la marca</li>
+<li><a href="{L:2156}">Registro del número de IVA</a>: el número de IVA se mantiene al cambiar el nombre</li>
+<li><a href="{L:2344}">Contabilidad mensual</a></li>
+</ul>
+El nombre de la empresa es a la vez una inscripción en el registro, una marca y un dato en cada factura. Cuando el cambio, la marca y la contabilidad los lleva un mismo proveedor, el nuevo nombre aparece en todas partes a la vez.
+## content_blocks_10_content
+<h2><b>Nombre de la empresa, marca comercial y marca registrada son tres cosas distintas</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Qué</b></td>
+<td><b>Dónde figura</b></td>
+<td><b>Qué protege</b></td>
+<td><b>Quién comprueba</b></td>
+</tr>
+<tr>
+<td>Nombre de la empresa (ärinimi)</td>
+<td>Estatutos y Registro Mercantil</td>
+<td>Otra empresa estonia no puede inscribirse con el mismo nombre o uno similar</td>
+<td>El registrador, solo frente al registro</td>
+</tr>
+<tr>
+<td>Marca comercial</td>
+<td>Sitio web, embalaje, publicidad</td>
+<td>Nada mientras no se registre</td>
+<td>Nadie</td>
+</tr>
+<tr>
+<td>Marca registrada</td>
+<td>Registro de Patendiamet o de la EUIPO</td>
+<td>Derecho exclusivo sobre el signo para productos y servicios concretos</td>
+<td>La oficina y los titulares de marcas anteriores</td>
+</tr>
+</tbody>
+</table>
+El nombre de la empresa puede coincidir con la marca o no. Pero solo una marca registrada le da derecho a prohibir que otros usen su signo.
+<h2><b>Cómo cambiar el nombre de una OÜ estonia: en la práctica</b></h2>
+<h3><b>Proceso paso a paso</b></h3>
+<ol>
+<li><b>Elección y comprobación del nombre.</b> Búsqueda en el e-Business Register y en las bases de marcas de Estonia y la UE.</li>
+<li><b>Acuerdo de socios.</b> Sobre el cambio de nombre y la aprobación de la nueva redacción de los estatutos.</li>
+<li><b>Solicitud al registro.</b> La presenta un miembro del consejo a través del e-Business Register.</li>
+<li><b>Inscripción.</b> Normalmente 1–2 días hábiles; tasa estatal de unos 25 €.</li>
+<li><b>Actualización de datos.</b> Banco, servicios de pago, programa contable, sitio web, contratos, marketplaces.</li>
+</ol>
+<h3><b>Requisitos del nombre</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Requisito</b></td>
+<td><b>Qué significa</b></td>
+</tr>
+<tr>
+<td>Distintividad</td>
+<td>El nombre debe distinguirse claramente de los demás del registro</td>
+</tr>
+<tr>
+<td>Forma jurídica</td>
+<td>Contiene «osaühing» o la abreviatura «OÜ»</td>
+</tr>
+<tr>
+<td>Alfabeto</td>
+<td>Letras latinas; se admiten números y algunos signos</td>
+</tr>
+<tr>
+<td>Veracidad</td>
+<td>El nombre no debe inducir a error sobre la actividad o el estatus</td>
+</tr>
+<tr>
+<td>Palabras protegidas</td>
+<td>Algunas palabras, por ejemplo las relacionadas con banca o seguros, solo se permiten a empresas con licencia</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Qué cambia y qué no</b></h3>
+El código de registro, el número de IVA, las cuentas bancarias, los contratos, las licencias y el historial de la empresa se mantienen. Solo cambia el nombre: automáticamente en todos los registros estatales y, en bancos, servicios de pago y contrapartes, tras la notificación.
+<h3><b>Lista de control tras el cambio</b></h3>
+<ul>
+<li>Banco y servicios de pago: Wise, Revolut, Stripe, PayPal</li>
+<li>Plantillas de facturas y programa contable</li>
+<li>Sitio web, condiciones de uso, política de privacidad</li>
+<li>Marketplaces y cuentas publicitarias</li>
+<li>Contratos con clientes y proveedores clave: notificación</li>
+<li>Dominios y firmas de correo</li>
+</ul>
+<h3><b>Nombre y marca</b></h3>
+Si el nuevo nombre se convierte en marca, regístrelo como marca en Estonia o en la UE. Registrar una empresa no da un derecho exclusivo sobre el nombre fuera del Registro Mercantil. Más información en la página de <a href="{L:4749}">marcas y patentes</a>.
+## content_blocks_11_faq_items_0_question
+¿Cómo se cambia el nombre de una OÜ estonia?
+## content_blocks_11_faq_items_0_answer
+Los socios adoptan un acuerdo de modificación de estatutos y un miembro del consejo presenta la solicitud en el e-Business Register. El nombre cambia desde la inscripción.
+## content_blocks_11_faq_items_1_question
+¿Cuánto cuesta cambiar el nombre de la empresa?
+## content_blocks_11_faq_items_1_answer
+La tasa estatal por modificar los estatutos de una OÜ suele ser de 25 €. A ello se suman la comprobación del nombre y la preparación de documentos.
+## content_blocks_11_faq_items_2_question
+¿Cambian el código de registro o el número de IVA?
+## content_blocks_11_faq_items_2_answer
+No. Solo cambia el nombre.
+## content_blocks_11_faq_items_3_question
+¿Cómo compruebo si un nombre está libre?
+## content_blocks_11_faq_items_3_answer
+Con una búsqueda en el e-Business Register. Por seguridad, conviene revisar también las bases de marcas de Estonia y la UE.
+## content_blocks_11_faq_items_4_question
+¿Puede una empresa llamarse igual que una marca ajena?
+## content_blocks_11_faq_items_4_answer
+El registro puede aceptar ese nombre si no hay una empresa similar inscrita. Pero si la marca está protegida, su titular puede exigir que deje de usarlo.
+## content_blocks_11_faq_items_5_question
+¿Hay que volver a firmar los contratos?
+## content_blocks_11_faq_items_5_answer
+No. Los contratos siguen vigentes, pero conviene informar a las contrapartes del nuevo nombre.
+## content_blocks_11_faq_items_6_question
+¿Debe el nombre incluir OÜ?
+## content_blocks_11_faq_items_6_answer
+Sí, el nombre debe contener «osaühing» o la abreviatura «OÜ».
+## content_blocks_11_faq_items_7_question
+¿Cuánto tarda el cambio de nombre?
+## content_blocks_11_faq_items_7_answer
+Normalmente 1–2 días hábiles tras presentar la solicitud.
+## content_blocks_11_faq_items_8_question
+¿El nuevo nombre protege mi marca?
+## content_blocks_11_faq_items_8_answer
+Solo frente a que otra empresa estonia inscriba el mismo nombre. Para proteger la marca hace falta una marca registrada.
+## content_blocks_12_final_cta_title
+Envíenos sus opciones de nombre y las comprobamos en 1 día
+## content_blocks_12_final_cta_text
+Indique el código de registro, dos o tres opciones de nombre y los mercados en los que trabaja. En un día hábil le diremos qué opciones están libres en el registro, si hay conflicto con marcas y cuánto cuesta el cambio de nombre llave en mano.

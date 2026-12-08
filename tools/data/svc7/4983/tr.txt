@@ -1,0 +1,265 @@
+## _title
+Gerçek faydalanıcı (UBO) bilgilerinin güncellenmesi
+## _slug
+estonya-gercek-faydalanici-ubo-guncelleme
+## rank_math_title
+Estonya şirketinde UBO bilgisi güncelleme %currentyear%
+## rank_math_description
+Estonya şirketinde UBO bilgisi güncelleme: sahiplik şeması, dolaylı paylar, e-Business Register'a bildirim ve bankalarla tutarsızlıkların giderilmesi.
+## rank_math_focus_keyword
+UBO bilgisi güncelleme
+## _step_desc
+Bankanız UBO bilgilerinde tutarsızlık bildirdiyse yazısını gönderin; neyin düzeltilmesi gerektiğini ücretsiz değerlendirelim.
+## content_blocks_0_content
+Her Estonya şirketi, Ticaret Sicilinde gerçek faydalanıcılarını (tegelikud kasusaajad) açıklamak zorundadır: şirkete nihai olarak sahip olan veya onu kontrol eden gerçek kişiler. Tek bir gerçek kişi sahibi olan şirket için bu bir formalitedir. Holding, trust, birden fazla sahiplik katmanı veya muvazaalı ortak bulunan bir şirket için ise hata yapması kolay bir iştir.
+
+Yükümlülük tescille bitmez. Gerçek faydalanıcı değişirse, yönetim kurulu bilgileri 30 gün içinde güncellemelidir. Yılda bir kez bilgiler yıllık raporla birlikte onaylanır. Bankalar ve diğer yükümlüler de sicil bilgilerini kendi bilgileriyle karşılaştırır ve tutarsızlıkları bildirir; ardından hem bankadan hem sicil memurundan sorular gelir.
+<blockquote>Gerçek faydalanıcıları fiili sahiplik ve kontrol yapısına göre belirliyor, dolaylı payları hesaplıyor, bilgileri e-Business Register'a bildiriyor ve bankalar ve sicille tutarsızlıkları gideriyoruz.</blockquote>
+## content_blocks_3_content
+<h3><b>Temel bilgiler</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Konu</b></td>
+<td><b>Pratik açıklama</b></td>
+</tr>
+<tr>
+<td>Gerçek faydalanıcı kimdir</td>
+<td>Şirkete doğrudan veya dolaylı olarak sahip olan ya da onu kontrol eden gerçek kişi</td>
+</tr>
+<tr>
+<td>Sahiplik eşiği</td>
+<td>Kural olarak payların veya oyların %25'inden fazlası, doğrudan veya başka şirketler aracılığıyla</td>
+</tr>
+<tr>
+<td>Başka yollarla kontrol</td>
+<td>Yönetim kurulunu atama hakkı, belirleyici etki, sözleşmeler, trust</td>
+</tr>
+<tr>
+<td>Gerçek faydalanıcı yoksa</td>
+<td>Üst yönetim, yani yönetim kurulu üyeleri belirtilir</td>
+</tr>
+<tr>
+<td>Bilgileri kim bildirir</td>
+<td>Bir yönetim kurulu üyesi e-Business Register üzerinden; başka bir kişi noter aracılığıyla</td>
+</tr>
+<tr>
+<td>Değişiklikte süre</td>
+<td>Yönetim kurulunun değişikliği öğrendiği andan itibaren 30 gün</td>
+</tr>
+<tr>
+<td>Her yıl</td>
+<td>Bilgilerin yıllık raporla birlikte onaylanması</td>
+</tr>
+<tr>
+<td>Sorumluluk</td>
+<td>Bildirim yapmama veya yanlış bilgi: 32.000 €'ya kadar para cezası</td>
+</tr>
+<tr>
+<td>Tutarsızlıklar</td>
+<td>Bankalar ve diğer yükümlüler bildirir; sicil memuru kontrol eder</td>
+</tr>
+<tr>
+<td>Verilere erişim</td>
+<td>UBO verilerine kamuya açık erişim kuralları 2026'da değişti</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+UBO bilgileri nasıl güncellenir: 4 adım
+## content_blocks_4_step_1
+Talep gönderin. Sicil kodu ve sahiplik şeması: zincirdeki tüm şirketler ve kişiler, varsa kontrol sözleşmeleri ve trustlar.
+## content_blocks_4_step_2
+Hesaplamayı alın. Gerçek faydalanıcıları sahiplik ve kontrole göre belirler, dolaylı payları hesaplar ve sicildeki mevcut bilgilerin gerçeği yansıtıp yansıtmadığını kontrol ederiz.
+## content_blocks_4_step_3
+Bildirimi imzalayın. Bir yönetim kurulu üyesi e-Business Register bildirimini dijital imzayla imzalar; yönetim kurulu sistemde değilse noter aracılığıyla yapılır.
+## content_blocks_4_step_4
+Bilgileri bildirir, tutarsızlıkları kapatırız. Sicilde güncelleme, bankaya veya sicil memuruna yanıt, yıllık onay hatırlatması.
+## content_blocks_6_tariff_title
+Hizmet paketleri
+## content_blocks_6_tariff_items_0_name
+"UBO Güncelleme" paketi
+## content_blocks_6_tariff_items_0_package_items
+<li>Sicildeki mevcut bilgilerin kontrolü
+<li>Güncellenmiş bilgilerin e-Business Register'a bildirilmesi
+<li>Kaydın onaylanması</li>
+## content_blocks_6_tariff_items_1_name
+"Karmaşık Yapı" paketi (önerilen)
+## content_blocks_6_tariff_items_1_package_items
+<li>"UBO Güncelleme" paketindeki her şey
+<li>Sahiplik şeması ve dolaylı payların hesaplanması
+<li>Başka yollarla kontrolün analizi: sözleşmeler, yönetim kurulunu atama hakları
+<li>Trustlar, vakıflar ve diğer karmaşık sahiplik yapıları
+<li>Banka için yapıyı kanıtlayan belgeler</li>
+## content_blocks_6_tariff_items_2_name
+"Tutarsızlıklar ve İncelemeler" paketi
+## content_blocks_6_tariff_items_2_package_items
+<li>Bankadan veya sicil memurundan gelen tutarsızlık bildiriminin analizi
+<li>Sicil bilgilerinin düzeltilmesi
+<li>Bankaya, ödeme hizmetine veya sicil memuruna yanıt
+<li>Verilmemiş yıllık raporlar nedeniyle geçmiş yılların onaylarının tamamlanması</li>
+## content_blocks_7_title_right
+Kilit nokta: UBO sorunları sicilde değil, bankada başlar
+## content_blocks_7_text_right
+Sicil, yönetim kurulunun bildirdiği bilgileri kabul eder. Bu bilgileri başkaları kontrol eder ve hatayı büyük olasılıkla sicil memurundan değil, başka birinden öğrenirsiniz.
+<ul>
+<li><b>Bankalar ve ödeme hizmetleri bilgileri karşılaştırır.</b> Müşteri incelemesinde banka sicil bilgilerini kendi bilgileriyle karşılaştırır. Uyuşmazlarsa sicile tutarsızlık bildirir ve şirketten açıklama ister; bazen işlemleri de kısıtlar.</li>
+<li><b>Değişiklikler 30 gün içinde.</b> Pay devrettiniz, holding kurdunuz, kontrol sözleşmesini değiştirdiniz: süre başladı. Birçok kişi bu yükümlülüğü ancak bir sonraki yıllık raporda öğrenir.</li>
+<li><b>Yıllık onay.</b> Bilgiler yıllık raporla birlikte onaylanır. Verilmemiş bir rapor, onaylanmamış UBO bilgisi demektir.</li>
+<li><b>Yurt dışında holding.</b> Ortak yabancı bir şirketse, şirketin kendisi değil arkasındaki kişiler belirtilir. Gerçek kişiler yerine holdingi belirtmek sık yapılan bir hatadır.</li>
+</ul>
+<b>Pratik sonuç:</b> UBO bilgileriniz bankanın gördüğüyle örtüşmelidir. Sahiplik şemasını bankanın kurduğu gibi kurar, incelemeye dayanan bilgiler bildiririz.
+## content_blocks_8_title_left
+UBO güncellemesi ne zaman gerekmez, ne zaman yetmez
+## content_blocks_8_text_left
+<ul>
+<li><b>Yalnızca yönetim kurulu değişiyor.</b> Sahipler ve kontrol aynı kalıyorsa UBO bilgilerini güncellemek gerekmez; üst yönetim gerçek faydalanıcı olarak belirtilmişse durum farklıdır.</li>
+<li><b>Pay eşiği aşmadan değişiyor.</b> %40'lık bir ortak %35'lik ortak olursa gerçek faydalanıcı değişmez, ancak pay büyüklüğünün güncellenmesi gerekir.</li>
+<li><b>Gerçek faydalanıcı Ukrayna'da mukim.</b> Estonya sicilinin yanı sıra Ukrayna'da kontrollü yabancı şirket yükümlülükleri vardır. Ayrıntılar <a href="{L:4757}">Ukraynalı girişimciler</a> sayfasında.</li>
+<li><b>Şirket satılıyor.</b> UBO güncellemesi işlemin bir parçasıdır; bkz. <a href="{L:4845}">pay devri</a>.</li>
+<li><b>Yapı karmaşık ve sık değişiyor.</b> Tek seferlik bildirim yetmez; gruptaki her değişiklikte düzenli kontrol gerekir.</li>
+</ul>
+## content_blocks_9_title_right
+Sunduğumuz diğer hizmetler
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4845}">Payların satışı ve devri</a>: UBO güncellemesinin başlıca nedeni</li>
+<li><a href="{L:4846}">Sermaye artırımı ve ihraç</a>: yeni ortağın girişi</li>
+<li><a href="{L:4847}">Sermaye azaltımı</a>: ortağın çıkışı</li>
+<li><a href="{L:4844}">Yönetim kurulu üyesi değişikliği</a></li>
+<li><a href="{L:2189}">Holding yapısı</a></li>
+<li><a href="{L:1372}">Yıllık rapor</a>: yıllık onay</li>
+<li><a href="{L:1620}">Estonya şirketi için banka hesabı nasıl açılır</a></li>
+</ul>
+Gerçek faydalanıcı bilgileri paylar, sermaye ve grup yapısıyla birlikte değişir. Tüm bu değişiklikleri tek bir sağlayıcı yürüttüğünde UBO, bankadan yazı geldikten altı ay sonra değil, aynı işlemde güncellenir.
+## content_blocks_10_content
+<h2><b>Kim gerçek faydalanıcı sayılır: doğrudan ve dolaylı sahiplik</b></h2>
+Gerçek faydalanıcı her zaman bir gerçek kişidir. Paylar bir şirkete aitse, zinciri kişilere kadar izlemek ve her seviyede payları çarpmak gerekir.
+<table>
+<tbody>
+<tr>
+<td><b>Yapı</b></td>
+<td><b>Nasıl hesaplanır</b></td>
+<td><b>Sonuç</b></td>
+</tr>
+<tr>
+<td>Ivan OÜ'nun %100'üne doğrudan sahip</td>
+<td>Doğrudan pay</td>
+<td>Ivan gerçek faydalanıcıdır</td>
+</tr>
+<tr>
+<td>Ivan bir holdingin %60'ına, holding OÜ'nun %100'üne sahip</td>
+<td>%60 × %100 = %60</td>
+<td>Ivan gerçek faydalanıcıdır</td>
+</tr>
+<tr>
+<td>Anna B şirketinin %70'ine, B şirketi OÜ A'nın %30'una sahip</td>
+<td>%70 × %30 = %21</td>
+<td>Tek başına Anna eşiği aşmaz</td>
+</tr>
+<tr>
+<td>Anna ayrıca OÜ A'nın %10'una doğrudan sahip</td>
+<td>%21 + %10 = %31</td>
+<td>Anna gerçek faydalanıcıdır</td>
+</tr>
+<tr>
+<td>Kimsenin %25'ten fazlası veya kontrolü yok</td>
+<td>—</td>
+<td>Yönetim kurulu üyeleri üst yönetim olarak belirtilir</td>
+</tr>
+</tbody>
+</table>
+Payların yanı sıra başka yollarla kontrol de dikkate alınır: yönetim kurulunun çoğunluğunu atama hakkı, sözleşmeye dayalı belirleyici etki, bir trustta üstlenilen rol. Muvazaalı ortak gerçek faydalanıcı değildir; gerçek faydalanıcı, onun adına hareket ettiği kişidir.
+## content_blocks_11_content
+<h2><b>Estonya şirketinin gerçek faydalanıcı bilgileri nasıl güncellenir: uygulamada</b></h2>
+<h3><b>Bilgiler ne zaman güncellenmelidir</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Olay</b></td>
+<td><b>UBO güncellemesi gerekir mi</b></td>
+</tr>
+<tr>
+<td>Payın yeni bir ortağa devri</td>
+<td>Evet, %25'ten fazla paya veya kontrole sahip kişiler değişiyorsa</td>
+</tr>
+<tr>
+<td>Yatırımcının sermaye artırımıyla girişi</td>
+<td>Evet, pay dağılımı veya kontrol değişiyorsa</td>
+</tr>
+<tr>
+<td>OÜ'nun üzerinde holding kurulması</td>
+<td>Evet: gerçek faydalanıcılar aynıdır ama sahiplik biçimi değişir</td>
+</tr>
+<tr>
+<td>Ortağın çıkışı</td>
+<td>Evet</td>
+</tr>
+<tr>
+<td>Yönetim kurulu üyesi değişikliği</td>
+<td>Yalnızca üst yönetim gerçek faydalanıcı olarak belirtilmişse</td>
+</tr>
+<tr>
+<td>Gerçek faydalanıcının adının veya vatandaşlığının değişmesi</td>
+<td>Evet</td>
+</tr>
+<tr>
+<td>Hiçbir şey değişmedi</td>
+<td>Yıllık raporla birlikte yılda bir kez onay</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Bildirim süreci</b></h3>
+<ol>
+<li>Gerçek kişilere kadar sahiplik ve kontrol şeması.</li>
+<li>Doğrudan ve dolaylı payların hesaplanması.</li>
+<li>Gerçek faydalanıcıların ve kontrol biçiminin belirlenmesi.</li>
+<li>Bilgilerin bir yönetim kurulu üyesi tarafından e-Business Register üzerinden ya da başka bir kişi bildiriyorsa noter aracılığıyla bildirilmesi.</li>
+<li>Bilgilerin doğru görüntülendiğinin kontrolü.</li>
+</ol>
+<h3><b>Süreler ve sorumluluk</b></h3>
+Değişiklikler, yönetim kurulunun bunları öğrendiği andan itibaren 30 gün içinde bildirilir. Bilgiler değişmediyse doğrulukları yılda bir kez yıllık raporla birlikte onaylanır. Gerçek faydalanıcı bilgilerinin verilmemesi veya yanlış verilmesi 32.000 €'ya kadar para cezası gerektirir.
+<h3><b>Tutarsızlıklar</b></h3>
+Bankalar, ödeme kuruluşları ve diğer yükümlüler sicil bilgilerinin kendi bilgileriyle uyuşmadığını tespit ettiğinde tutarsızlık bildirir. Sicil memuru bildirimi inceler ve şirketten açıklama ister. Bu arada banka belge talep edebilir ve işlemleri kısıtlayabilir. Bu nedenle bilgileri bankanın incelemesinden önce düzeltmek, sonra düzeltmekten daha hızlıdır.
+<h3><b>Gerçek faydalanıcı verilerine erişim</b></h3>
+AB Adalet Divanı'nın gerçek faydalanıcı sicillerinin kamuya açıklığına ilişkin kararından sonra Estonya, UBO verilerini kimin ve nasıl görebileceğini yeniden düzenliyor. Erişim kuralları 2026'da değişti, değişikliklerin bir kısmı ertelendi. Bu, şirketin bilgileri bildirme ve güncelleme yükümlülüğünü etkilemez.
+## content_blocks_12_faq_items_0_question
+Gerçek faydalanıcı kimdir?
+## content_blocks_12_faq_items_0_answer
+Şirketin paylarının veya oylarının %25'inden fazlasına doğrudan ya da dolaylı olarak sahip olan veya şirketi başka yollarla kontrol eden gerçek kişi.
+## content_blocks_12_faq_items_1_question
+Şirkette %25'ten fazla paya sahip gerçek faydalanıcı yoksa ne olur?
+## content_blocks_12_faq_items_1_answer
+Üst yönetim, genellikle yönetim kurulu üyeleri belirtilir.
+## content_blocks_12_faq_items_2_question
+Bilgiler hangi süre içinde güncellenmelidir?
+## content_blocks_12_faq_items_2_answer
+Yönetim kurulunun değişikliği öğrendiği andan itibaren 30 gün içinde.
+## content_blocks_12_faq_items_3_question
+Hiçbir şey değişmediyse bilgilerin onaylanması gerekir mi?
+## content_blocks_12_faq_items_3_answer
+Evet, yılda bir kez yıllık raporla birlikte.
+## content_blocks_12_faq_items_4_question
+Bilgileri kim bildirir?
+## content_blocks_12_faq_items_4_answer
+Bir yönetim kurulu üyesi e-Business Register üzerinden. Başka bir kişi yalnızca noter aracılığıyla.
+## content_blocks_12_faq_items_5_question
+Bildirim yapmamanın cezası nedir?
+## content_blocks_12_faq_items_5_answer
+Bilgi vermeme veya yanlış bilgi verme için 32.000 €'ya kadar.
+## content_blocks_12_faq_items_6_question
+Yabancı holding şirketinin belirtilmesi gerekir mi?
+## content_blocks_12_faq_items_6_answer
+Hayır. Holdingin arkasındaki gerçek kişiler belirtilir.
+## content_blocks_12_faq_items_7_question
+Banka UBO bilgilerinde tutarsızlık bildirdi. Ne yapmalı?
+## content_blocks_12_faq_items_7_answer
+Sicil bilgilerini kontrol etmek, gerekirse düzeltmek ve bankaya sahiplik yapısına ilişkin belgelerle yanıt vermek.
+## content_blocks_12_faq_items_8_question
+Yönetim kurulu üyesi değişince UBO bilgileri değişir mi?
+## content_blocks_12_faq_items_8_answer
+Genellikle hayır; yalnızca üst yönetim gerçek faydalanıcı olarak belirtilmişse.
+## content_blocks_13_final_cta_title
+Sahiplik şemanızı gönderin, UBO bilgilerinizi 1 günde kontrol edelim
+## content_blocks_13_final_cta_text
+Sicil kodunu ve zincirdeki tüm ortakları, şirketleri ve kişileri belirtin. Bir iş günü içinde kimin gerçek faydalanıcı olarak belirtilmesi gerektiğini, sicil bilgilerinin gerçeği yansıtıp yansıtmadığını ve güncellemenin ne kadar tuttuğunu söyleyelim.

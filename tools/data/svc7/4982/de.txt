@@ -1,0 +1,256 @@
+## _title
+Änderung der Firma einer estnischen Gesellschaft
+## _slug
+firmenname-aendern-estland
+## rank_math_title
+Firmenname ändern in Estland: OÜ im Register %currentyear%
+## rank_math_description
+Firmenname ändern in Estland für eine OÜ: Namens- und Markenprüfung, Gesellschafterbeschluss, neue Satzung und Eintragung im Handelsregister in 1–2 Tagen.
+## rank_math_focus_keyword
+Firmenname ändern in Estland
+## _step_desc
+Senden Sie uns Ihre Namensvorschläge: Wir prüfen kostenlos, ob sie im Register frei sind.
+## content_blocks_0_content
+Die Firma einer estnischen Gesellschaft (ärinimi) steht in der Satzung und im Handelsregister. Sie lässt sich jederzeit ändern: Registercode, USt-IdNr., Verträge und Geschichte der Gesellschaft bleiben gleich, nur der Name ändert sich. Das geschieht beim Rebranding, nach einem Verkauf, beim Eintritt in einen neuen Markt oder wenn der alte Name stört, etwa weil er mit einer fremden Marke übereinstimmt.
+
+Das Register prüft den neuen Namen: Er muss sich klar von anderen Firmen unterscheiden, darf nicht irreführen und muss die Rechtsform angeben. Vor dem Hauptrisiko schützt die Registerprüfung aber nicht: dem Konflikt mit einer Marke. Ein vom Register akzeptierter Name kann dennoch fremde Markenrechte verletzen.
+<blockquote>Wir prüfen den neuen Namen im Register und in Markendatenbanken, bereiten den Beschluss zur Satzungsänderung vor, reichen den Antrag ein und helfen, die Firmendaten überall zu aktualisieren, wo sie verwendet werden.</blockquote>
+## content_blocks_3_content
+<h3><b>Wichtige Fakten</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Thema</b></td>
+<td><b>Praktische Erläuterung</b></td>
+</tr>
+<tr>
+<td>Wo die Firma steht</td>
+<td>In der Satzung und im Handelsregister</td>
+</tr>
+<tr>
+<td>Wie sie geändert wird</td>
+<td>Gesellschafterbeschluss zur Satzungsänderung + Antrag beim Register</td>
+</tr>
+<tr>
+<td>Anforderungen an den Namen</td>
+<td>Klar unterscheidbar, nicht irreführend, mit Rechtsformzusatz „osaühing“ oder „OÜ“</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Lateinische Buchstaben</td>
+</tr>
+<tr>
+<td>Prüfung</td>
+<td>Namenssuche im e-Business Register vor dem Antrag</td>
+</tr>
+<tr>
+<td>Marke</td>
+<td>Das Register prüft keine Markenkonflikte; das ist Sache des Antragstellers</td>
+</tr>
+<tr>
+<td>Staatsgebühr</td>
+<td>Satzungsänderung einer OÜ: in der Regel 25 €</td>
+</tr>
+<tr>
+<td>Was gleich bleibt</td>
+<td>Registercode, USt-IdNr., Verträge, Konten, Geschichte</td>
+</tr>
+<tr>
+<td>Was danach zu aktualisieren ist</td>
+<td>Bank, Zahlungsdienste, Rechnungen, Website, Verträge, Marktplätze</td>
+</tr>
+<tr>
+<td>Rechte in e-MTA</td>
+<td>Bleiben erhalten: Nur der angezeigte Name ändert sich</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+So ändern Sie den Firmennamen: 4 Schritte
+## content_blocks_4_step_1
+Anfrage senden. Registercode und zwei oder drei neue Namensvorschläge, Märkte und Tätigkeitsbereich.
+## content_blocks_4_step_2
+Prüfung erhalten. Wir prüfen die Vorschläge im Handelsregister sowie in den estnischen und EU-Markendatenbanken und sagen, welcher am sichersten ist.
+## content_blocks_4_step_3
+Beschluss und Satzung unterzeichnen. Gesellschafterbeschluss und neue Satzungsfassung, digital signiert.
+## content_blocks_4_step_4
+Wir reichen ein und aktualisieren die Firmendaten. Registereintrag, Liste der Stellen, an denen der Name zu ändern ist, Unterlagen für Bank und Zahlungsdienste.
+## content_blocks_6_tariff_title
+Leistungspakete
+## content_blocks_6_tariff_items_0_name
+Paket „Namensänderung“
+## content_blocks_6_tariff_items_0_package_items
+<li>Namensprüfung im Handelsregister
+<li>Gesellschafterbeschluss und neue Satzungsfassung
+<li>Antrag und Überwachung der Eintragung</li>
+## content_blocks_6_tariff_items_1_name
+Paket „Rebranding aus einer Hand“ (empfohlen)
+## content_blocks_6_tariff_items_1_package_items
+<li>Alles aus dem Paket „Namensänderung“
+<li>Prüfung der Vorschläge in den estnischen und EU-Markendatenbanken
+<li>Bewertung des Konfliktrisikos mit fremden Marken
+<li>Liste der zu aktualisierenden Firmendaten und Dokumente
+<li>Schreiben an Bank, Zahlungsdienste und Geschäftspartner</li>
+## content_blocks_6_tariff_items_2_name
+Paket „Name + Marke“
+## content_blocks_6_tariff_items_2_package_items
+<li>Alles aus dem Paket „Rebranding aus einer Hand“
+<li>Markenanmeldung in Estland oder der EU
+<li>Auswahl der Klassen für Ihre Waren und Dienstleistungen
+<li>Begleitung bis zur Eintragung der Marke</li>
+## content_blocks_7_title_right
+Die Kernaussage: Dass das Register einen Namen annimmt, heißt nicht, dass Sie ihn nutzen dürfen
+## content_blocks_7_text_right
+Das Register prüft den neuen Namen nur gegen das Handelsregister: ob es eine Gesellschaft mit gleichem oder ähnlichem Namen gibt. Marken, Domains und Marken im Ausland prüft es nicht.
+<ul>
+<li><b>Markenkonflikt.</b> Stimmt Ihr neuer Name mit einer fremden eingetragenen Marke in derselben Branche überein, kann der Inhaber verlangen, dass Sie ihn nicht mehr verwenden, auch wenn das Register den Namen angenommen hat.</li>
+<li><b>Marktplätze und Zahlungsdienste.</b> Amazon, Stripe und Banken prüfen, ob der Name im Register mit dem Konto übereinstimmt. Eine Abweichung nach der Umbenennung ist ein häufiger Sperrgrund.</li>
+<li><b>Rechnungen und Umsatzsteuer.</b> Nach der Eintragung ausgestellte Rechnungen müssen den neuen Namen tragen. Alte Vorlagen in der Buchhaltungssoftware sind eine Fehlerquelle.</li>
+<li><b>Verträge.</b> Verträge müssen nicht neu geschlossen werden, Geschäftspartner sollten aber informiert werden, damit Zahlungen und Dokumente auf den neuen Namen laufen.</li>
+</ul>
+<b>Praktisches Fazit:</b> Der neue Name muss im Register und bei Marken geprüft und nach der Eintragung überall aktualisiert werden, wo er verwendet wird. Wir erledigen alle drei Schritte.
+## content_blocks_8_title_left
+Wann eine Namensänderung nicht nötig ist und wann sie nicht ausreicht
+## content_blocks_8_text_left
+<ul>
+<li><b>Sie brauchen eine neue Marke, keinen neuen Firmennamen.</b> Eine Gesellschaft kann unter einer Marke auftreten, die von ihrer eingetragenen Firma abweicht. Dann genügt die Eintragung der Marke als <a href="{L:4749}">Markenrecht</a>.</li>
+<li><b>Der Name ist vergeben.</b> Steht der Name bereits im Register, wird er nicht eingetragen; Sie brauchen eine andere Variante.</li>
+<li><b>Sie brauchen Markenschutz in der EU.</b> Die Firma schützt nur davor, dass derselbe Name in Estland eingetragen wird. Schutz am Markt erfordert eine Marke.</li>
+<li><b>Der Eigentümer wechselt.</b> Den neuen Namen wählt oft der Käufer; die Umbenennung folgt dann auf die <a href="{L:4845}">Anteilsübertragung</a>.</li>
+<li><b>Die Gesellschaft hat eine Lizenz.</b> Lizenzierte Gesellschaften müssen eine Namensänderung unter Umständen mit der Aufsicht abstimmen.</li>
+</ul>
+## content_blocks_9_title_right
+Weitere Leistungen von uns
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4749}">Marken und Patente</a>: Schutz des neuen Namens als Marke</li>
+<li><a href="{L:4981}">Satzungsänderung</a>: Die Firma steht in der Satzung</li>
+<li><a href="{L:4845}">Verkauf und Übertragung von Anteilen</a></li>
+<li><a href="{L:4844}">Wechsel des Vorstandsmitglieds</a></li>
+<li><a href="{L:2149}">Firmengründung in Estland</a>: wenn eine neue Gesellschaft für die Marke einfacher ist</li>
+<li><a href="{L:2156}">Registrierung der USt-IdNr.</a>: Die USt-IdNr. bleibt bei einer Namensänderung erhalten</li>
+<li><a href="{L:2344}">Monatliche Buchhaltung</a></li>
+</ul>
+Die Firma ist Registereintrag, Marke und Angabe auf jeder Rechnung zugleich. Wenn Umbenennung, Marke und Buchhaltung bei einem Anbieter liegen, erscheint der neue Name überall gleichzeitig.
+## content_blocks_10_content
+<h2><b>Firma, Marke und eingetragene Marke sind drei verschiedene Dinge</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Was</b></td>
+<td><b>Wo eingetragen</b></td>
+<td><b>Was es schützt</b></td>
+<td><b>Wer prüft</b></td>
+</tr>
+<tr>
+<td>Firma (ärinimi)</td>
+<td>Satzung und Handelsregister</td>
+<td>Eine andere estnische Gesellschaft kann sich nicht unter demselben oder einem ähnlichen Namen eintragen</td>
+<td>Das Register, nur gegen das Register</td>
+</tr>
+<tr>
+<td>Marke im Auftritt</td>
+<td>Website, Verpackung, Werbung</td>
+<td>Nichts, solange nicht eingetragen</td>
+<td>Niemand</td>
+</tr>
+<tr>
+<td>Eingetragene Marke</td>
+<td>Register von Patendiamet oder EUIPO</td>
+<td>Ausschließliches Recht am Zeichen für bestimmte Waren und Dienstleistungen</td>
+<td>Das Amt und Inhaber älterer Marken</td>
+</tr>
+</tbody>
+</table>
+Die Firma kann mit der Marke übereinstimmen oder davon abweichen. Aber nur eine eingetragene Marke gibt Ihnen das Recht, anderen die Nutzung Ihres Zeichens zu untersagen.
+<h2><b>So ändern Sie die Firma einer estnischen OÜ: Praxis</b></h2>
+<h3><b>Ablauf Schritt für Schritt</b></h3>
+<ol>
+<li><b>Auswahl und Prüfung des Namens.</b> Suche im e-Business Register und in den estnischen und EU-Markendatenbanken.</li>
+<li><b>Gesellschafterbeschluss.</b> Über die Namensänderung und die Genehmigung der neuen Satzungsfassung.</li>
+<li><b>Antrag beim Register.</b> Durch ein Vorstandsmitglied über das e-Business Register.</li>
+<li><b>Eintragung.</b> In der Regel 1–2 Werktage; Staatsgebühr etwa 25 €.</li>
+<li><b>Aktualisierung der Firmendaten.</b> Bank, Zahlungsdienste, Buchhaltungssoftware, Website, Verträge, Marktplätze.</li>
+</ol>
+<h3><b>Anforderungen an den Namen</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Anforderung</b></td>
+<td><b>Was das bedeutet</b></td>
+</tr>
+<tr>
+<td>Unterscheidbarkeit</td>
+<td>Der Name muss sich klar von anderen Namen im Register unterscheiden</td>
+</tr>
+<tr>
+<td>Rechtsform</td>
+<td>Enthält „osaühing“ oder die Abkürzung „OÜ“</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Lateinische Buchstaben; Ziffern und einige Zeichen sind zulässig</td>
+</tr>
+<tr>
+<td>Wahrheit</td>
+<td>Der Name darf nicht über Tätigkeit oder Status irreführen</td>
+</tr>
+<tr>
+<td>Geschützte Begriffe</td>
+<td>Bestimmte Wörter, etwa aus dem Bank- oder Versicherungsbereich, sind nur lizenzierten Gesellschaften erlaubt</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Was sich ändert und was nicht</b></h3>
+Registercode, USt-IdNr., Bankkonten, Verträge, Lizenzen und die Geschichte der Gesellschaft bleiben gleich. Nur der Name ändert sich: in allen staatlichen Registern automatisch, bei Banken, Zahlungsdiensten und Geschäftspartnern nach Mitteilung.
+<h3><b>Checkliste nach der Umbenennung</b></h3>
+<ul>
+<li>Bank und Zahlungsdienste: Wise, Revolut, Stripe, PayPal</li>
+<li>Rechnungsvorlagen und Buchhaltungssoftware</li>
+<li>Website, Nutzungsbedingungen, Datenschutzerklärung</li>
+<li>Marktplätze und Werbekonten</li>
+<li>Verträge mit wichtigen Kunden und Lieferanten: Mitteilung</li>
+<li>Domains und E-Mail-Signaturen</li>
+</ul>
+<h3><b>Firma und Marke</b></h3>
+Wird der neue Name zur Marke, melden Sie ihn als Marke in Estland oder der EU an. Die Gründung einer Gesellschaft gibt kein ausschließliches Recht am Namen außerhalb des Handelsregisters. Mehr dazu auf der Seite <a href="{L:4749}">Marken und Patente</a>.
+## content_blocks_11_faq_items_0_question
+Wie ändere ich den Firmennamen einer estnischen OÜ?
+## content_blocks_11_faq_items_0_answer
+Die Gesellschafter beschließen eine Satzungsänderung, und ein Vorstandsmitglied reicht den Antrag im e-Business Register ein. Der Name ändert sich mit der Eintragung.
+## content_blocks_11_faq_items_1_question
+Was kostet eine Änderung des Firmennamens?
+## content_blocks_11_faq_items_1_answer
+Die Staatsgebühr für die Satzungsänderung einer OÜ beträgt in der Regel 25 €. Hinzu kommen Namensprüfung und Dokumente.
+## content_blocks_11_faq_items_2_question
+Ändern sich Registercode oder USt-IdNr.?
+## content_blocks_11_faq_items_2_answer
+Nein. Nur der Name ändert sich.
+## content_blocks_11_faq_items_3_question
+Wie prüfe ich, ob ein Name frei ist?
+## content_blocks_11_faq_items_3_answer
+Mit einer Suche im e-Business Register. Sicherheitshalber sollten Sie auch die estnischen und EU-Markendatenbanken prüfen.
+## content_blocks_11_faq_items_4_question
+Darf eine Gesellschaft so heißen wie eine fremde Marke?
+## content_blocks_11_faq_items_4_answer
+Das Register kann einen solchen Namen annehmen, wenn keine ähnliche Gesellschaft eingetragen ist. Ist die Marke aber geschützt, kann der Inhaber verlangen, dass Sie die Nutzung einstellen.
+## content_blocks_11_faq_items_5_question
+Müssen Verträge neu unterzeichnet werden?
+## content_blocks_11_faq_items_5_answer
+Nein. Die Verträge gelten weiter, Geschäftspartner sollten aber über den neuen Namen informiert werden.
+## content_blocks_11_faq_items_6_question
+Muss der Name „OÜ“ enthalten?
+## content_blocks_11_faq_items_6_answer
+Ja, der Name muss „osaühing“ oder die Abkürzung „OÜ“ enthalten.
+## content_blocks_11_faq_items_7_question
+Wie lange dauert eine Änderung des Firmennamens?
+## content_blocks_11_faq_items_7_answer
+In der Regel 1–2 Werktage nach dem Antrag.
+## content_blocks_11_faq_items_8_question
+Schützt der neue Name meine Marke?
+## content_blocks_11_faq_items_8_answer
+Nur davor, dass eine andere estnische Gesellschaft denselben Namen einträgt. Markenschutz erfordert eine eingetragene Marke.
+## content_blocks_12_final_cta_title
+Senden Sie uns Ihre Namensvorschläge: Wir prüfen sie in 1 Tag
+## content_blocks_12_final_cta_text
+Nennen Sie Registercode, zwei oder drei neue Namensvorschläge und Ihre Märkte. Innerhalb eines Werktags sagen wir Ihnen, welche Vorschläge im Register frei sind, ob ein Markenkonflikt besteht und was die Namensänderung aus einer Hand kostet.

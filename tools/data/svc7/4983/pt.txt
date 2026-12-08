@@ -1,0 +1,265 @@
+## _title
+Atualização dos dados dos beneficiários efetivos (UBO)
+## _slug
+atualizacao-beneficiarios-efetivos-ubo-estonia
+## rank_math_title
+Atualização dos dados UBO de uma empresa estoniana %currentyear%
+## rank_math_description
+Atualização dos dados UBO de uma empresa estoniana: esquema de propriedade, participações indiretas, registo no e-Business Register e divergências com bancos.
+## rank_math_focus_keyword
+Atualização dos dados UBO
+## _step_desc
+Se o seu banco comunicou uma divergência nos dados UBO, envie-nos a carta e avaliamos gratuitamente o que é preciso corrigir.
+## content_blocks_0_content
+Todas as empresas estonianas têm de declarar no Registo Comercial os seus beneficiários efetivos (tegelikud kasusaajad): as pessoas singulares que, em última instância, as detêm ou controlam. Para uma empresa com um único sócio pessoa singular é uma formalidade. Para uma empresa com holding, trust, vários níveis de propriedade ou um sócio fiduciário, é uma tarefa em que é fácil errar.
+
+A obrigação não termina com o registo. Se um beneficiário efetivo mudar, a administração deve atualizar os dados no prazo de 30 dias. Uma vez por ano os dados são confirmados com as contas anuais. E os bancos e outras entidades obrigadas comparam os dados do registo com os seus e comunicam divergências; depois chegam perguntas do banco e do conservador.
+<blockquote>Identificamos os beneficiários efetivos com base na estrutura real de propriedade e controlo, calculamos as participações indiretas, submetemos os dados no e-Business Register e resolvemos divergências com bancos e com o registo.</blockquote>
+## content_blocks_3_content
+<h3><b>Factos essenciais</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Tema</b></td>
+<td><b>Explicação prática</b></td>
+</tr>
+<tr>
+<td>Quem é beneficiário efetivo</td>
+<td>Uma pessoa singular que detém ou controla a empresa, direta ou indiretamente</td>
+</tr>
+<tr>
+<td>Limiar de detenção</td>
+<td>Em regra, mais de 25% das quotas ou votos, diretamente ou através de outras sociedades</td>
+</tr>
+<tr>
+<td>Controlo por outros meios</td>
+<td>Direito de nomear a administração, influência determinante, contratos, trust</td>
+</tr>
+<tr>
+<td>Se não houver beneficiário</td>
+<td>Indica-se a direção de topo: os membros da administração</td>
+</tr>
+<tr>
+<td>Quem submete os dados</td>
+<td>Um membro da administração através do e-Business Register; outra pessoa, através de notário</td>
+</tr>
+<tr>
+<td>Prazo após alteração</td>
+<td>30 dias a contar do momento em que a administração teve conhecimento</td>
+</tr>
+<tr>
+<td>Todos os anos</td>
+<td>Confirmação dos dados com as contas anuais</td>
+</tr>
+<tr>
+<td>Responsabilidade</td>
+<td>Falta de declaração ou dados falsos: coima até 32 000 €</td>
+</tr>
+<tr>
+<td>Divergências</td>
+<td>Bancos e outras entidades obrigadas comunicam-nas; o conservador verifica-as</td>
+</tr>
+<tr>
+<td>Acesso aos dados</td>
+<td>As regras de acesso público aos dados UBO mudaram em 2026</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Como atualizar os dados UBO: 4 passos
+## content_blocks_4_step_1
+Envie um pedido. O código de registo e o esquema de propriedade: todas as sociedades e pessoas da cadeia, contratos de controlo e trusts, se existirem.
+## content_blocks_4_step_2
+Receba o cálculo. Identificamos os beneficiários por propriedade e controlo, calculamos as participações indiretas e verificamos se os dados atuais do registo correspondem à realidade.
+## content_blocks_4_step_3
+Assine a declaração. Um membro da administração assina digitalmente a submissão no e-Business Register; se a administração não estiver no sistema, faz-se através de notário.
+## content_blocks_4_step_4
+Submetemos os dados e resolvemos divergências. Atualização no registo, resposta ao banco ou ao conservador e lembrete da confirmação anual.
+## content_blocks_6_tariff_title
+Pacotes de serviços
+## content_blocks_6_tariff_items_0_name
+Pacote «Atualização UBO»
+## content_blocks_6_tariff_items_0_package_items
+<li>Verificação dos dados atuais do registo
+<li>Submissão dos dados atualizados no e-Business Register
+<li>Confirmação do registo</li>
+## content_blocks_6_tariff_items_1_name
+Pacote «Estrutura complexa» (recomendado)
+## content_blocks_6_tariff_items_1_package_items
+<li>Tudo o que inclui o pacote «Atualização UBO»
+<li>Esquema de propriedade e cálculo das participações indiretas
+<li>Análise do controlo por outros meios: contratos, direitos de nomeação da administração
+<li>Trusts, fundações e outras estruturas de propriedade complexas
+<li>Documentos comprovativos da estrutura para o banco</li>
+## content_blocks_6_tariff_items_2_name
+Pacote «Divergências e verificações»
+## content_blocks_6_tariff_items_2_package_items
+<li>Análise da comunicação de divergência do banco ou do conservador
+<li>Correção dos dados do registo
+<li>Resposta ao banco, ao serviço de pagamento ou ao conservador
+<li>Recuperação de confirmações de anos anteriores quando as contas anuais não foram entregues</li>
+## content_blocks_7_title_right
+Ponto-chave: os problemas com o UBO começam no banco, não no registo
+## content_blocks_7_text_right
+O registo aceita os dados submetidos pela administração. Quem os verifica são outros, e o mais provável é que não saiba do erro pelo conservador.
+<ul>
+<li><b>Bancos e serviços de pagamento comparam os dados.</b> Na revisão do cliente, o banco compara os dados do registo com os seus. Se não coincidirem, comunica a divergência ao registo e pede explicações à empresa, por vezes limitando as operações.</li>
+<li><b>Alterações em 30 dias.</b> Transmitiu uma quota, criou uma holding ou alterou um contrato de controlo: o prazo começou. Muitos só descobrem esta obrigação nas contas anuais seguintes.</li>
+<li><b>Confirmação anual.</b> Os dados são confirmados com as contas anuais. Contas não entregues significam também dados UBO não confirmados.</li>
+<li><b>Holding no estrangeiro.</b> Se o sócio for uma sociedade estrangeira, indicam-se as pessoas por detrás dela, e não a sociedade. Indicar a holding em vez das pessoas singulares é um erro frequente.</li>
+</ul>
+<b>Conclusão prática:</b> os dados UBO devem coincidir com o que o banco vê. Construímos o esquema de propriedade como o banco o constrói e submetemos dados que resistem à verificação.
+## content_blocks_8_title_left
+Quando não é preciso atualizar o UBO e quando não basta
+## content_blocks_8_text_left
+<ul>
+<li><b>Só muda a administração.</b> Se os proprietários e o controlo se mantêm, não é preciso atualizar os dados UBO, exceto se a direção de topo tiver sido indicada como beneficiário efetivo.</li>
+<li><b>A participação muda sem cruzar o limiar.</b> Se um sócio passa de 40% para 35%, o beneficiário não muda, mas convém atualizar a dimensão da participação.</li>
+<li><b>O beneficiário reside na Ucrânia.</b> Além do registo estoniano, tem obrigações relativas a sociedades estrangeiras controladas na Ucrânia. Saiba mais na página <a href="{L:4757}">para empresários ucranianos</a>.</li>
+<li><b>A empresa vai ser vendida.</b> A atualização do UBO faz parte da operação; veja <a href="{L:4845}">transmissão de quotas</a>.</li>
+<li><b>A estrutura é complexa e muda com frequência.</b> Uma submissão pontual não basta; é preciso um controlo regular a cada alteração no grupo.</li>
+</ul>
+## content_blocks_9_title_right
+Outros serviços que prestamos
+## content_blocks_9_text_right
+<ul>
+<li><a href="{L:4845}">Venda e transmissão de quotas</a>: o principal motivo de atualização do UBO</li>
+<li><a href="{L:4846}">Aumento de capital e emissão</a>: entrada de um novo sócio</li>
+<li><a href="{L:4847}">Redução de capital</a>: saída de um sócio</li>
+<li><a href="{L:4844}">Mudança de membro da administração</a></li>
+<li><a href="{L:2189}">Estrutura de holding</a></li>
+<li><a href="{L:1372}">Contas anuais</a>: a confirmação anual</li>
+<li><a href="{L:1620}">Como abrir uma conta bancária para uma empresa estoniana</a></li>
+</ul>
+Os dados dos beneficiários efetivos mudam com as quotas, o capital e a estrutura do grupo. Quando o mesmo prestador trata de todas estas alterações, o UBO é atualizado na mesma operação, e não seis meses depois de uma carta do banco.
+## content_blocks_10_content
+<h2><b>Quem é considerado beneficiário efetivo: propriedade direta e indireta</b></h2>
+O beneficiário efetivo é sempre uma pessoa singular. Se as quotas forem detidas por uma sociedade, é preciso seguir a cadeia até às pessoas e multiplicar as participações em cada nível.
+<table>
+<tbody>
+<tr>
+<td><b>Estrutura</b></td>
+<td><b>Como calcular</b></td>
+<td><b>Resultado</b></td>
+</tr>
+<tr>
+<td>Ivan detém diretamente 100% da OÜ</td>
+<td>Participação direta</td>
+<td>Ivan é beneficiário efetivo</td>
+</tr>
+<tr>
+<td>Ivan detém 60% de uma holding e a holding 100% da OÜ</td>
+<td>60% × 100% = 60%</td>
+<td>Ivan é beneficiário efetivo</td>
+</tr>
+<tr>
+<td>Anna detém 70% da sociedade B e a sociedade B 30% da OÜ A</td>
+<td>70% × 30% = 21%</td>
+<td>Por si só, Anna fica abaixo do limiar</td>
+</tr>
+<tr>
+<td>Anna detém ainda 10% da OÜ A diretamente</td>
+<td>21% + 10% = 31%</td>
+<td>Anna é beneficiária efetiva</td>
+</tr>
+<tr>
+<td>Ninguém tem mais de 25% nem controlo</td>
+<td>—</td>
+<td>Indicam-se os membros da administração como direção de topo</td>
+</tr>
+</tbody>
+</table>
+Além das quotas, conta o controlo por outros meios: o direito de nomear a maioria da administração, a influência determinante por contrato, o papel num trust. Um sócio fiduciário não é beneficiário efetivo; é-o a pessoa em cujo interesse atua.
+## content_blocks_11_content
+<h2><b>Como atualizar os dados dos beneficiários efetivos de uma empresa estoniana: na prática</b></h2>
+<h3><b>Quando é preciso atualizar os dados</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Evento</b></td>
+<td><b>É preciso atualizar o UBO?</b></td>
+</tr>
+<tr>
+<td>Transmissão de uma quota a um novo sócio</td>
+<td>Sim, se mudar o grupo de pessoas com mais de 25% ou controlo</td>
+</tr>
+<tr>
+<td>Entrada de um investidor por aumento de capital</td>
+<td>Sim, se mudar a distribuição das quotas ou o controlo</td>
+</tr>
+<tr>
+<td>Criação de uma holding acima da OÜ</td>
+<td>Sim: os beneficiários são os mesmos, mas muda a forma de propriedade</td>
+</tr>
+<tr>
+<td>Saída de um sócio</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Mudança de membro da administração</td>
+<td>Só se a direção de topo tiver sido indicada como beneficiário</td>
+</tr>
+<tr>
+<td>Alteração do nome ou da nacionalidade do beneficiário</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Nada mudou</td>
+<td>Confirmação uma vez por ano com as contas anuais</td>
+</tr>
+</tbody>
+</table>
+<h3><b>Procedimento de submissão</b></h3>
+<ol>
+<li>Esquema de propriedade e controlo até às pessoas singulares.</li>
+<li>Cálculo das participações diretas e indiretas.</li>
+<li>Identificação dos beneficiários e da forma de controlo.</li>
+<li>Submissão dos dados por um membro da administração através do e-Business Register, ou através de notário se for outra pessoa.</li>
+<li>Verificação de que os dados aparecem corretamente.</li>
+</ol>
+<h3><b>Prazos e responsabilidade</b></h3>
+As alterações são submetidas no prazo de 30 dias a contar do momento em que a administração delas teve conhecimento. Se os dados não mudarem, a sua exatidão é confirmada uma vez por ano com as contas anuais. A falta de declaração dos beneficiários efetivos ou a declaração de dados falsos é punível com coima até 32 000 €.
+<h3><b>Divergências</b></h3>
+Quando bancos, instituições de pagamento e outras entidades obrigadas detetam que os dados do registo não coincidem com os seus, comunicam a divergência. O conservador analisa a comunicação e pede esclarecimentos à empresa. Entretanto, o banco pode pedir documentos e limitar as operações. Por isso, é mais rápido corrigir os dados antes da verificação do banco do que depois.
+<h3><b>Acesso aos dados dos beneficiários</b></h3>
+Após o acórdão do Tribunal de Justiça da UE sobre a publicidade dos registos de beneficiários efetivos, a Estónia está a rever quem pode ver os dados UBO e de que forma. Em 2026 as regras de acesso mudaram e parte das alterações foi adiada. Isto não afeta a obrigação da empresa de submeter e atualizar os dados.
+## content_blocks_12_faq_items_0_question
+Quem é o beneficiário efetivo?
+## content_blocks_12_faq_items_0_answer
+Uma pessoa singular que detém, direta ou indiretamente, mais de 25% das quotas ou votos da empresa ou a controla por outros meios.
+## content_blocks_12_faq_items_1_question
+E se a empresa não tiver beneficiário com mais de 25%?
+## content_blocks_12_faq_items_1_answer
+Indica-se a direção de topo, normalmente os membros da administração.
+## content_blocks_12_faq_items_2_question
+Em que prazo é preciso atualizar os dados?
+## content_blocks_12_faq_items_2_answer
+Em 30 dias a contar do momento em que a administração teve conhecimento da alteração.
+## content_blocks_12_faq_items_3_question
+É preciso confirmar os dados se nada mudou?
+## content_blocks_12_faq_items_3_answer
+Sim, uma vez por ano com as contas anuais.
+## content_blocks_12_faq_items_4_question
+Quem submete os dados?
+## content_blocks_12_faq_items_4_answer
+Um membro da administração através do e-Business Register. Qualquer outra pessoa, apenas através de notário.
+## content_blocks_12_faq_items_5_question
+Qual é a coima por não submeter os dados?
+## content_blocks_12_faq_items_5_answer
+Até 32 000 € por falta de declaração ou dados falsos.
+## content_blocks_12_faq_items_6_question
+É preciso indicar a holding estrangeira?
+## content_blocks_12_faq_items_6_answer
+Não. Indicam-se as pessoas singulares por detrás da holding.
+## content_blocks_12_faq_items_7_question
+O banco comunicou uma divergência nos dados UBO. O que fazer?
+## content_blocks_12_faq_items_7_answer
+Verificar os dados do registo, corrigi-los se necessário e responder ao banco com documentos sobre a estrutura de propriedade.
+## content_blocks_12_faq_items_8_question
+Os dados UBO mudam quando muda um membro da administração?
+## content_blocks_12_faq_items_8_answer
+Normalmente não, só se a direção de topo tiver sido indicada como beneficiário.
+## content_blocks_13_final_cta_title
+Envie o esquema de propriedade e verificamos os dados UBO em 1 dia
+## content_blocks_13_final_cta_text
+Indique o código de registo e todos os sócios da cadeia, sociedades e pessoas. Num dia útil diremos quem deve constar como beneficiário efetivo, se os dados do registo correspondem à realidade e quanto custa a atualização.

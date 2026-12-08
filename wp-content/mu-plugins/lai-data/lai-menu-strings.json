@@ -47,5 +47,11 @@
   "Capital Increase": {"de": "Kapitalerhöhung", "es": "Aumento de capital", "fr": "Augmentation de capital", "pt": "Aumento de capital", "tr": "Sermaye artırımı", "uk": "Збільшення капіталу", "zh": "增资", "ru": "Увеличение капитала"},
   "Capital Reduction": {"de": "Kapitalherabsetzung", "es": "Reducción de capital", "fr": "Réduction de capital", "pt": "Redução de capital", "tr": "Sermaye azaltımı", "uk": "Зменшення капіталу", "zh": "减资", "ru": "Уменьшение капитала"},
   "VAT Returns": {"de": "Umsatzsteuererklärungen", "es": "Declaraciones de IVA", "fr": "Déclarations de TVA", "pt": "Declarações de IVA", "tr": "KDV beyannameleri", "uk": "VAT-декларації", "zh": "增值税申报", "ru": "VAT-декларации"},
-  "Payroll": {"de": "Lohnabrechnung", "es": "Nóminas", "fr": "Paie", "pt": "Processamento salarial", "tr": "Bordro", "uk": "Розрахунок зарплати", "zh": "工资核算", "ru": "Расчёт зарплаты"}
+  "Payroll": {"de": "Lohnabrechnung", "es": "Nóminas", "fr": "Paie", "pt": "Processamento salarial", "tr": "Bordro", "uk": "Розрахунок зарплати", "zh": "工资核算", "ru": "Расчёт зарплаты"},
+  "Articles Amendment": {"de": "Satzungsänderung", "es": "Modificación de estatutos", "fr": "Modification des statuts", "pt": "Alteração dos estatutos", "tr": "Esas sözleşme değişikliği", "uk": "Зміна статуту", "zh": "章程修改", "ru": "Изменение устава"},
+  "Company Name Change": {"de": "Namensänderung", "es": "Cambio de nombre", "fr": "Changement de dénomination", "pt": "Alteração do nome", "tr": "Unvan değişikliği", "uk": "Зміна назви", "zh": "公司更名", "ru": "Смена названия"},
+  "UBO Update": {"de": "UBO-Aktualisierung", "es": "Actualización UBO", "fr": "Mise à jour UBO", "pt": "Atualização UBO", "tr": "UBO güncelleme", "uk": "Оновлення UBO", "zh": "UBO信息更新", "ru": "Актуализация UBO"},
+  "Investment Licences": {"de": "Investmentlizenzen", "es": "Licencias de inversión", "fr": "Licences d'investissement", "pt": "Licenças de investimento", "tr": "Yatırım lisansları", "uk": "Інвестиційні ліцензії", "zh": "投资牌照", "ru": "Инвестиционные лицензии"},
+  "Gambling Licence": {"de": "Glücksspiellizenz", "es": "Licencia de juego", "fr": "Licence de jeux", "pt": "Licença de jogo", "tr": "Kumar lisansı", "uk": "Ліцензія на гемблінг", "zh": "博彩牌照", "ru": "Игорная лицензия"},
+  "Creditor Licences": {"de": "Kreditgeberlizenzen", "es": "Licencias de crédito", "fr": "Licences de crédit", "pt": "Licenças de crédito", "tr": "Kredi lisansları", "uk": "Ліцензії кредитора", "zh": "贷款牌照", "ru": "Кредиторные лицензии"}
 }

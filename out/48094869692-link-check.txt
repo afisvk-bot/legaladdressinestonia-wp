@@ -1,0 +1,54 @@
+301  /accounting/interim-reports/  [4984] → https://staging.dragonslots-gr.gr/interim-reports/
+200  /blog-ru/chto-takoe-e-residency-estonii/  [4988] #1380 ru
+200  /blog-ru/dividendy-ili-zarplata/  [4988] #2499 ru
+200  /blog-ru/godovoy-otchet-estoniya/  [4988] #1017 ru
+200  /blog-ru/kak-chitat-balans-i-otchyot-o-pribyli-estonskoj-ou/  [4988] #2824 ru
+200  /blog-ru/kak-otkryt-bankovskij-schyot-dlya-estonskoj-kompanii/  [4983,4988] #1620 ru
+200  /blog-ru/kak-otkryt-kompaniyu-v-estonii-nerezedentu/  [4988] #1384 ru
+200  /blog-ru/kak-vesti-buhgalteriyu-o-samostoyatelno/  [4988] #4751 ru
+200  /blog-ru/kak-vybrat-buhgaltera-v-estonii/  [4988] #2219 ru
+200  /blog-ru/korporativnye-uslugi-estoniya/  [4988] #942 ru
+200  /blog-ru/korporativnyj-nalog-estoniya-2026/  [4985,4988] #844 ru
+200  /blog-ru/nalogi-dlya-kompaniy-v-estonii/  [4988] #1037 ru
+200  /blog-ru/novye-pravila-tsd-2026/  [4988] #3629 ru
+200  /blog-ru/oss-i-ioss-v-estonii/  [4988] #1898 ru
+200  /blog-ru/trudovoj-dogovor-v-estonii/  [4988] #4559 ru
+200  /blog-ru/vat-registratsiya-estoniya-kogda-nuzhna/  [4988] #2107 ru
+200  /blog-ru/viza-i-vnzh-dlya-osnovatelya-estonskoj-kompanii/  [4988] #4610 ru
+200  /blog-ru/yuridicheskij-adres-vs-realnyj-ofis-v-estonii/  [4988] #3030 ru
+200  /buhgalteriya-dlya-kompanij-e-rezidentov-estonii/  [4988] #3624 ru
+200  /buhgalterskoe-obsluzhivanie-v-estonii/  [4988] #2343 ru
+200  /ezhemesyachnyj-buhgalterskij-uchet-v-estonii/  [4982,4984,4985,4988] #2344 ru
+200  /godovoj-otchet-v-estonii/  [4983,4988] #1372 ru
+200  /industry/e-commerce-i-dropshipping/  [4988] #2190 ru
+200  /industry/igaming-affiliat-i-mediaproekti/  [4986] #2196 ru
+301  /industry/startups/  [4981,4985] → https://staging.dragonslots-gr.gr/industry/saas-it-and-developers/
+200  /kontaktnoe-litso-v-estonii/  [4988] #2154 ru
+404  /licensing/creditor-licence/  [4985]
+200  /licensing/estonskaya-holdingovaya-kompaniya/  [4983,4984,4985,4986] #2189 ru
+200  /licensing/finansovaya-litsenziya-v-estonii/  [4984,4985,4986] #2183 ru
+404  /licensing/fund-manager/  [4984]
+200  /licensing/litsenziya-casp-po-mica/  [4985,4986] #2188 ru
+200  /licensing/litsenziya-emi/  [4984,4986] #2349 ru
+200  /licensing/substance-v-estonii/  [4984,4985,4986,4988] #2348 ru
+200  /nalogovyj-konsalting-v-estonii/  [4988] #2345 ru
+200  /oss-i-ioss-v-estonii/  [4988] #2346 ru
+200  /promezhutochnaya-finansovaya-otchetnost-v-estonii/  [4988] #3626 ru
+200  /registratsiya-kompanii-v-estonii/  [4982,4988] #2149 ru
+200  /registratsiya-vat-nomera-v-estonii/  [4982,4988] #2156 ru
+404  /services/corporate-changes/articles-amendment/  [4982]
+404  /services/corporate-changes/board-member-change/  [4981,4982,4983,4984]
+404  /services/corporate-changes/company-name-change/  [4981]
+404  /services/corporate-changes/share-capital-decrease/  [4981,4983]
+301  /services/corporate-changes/share-capital-increase/  [4981,4983,4986] → https://staging.dragonslots-gr.gr/share-capital-increase-estonia/
+404  /services/corporate-changes/share-transfer/  [4981,4982,4983]
+404  /services/corporate-changes/ubo-update/  [4981]
+404  /services/trademarks/  [4982,4986]
+200  /smena-buhgaltera-estonskoj-kompanii/  [4988] #3627 ru
+200  /smena-yuridicheskogo-adresa-v-estonii/  [4988] #1483 ru
+404  /target/ukrainian-entrepreneurs/  [4983]
+200  /target/uslugi-dlya-e-rezidentov-estonii/  [4988] #2195 ru
+200  /virtualnyj-ofis-v-estonii/  [4988] #1377 ru
+200  /vosstanovlenie-buhgalterskogo-uchyota-v-estonii/  [4988] #3625 ru
+200  /yuridicheskie-uslugi-v-estonii/  [4981] #2341 ru
+200  /yuridicheskij-adres-v-estonii/  [4988] #1271 ru

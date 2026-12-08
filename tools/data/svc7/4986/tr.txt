@@ -1,0 +1,264 @@
+## _title
+Estonya'da kumar lisansı: çevrimiçi casino ve bahis lisansı
+## _slug
+estonya-kumar-lisansi
+## rank_math_title
+Estonya'da kumar lisansı: çevrimiçi casino ve bahis %currentyear%
+## rank_math_description
+Estonya'da kumar lisansı (EMTA): çevrimiçi casino, bahis ve poker için 1 milyon € sermaye, 2026'da GGR üzerinden %5,5 vergi ve iki aşamalı lisanslama.
+## rank_math_focus_keyword
+Estonya'da kumar lisansı
+## _step_desc
+Estonya'yı Malta, Curaçao veya diğer yargı bölgeleriyle karşılaştırıyorsanız projenizi anlatın; Estonya modelinin size uygun olup olmadığını ücretsiz değerlendirelim.
+## content_blocks_0_content
+Estonya, çevrimiçi kumar vergisinin artmak yerine düştüğü az sayıdaki AB ülkesinden biridir. 2026'dan itibaren uzaktan şans oyunları vergisi brüt oyun gelirinin %5,5'idir ve yürürlükteki kanuna göre 2029'a kadar kademeli olarak %4'e inecektir. Aynı zamanda pazara giriş Avrupa'nın en katılarından biri olmaya devam ediyor: çevrimiçi casino için 1.000.000 € ödenmiş sermaye, Vergi ve Gümrük İdaresi'nde (EMTA) iki aşamalı lisanslama ve platforma yönelik teknik gereklilikler.
+
+Lisans iki aşamada alınır ve bu aşamalar paralel yürütülemez. Önce şirketi, sahipleri, yönetimi ve sermayeyi inceleyen faaliyet lisansı. Ardından teknik altyapıya bağlı uzaktan şans oyunları düzenleme izni. Lansmana kadar gerçekçi süre 6–12 aydır. Diğer AEA ülkelerinin lisansları Estonya'daki oyunculara hizmet verme hakkı vermez ve EMTA yasa dışı siteleri engeller.
+<blockquote>Lisans için bir Estonya şirketi kuruyor, sermaye, yönetim ve varlığı sağlıyor, EMTA için belgeleri hukuk ve teknik ortaklarla hazırlıyor ve lansmandan sonra muhasebe ve vergi raporlamasını yürütüyoruz.</blockquote>
+## content_blocks_3_content
+<h3><b>Temel bilgiler</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Konu</b></td>
+<td><b>Pratik açıklama</b></td>
+</tr>
+<tr>
+<td>Düzenleyici</td>
+<td>Vergi ve Gümrük İdaresi (EMTA)</td>
+</tr>
+<tr>
+<td>Kanunlar</td>
+<td>Şans Oyunları Kanunu (Hasartmänguseadus) ve Şans Oyunları Vergisi Kanunu</td>
+</tr>
+<tr>
+<td>İki aşama</td>
+<td>Faaliyet lisansı (tegevusluba), ardından düzenleme izni (korraldusluba); paralel değil</td>
+</tr>
+<tr>
+<td>Sermaye: şans oyunları (casino)</td>
+<td>1.000.000 €, tamamen ödenmiş</td>
+</tr>
+<tr>
+<td>Sermaye: totalizatör (bahis)</td>
+<td>130.000 €</td>
+</tr>
+<tr>
+<td>Sermaye: beceri oyunları</td>
+<td>25.000 €</td>
+</tr>
+<tr>
+<td>Faaliyet lisansı devlet harcı</td>
+<td>Casino 47.940 €; totalizatör 31.960 €; beceri oyunları 3.200 €</td>
+</tr>
+<tr>
+<td>Uzaktan oyun izni</td>
+<td>3.200 €; tek izin birden fazla siteyi kapsayabilir</td>
+</tr>
+<tr>
+<td>Geçerlilik</td>
+<td>Faaliyet lisansı süresiz; uzaktan oyun izni 5 yıla kadar</td>
+</tr>
+<tr>
+<td>Uzaktan oyun vergisi</td>
+<td>2026'da %5,5, 2027'de %5,0, 2028'de %4,5, 2029'dan itibaren %4,0 (yürürlükteki kanun)</td>
+</tr>
+<tr>
+<td>Şirket şekli</td>
+<td>Estonya AS veya OÜ</td>
+</tr>
+<tr>
+<td>Lansman süresi</td>
+<td>Gerçekçi olarak 6–12 ay</td>
+</tr>
+</tbody>
+</table>
+## content_blocks_4_steps_title
+Kumar lisansı nasıl alınır: 4 adım
+## content_blocks_4_step_1
+Projeyi anlatın. Oyun türü (casino, bahis, poker, beceri oyunları), hedef pazarlar, platform ve tedarikçiler, sermaye kaynağı, grup yapısı.
+## content_blocks_4_step_2
+Değerlendirmeyi alın. Gerekli lisans ve izinleri, sermaye, harçlar, teknoloji ve varlık bütçesini belirler, projenin Estonya için gerçekçi olup olmadığını değerlendiririz.
+## content_blocks_4_step_3
+Şirketi ve dosyayı hazırlayın. Estonya AS veya OÜ, ödenmiş sermaye, yönetim kurulu, fonların kaynağı, AML ve sorumlu oyun, faaliyet lisansı belgeleri.
+## content_blocks_4_step_4
+İki aşamayı tamamlayın. Faaliyet lisansı, ardından teknik denetim ve EMTA bilgi sistemine bağlantı ile uzaktan oyun izni; sonra lansman ve vergi raporlaması.
+## content_blocks_6_tariff_title
+Hizmet paketleri
+## content_blocks_6_tariff_items_0_name
+"Proje Değerlendirmesi" paketi
+## content_blocks_6_tariff_items_0_package_items
+<li>Model analizi: casino, bahis, beceri oyunları, B2B tedarikçi
+<li>Lisans ve izin listesi ile ilk yılın tam bütçesi
+<li>Alternatif yargı bölgeleriyle karşılaştırma
+<li>Grup yapısının ve sermaye kaynağının kontrolü</li>
+## content_blocks_6_tariff_items_1_name
+"Anahtar Teslim Lisans" paketi (önerilen)
+## content_blocks_6_tariff_items_1_package_items
+<li>"Proje Değerlendirmesi" paketindeki her şey
+<li>Estonya şirketinin tescili ve sermayenin konulması
+<li>Estonya'da yönetim kurulu, ofis ve ekonomik varlık
+<li>Faaliyet lisansı ve düzenleme izni belgeleri
+<li>AML prosedürleri ve sorumlu oyun politikası
+<li>Teknik sertifikasyon ve EMTA bağlantısının ortaklarla koordinasyonu
+<li>EMTA taleplerine yanıtlar</li>
+## content_blocks_6_tariff_items_2_name
+"Denetim Altında Operatör" paketi
+## content_blocks_6_tariff_items_2_package_items
+<li>Muhasebe ve ortak denetçiyle yıllık raporun zorunlu denetimi
+<li>Şans oyunları vergisi beyannameleri
+<li>EMTA'ya ve Mali İstihbarat Birimi'ne raporlama
+<li>İzinlerin yenilenmesi ve şirket değişiklikleri</li>
+## content_blocks_7_title_right
+Kilit nokta: Estonya'da girmek pahalı, faaliyet göstermek ucuz
+## content_blocks_7_text_right
+Estonya modeli offshore lisansların tam tersidir: yüksek giriş eşiği ve yıllarca düşük vergi. Bu ancak doğru hazırlıkla anlamlıdır.
+<ul>
+<li><b>Sermaye gerçek olmalı.</b> 2026'dan itibaren sermaye tamamen ödenmiş olmalıdır; tutarı tescil ettirmek yetmez. Ayrıca sermayenin en az üçte biri kadar yedek akçe ayrılır.</li>
+<li><b>Fonların kaynağı.</b> EMTA sermayenin nereden geldiğini, üç yıllık vergi davranışını, yönetimin deneyimini ve itibarını kontrol eder. Şeffaf olmayan grup yapısı gecikmelerin başlıca nedenidir.</li>
+<li><b>Aşamalar.</b> Uzaktan oyun izni ancak faaliyet lisansı alındıktan sonra başvurulabilir. Teknik tarafı paralel hazırlamak aylar kazandırır.</li>
+<li><b>Teknik konular ve EMTA bağlantısı.</b> İzin altyapıya bağlıdır: platform denetlenir ve vergi idaresinin bilgi sistemine bağlanır.</li>
+<li><b>Denetim ve AML.</b> Operatörün yıllık raporu zorunlu denetime tabidir; kara para aklamayla mücadele ve oyuncu kontrolü gereklilikleri katıdır.</li>
+</ul>
+<b>Pratik sonuç:</b> Estonya lisansı; sermayesi, şeffaf yapısı ve AB'de uzun vadeli planları olan bir operatör için anlamlıdır. Bu modelin size uygun olup olmadığına dair dürüst bir değerlendirmeyle başlıyoruz.
+## content_blocks_8_title_left
+Estonya lisansı ne zaman gerekmez, ne zaman yetmez
+## content_blocks_8_text_left
+<ul>
+<li><b>Tüm AB'ye erişim gerekiyor.</b> Estonya lisansı Estonya'daki oyunculara hizmet verme hakkı verir. Diğer AB ülkelerinde ulusal lisanslar geçerlidir; kumarda ortak bir "pasaport" yoktur.</li>
+<li><b>Bir affiliate veya medya projesisiniz.</b> Casino affiliate pazarlaması operatör lisansı gerektirmez, ancak kendine özgü vergi ve reklam kısıtlamaları vardır. Bkz. <a href="{L:2196}">iGaming ve affiliate'ler</a>.</li>
+<li><b>B2B oyun veya platform tedarikçisisiniz.</b> Lisanslı operatörlere tedarik başka bir rejimdir: operatör lisansı değil, teknik gereklilikler ve sertifikasyon.</li>
+<li><b>Bütçe sınırlı.</b> Casino için 1.000.000 € sermaye bir vaat veya garantiyle ikame edilemez. Küçük projeler için Estonya modeli genellikle uygun değildir.</li>
+<li><b>Kripto bahisler.</b> 2026'dan itibaren kripto varlıklarla bahis, AEA'da lisanslı kripto hizmet sağlayıcıları üzerinden mümkündür; özel cüzdanlardan doğrudan para yatırma yasaktır.</li>
+</ul>
+## content_blocks_9_content
+<h2><b>Lisans türleri ve maliyetleri</b></h2>
+<table>
+<tbody>
+<tr>
+<td><b>Tür</b></td>
+<td><b>Neyi kapsar</b></td>
+<td><b>Sermaye</b></td>
+<td><b>Faaliyet lisansı harcı</b></td>
+<td><b>Uzaktan oyun izni</b></td>
+</tr>
+<tr>
+<td>Şans oyunları</td>
+<td>Çevrimiçi casino, slotlar, rulet, canlı oyunlar, poker</td>
+<td>1.000.000 €</td>
+<td>47.940 €</td>
+<td>3.200 €</td>
+</tr>
+<tr>
+<td>Totalizatör</td>
+<td>Spor ve at yarışı bahisleri</td>
+<td>130.000 €</td>
+<td>31.960 €</td>
+<td>3.200 €</td>
+</tr>
+<tr>
+<td>Beceri oyunları</td>
+<td>Sonucu beceriye bağlı oyunlar</td>
+<td>25.000 €</td>
+<td>3.200 €</td>
+<td>3.200 €</td>
+</tr>
+</tbody>
+</table>
+Çevrimiçi casino için tek seferlik devlet harçları 51.140 €'dur: faaliyet lisansı artı bir uzaktan oyun izni. Yıllık lisans ücreti yoktur; denetim şans oyunları vergisinden finanse edilir. Bahis içeren bir çevrimiçi casino için gerçekçi ilk yıl bütçesi, piyasa tahminlerine göre sermaye dahil ancak pazarlama hariç 1,2–1,5 milyon €'dur.
+## content_blocks_10_title_right
+Sunduğumuz diğer hizmetler
+## content_blocks_10_text_right
+<ul>
+<li><a href="{L:2196}">iGaming, affiliate'ler ve medya projeleri</a>: sektör sayfası</li>
+<li><a href="{L:2183}">Estonya'da finansal lisanslar</a></li>
+<li><a href="{L:2349}">EMI lisansı</a>: kendi ödeme çözümlerinize ihtiyacınız varsa</li>
+<li><a href="{L:2188}">MiCA kapsamında CASP lisansı</a>: kripto ödemeler</li>
+<li><a href="{L:2348}">Estonya'da ekonomik varlık</a></li>
+<li><a href="{L:2189}">Holding yapısı</a>: operatöre sahip olma</li>
+<li><a href="{L:4846}">Sermaye artırımı</a>: 1.000.000 € sermayenin konulması</li>
+<li><a href="{L:4749}">Markalar</a>: marka koruması</li>
+</ul>
+Lisanslı bir operatör aynı anda şirket, sermaye, insanlar, platform ve vergilerdir. Şirketler hukuku, muhasebe ve lisans koordinasyonu birlikte yürütüldüğünde EMTA tutarlı bir proje görür.
+## content_blocks_11_content
+<h2><b>Estonya'da kumar lisansı nasıl alınır: uygulamada</b></h2>
+<h3><b>Aşama 1. Faaliyet lisansı</b></h3>
+Faaliyet lisansı şirketin kendisini inceler. Başvuran, oyun türüne göre ödenmiş sermayesi olan bir Estonya AS'si veya OÜ'südür. Başvuruya esas sözleşme, başvuranın veya bir yönetim kurulu üyesinin %25'ten fazla payına sahip olduğu şirketlere ilişkin bilgiler, sahipler ve yöneticiler, sermayenin kaynağı ve vergi davranışına ilişkin veriler eklenir. EMTA yönetimin deneyimini ve itibarını değerlendirir. Lisans süresiz verilir.
+<h3><b>Aşama 2. Uzaktan şans oyunları düzenleme izni</b></h3>
+Düzenleme izni oyun türüne ve teknik altyapıya bağlıdır. Platform teknik gereklilikleri karşılamalı, denetimden geçmeli ve EMTA bilgi sistemine bağlanmalıdır. Tek bir uzaktan oyun izni birden fazla siteyi kapsayabilir. Geçerlilik süresi 5 yıla kadardır; harç 3.200 €'dur.
+<h3><b>Şans oyunları vergisi</b></h3>
+<table>
+<tbody>
+<tr>
+<td><b>Yıl</b></td>
+<td><b>Uzaktan oyun ve totalizatör vergi oranı</b></td>
+</tr>
+<tr>
+<td>2026</td>
+<td>%5,5</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>%5,0</td>
+</tr>
+<tr>
+<td>2028</td>
+<td>%4,5</td>
+</tr>
+<tr>
+<td>2029'dan itibaren</td>
+<td>%4,0</td>
+</tr>
+</tbody>
+</table>
+Vergi matrahı, bahisler eksi kazançlardır. Daha önce 2026 için %7'ye artış yasalaşmıştı, ancak bu hüküm yürürlüğe girmeden kaldırıldı; %7 rakamını içeren eski incelemeler güncelliğini yitirmiştir. Kasım 2026'da Riigikogu'ya 1106 SE sayılı kanun tasarısı sunuldu: kabul edilirse oran 1 Temmuz 2027'den itibaren yeniden %5,5 olacak ve 2028–2029 için planlanan indirimler iptal edilecek. Estonya'da kurumlar vergisi yalnızca dağıtımda ödenir.
+<h3><b>Lansman sonrası gereklilikler</b></h3>
+<ul>
+<li>Aylık şans oyunları vergisi beyannameleri</li>
+<li>Yıllık raporun zorunlu denetimi</li>
+<li>AML, oyuncu kontrolü, Mali İstihbarat Birimi'ne raporlama</li>
+<li>Oyuncuların kendini dışlaması ve sorumlu oyun: kendini dışlamış oyunculara erişim sağlamak ihlaldir</li>
+<li>Reklam yalnızca kanunun izin verdiği sınırlar içinde</li>
+</ul>
+<h3><b>Lisanssız faaliyet</b></h3>
+EMTA, yasa dışı operatörlerin engellenmiş alan adlarının bir listesini tutar. Başka bir AEA ülkesinde verilen lisans, Estonya'daki oyunculara şans oyunu sunma hakkı vermez.
+## content_blocks_12_faq_items_0_question
+Estonya'da kumar lisansını kim verir?
+## content_blocks_12_faq_items_0_answer
+Vergi ve Gümrük İdaresi (EMTA): önce faaliyet lisansı, ardından uzaktan oyun düzenleme izni.
+## content_blocks_12_faq_items_1_question
+Çevrimiçi casino için ne kadar sermaye gerekir?
+## content_blocks_12_faq_items_1_answer
+Tamamen ödenmiş 1.000.000 €. Bahis için 130.000 €, beceri oyunları için 25.000 €.
+## content_blocks_12_faq_items_2_question
+Devlet harçları ne kadar?
+## content_blocks_12_faq_items_2_answer
+Çevrimiçi casino için faaliyet lisansına 47.940 € ve uzaktan oyun iznine 3.200 €, toplam 51.140 €.
+## content_blocks_12_faq_items_3_question
+Çevrimiçi kumar vergisi ne kadar?
+## content_blocks_12_faq_items_3_answer
+2026'da brüt oyun gelirinin %5,5'i. Yürürlükteki kanuna göre oran her yıl düşerek 2029'dan itibaren %4 olur, ancak 1106 SE sayılı tasarı %5,5'in korunmasını öneriyor.
+## content_blocks_12_faq_items_4_question
+Lisans almak ne kadar sürer?
+## content_blocks_12_faq_items_4_answer
+Gerçekçi olarak 6–12 ay: aşamalar sırayla ilerler ve platformun teknik hazırlığı zaman alır.
+## content_blocks_12_faq_items_5_question
+Malta veya Curaçao lisansıyla Estonya'da faaliyet gösterebilir miyim?
+## content_blocks_12_faq_items_5_answer
+Hayır. Diğer ülkelerin lisansları Estonya'daki oyunculara şans oyunu sunma hakkı vermez.
+## content_blocks_12_faq_items_6_question
+Estonya lisansı diğer AB ülkelerinde geçerli mi?
+## content_blocks_12_faq_items_6_answer
+Hayır. Kumarda ortak bir AB pasaportu yoktur; her ülke ayrı lisans verir.
+## content_blocks_12_faq_items_7_question
+Kripto parayla bahis kabul edilebilir mi?
+## content_blocks_12_faq_items_7_answer
+2026'dan itibaren AEA'da lisanslı kripto hizmet sağlayıcıları üzerinden. Özel cüzdanlardan doğrudan para yatırma yasaktır.
+## content_blocks_12_faq_items_8_question
+Affiliate'in lisansa ihtiyacı var mı?
+## content_blocks_12_faq_items_8_answer
+Hayır, affiliate'in operatör lisansına ihtiyacı yoktur, ancak kumar reklamına ilişkin kısıtlamalar geçerlidir.
+## content_blocks_13_final_cta_title
+Projenizi anlatın, Estonya lisansının size uygun olup olmadığını değerlendirelim
+## content_blocks_13_final_cta_text
+Oyun türünü, pazarları, platformu ve sermaye kaynağını belirtin. Bir iş günü içinde hangi lisanslara ihtiyacınız olduğunu, ilk yılın tam bütçesini ve Estonya'da lansmanın gerçekçi olup olmadığını söyleyelim.

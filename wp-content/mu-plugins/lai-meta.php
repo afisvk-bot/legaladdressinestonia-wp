@@ -45,6 +45,7 @@ add_action( 'wp_footer', function () {
 	$lang = function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : 'en';
 	$fmts = array( 'en' => 'M j, Y', 'de' => 'j. M Y', 'zh' => 'Y年n月j日' );
 	$fmt  = $fmts[ $lang ] ?? 'j M Y'; // ru/uk/es/fr/pt/tr: 23 ноя 2026
+	$lc   = in_array( $lang, array( 'ru', 'uk', 'es', 'fr', 'pt', 'tr' ), true ) ? fn( $x ) => mb_strtolower( $x ) : fn( $x ) => $x; // 23 ноя 2026
 	$d = array(
 		'v'      => $v,
 		'name'   => $p['name'],
@@ -52,9 +53,9 @@ add_action( 'wp_footer', function () {
 		'image'  => $p['image'],
 		'url'    => $p['url'],
 		'pub'    => gmdate( 'c', $pub ),
-		'pubF'   => wp_date( $fmt, $pub ),
+		'pubF'   => $lc( wp_date( $fmt, $pub ) ),
 		'mod'    => ( $mod - $pub >= DAY_IN_SECONDS ) ? gmdate( 'c', $mod ) : '',
-		'modF'   => ( $mod - $pub >= DAY_IN_SECONDS ) ? wp_date( $fmt, $mod ) : '',
+		'modF'   => ( $mod - $pub >= DAY_IN_SECONDS ) ? $lc( wp_date( $fmt, $mod ) ) : '',
 		't'      => lai_meta_labels(),
 	);
 	echo '<script id="lai-meta-js">window.LAI_META=' . wp_json_encode( $d ) . ";\n" . lai_meta_js() . "\n</script>\n";

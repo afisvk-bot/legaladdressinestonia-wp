@@ -177,9 +177,9 @@ body.admin-bar .lt-chips{top:32px}
 .lt-fab.lt-fab--site{height:48px;box-sizing:border-box;padding:0 20px 0 16px;gap:10px;border:2px solid var(--lt-green);border-radius:12px;background:var(--lt-green);color:#fff;font-family:Poppins,sans-serif;font-size:14px;line-height:20px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;box-shadow:0 8px 22px rgba(49,212,75,.32)}
 .lt-fab.lt-fab--site:hover{background:#2bc645;border-color:#2bc645}
 .lt-fab--site .lt-fab__lbl{white-space:nowrap}
-.lt-up{width:48px;height:48px;box-sizing:border-box;border:2px solid var(--lt-green);border-radius:12px;background:#fff;color:var(--lt-green);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 6px 18px rgba(16,25,45,.10);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background-color .15s}
+.lt-up{width:48px;height:48px;box-sizing:border-box;border:2px solid var(--lt-green);border-radius:12px;background:transparent;color:var(--lt-green);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:none;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background-color .15s}
 .lt-up.is-on{opacity:1;visibility:visible;transform:none}
-.lt-up:hover{background:var(--lt-soft)}
+.lt-up:hover{background:rgba(49,212,75,.10)}
 @media (max-width:767.98px){.lt-dock{bottom:96px}}
 .lt-sheet--pop .lt-sheet__panel{padding:22px 18px 14px 22px}
 .lt-pop__title{font-size:20px!important;line-height:28px!important;font-weight:600!important;color:var(--lt-ink);margin:0 44px 10px 0!important}

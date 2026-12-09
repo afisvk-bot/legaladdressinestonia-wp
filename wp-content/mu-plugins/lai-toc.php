@@ -1,14 +1,16 @@
 <?php
 /**
- * Plugin Name: LAI — TOC preview (варианты оглавления статьи)
+ * Plugin Name: LAI — TOC (оглавление статей: карточка + липкое боковое)
  * Description: Превью трёх вариантов оглавления статей блога. Включается только параметром в адресе: ?lai_toc=1 (открытая карточка), ?lai_toc=2 (карточка + липкое боковое оглавление), ?lai_toc=3 (карточка + липкая полоса сверху), ?lai_toc=4 (липкие вкладки-чипы), ?lai_toc=5 (шкала с точками справа + круглая кнопка прогресса), ?lai_toc=6 (карточки разделов с описанием + кнопка «к оглавлению»). Без параметра страница не меняется. Пункты берутся из оглавления Easy TOC, поэтому совпадают с ним на всех языках.
  * Version:     0.1.0
  */
 defined( 'ABSPATH' ) || exit;
 
 function lai_toc_variant(): int {
-	$v = isset( $_GET['lai_toc'] ) ? (int) $_GET['lai_toc'] : 0;
-	return ( $v >= 1 && $v <= 6 && is_singular( 'post' ) ) ? $v : 0;
+	if ( ! is_singular( array( 'post', 'service', 'licensing', 'industry', 'target' ) ) ) return 0;
+	// По умолчанию — вариант 2 (карточка + липкое боковое оглавление). ?lai_toc=0 — старое оглавление Easy TOC, ?lai_toc=1…6 — превью других вариантов.
+	$v = isset( $_GET['lai_toc'] ) ? (int) $_GET['lai_toc'] : 2;
+	return ( $v >= 1 && $v <= 6 ) ? $v : 0;
 }
 
 add_action( 'wp_head', function () {
@@ -152,8 +154,9 @@ CSS;
 function lai_toc_js(): string {
 	return <<<'JS'
 (function(){
-var V=window.LAI_TOC, ez=document.getElementById('ez-toc-container');
-if(!ez) return;
+var V=window.LAI_TOC, ez=document.getElementById('ez-toc-container'), svc=!ez;
+var dataBox=document.querySelector('.content-page .data');
+if(svc&&!dataBox) return;
 var lang=(document.documentElement.lang||'en').slice(0,2);
 var T={
  en:{all:'Show all',less:'Show less',sec:'sections',min:'min read',cur:'Contents',inart:'In this article',back:'Contents'},
@@ -166,14 +169,21 @@ var T={
  tr:{all:'Tümünü göster',less:'Daralt',sec:'bölüm',min:'dk okuma',cur:'İçindekiler',inart:'Bu makalede',back:'İçindekiler'},
  zh:{all:'显示全部',less:'收起',sec:'个部分',min:'分钟阅读',cur:'目录',inart:'本文内容',back:'返回目录'}
 }[lang]||null; if(!T) T={all:'Show all',less:'Show less',sec:'sections',min:'min read',cur:'Contents',inart:'In this article',back:'Contents'};
-var titleEl=ez.querySelector('.ez-toc-title'), title=(titleEl&&titleEl.textContent.trim())||T.cur;
-var items=[].slice.call(ez.querySelectorAll('a.ez-toc-link')).map(function(a){
+var titleEl=ez&&ez.querySelector('.ez-toc-title'), title=(titleEl&&titleEl.textContent.trim())||T.cur;
+var slug=function(t){return t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'').slice(0,60)||'s'};
+var items=svc?[].slice.call(document.querySelectorAll('.content-page.single-page h2')).filter(function(h){
+ if(h.closest('header,footer,nav,.head-title')) return false;
+ var sec=h.closest('.flex-cont')||h.parentElement; if(sec&&sec.querySelector('.article-card')) return false;
+ return h.textContent.trim().length>2;
+}).sort(function(a,b){return a.getBoundingClientRect().top-b.getBoundingClientRect().top}).map(function(h,i){
+ if(!h.id) h.id=slug(h.textContent)+'-'+i; h.classList.add('lt-target'); return {id:h.id,text:h.textContent.trim().replace(/\s+/g,' '),el:h};
+}):[].slice.call(ez.querySelectorAll('a.ez-toc-link')).map(function(a){
  var id=decodeURIComponent((a.getAttribute('href')||'').split('#')[1]||''); var el=id&&document.getElementById(id);
  if(!el) return null; var h=el.closest('h2,h3,h4')||el; h.classList.add('lt-target'); el.classList.add('lt-target');
  return {id:id,text:a.textContent.trim(),el:h};
 }).filter(Boolean);
 if(items.length<2) return;
-var body=ez.parentElement, words=(body.innerText||'').split(/\s+/).length, mins=Math.max(1,Math.round(words/200));
+var body=svc?dataBox.parentElement:ez.parentElement, area=svc?document.querySelector('.content-page.single-page'):body, words=(area.innerText||'').split(/\s+/).length, mins=Math.max(1,Math.round(words/200));
 var pad=function(n){return (n<10?'0':'')+n};
 function excerpt(h){var n=h.nextElementSibling,k=0;while(n&&k<6){if(/^H[1-3]$/.test(n.tagName))break;var p=n.tagName==='P'?n:n.querySelector&&n.querySelector('p,li');var tb=!p&&(n.tagName==='TABLE'?n:n.querySelector&&n.querySelector('table'));if(tb){var th=[].slice.call((tb.rows[0]?tb.rows[0].cells:[])).map(function(c){return c.textContent.trim()}).filter(Boolean);if(th.length>1)return th.slice(1).join(' · ').slice(0,110)}if(p&&p.textContent.trim().length>30){var t=p.textContent.trim().replace(/\s+/g,' ');if(t.length>110){t=t.slice(0,110);t=t.slice(0,t.lastIndexOf(' '))+'…'}return t}n=n.nextElementSibling;k++}return ''}
 var chev='<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -185,7 +195,7 @@ card.querySelector('.lt-card__title').textContent=V===6?T.inart:title;
 if(V===6){var gr=document.createElement('ol');gr.className='lt-grid lt-list';items.forEach(function(it,i){var li=document.createElement('li'),a=document.createElement('a');a.href='#'+encodeURIComponent(it.id);a.dataset.i=i;a.innerHTML='<span class="lt-num">'+pad(i+1)+'</span><b></b><small></small>';a.querySelector('b').textContent=it.text;a.querySelector('small').textContent=excerpt(it.el);li.appendChild(a);gr.appendChild(li)});card.appendChild(gr)}else card.appendChild(list(true));
 var limit=V===6?4:(window.innerWidth<768?5:6);
 if(items.length>limit+(V===6?1:2)){card.classList.add('is-collapsed');var mb=document.createElement('button');mb.type='button';mb.className='lt-more';var upd=function(){mb.innerHTML=(card.classList.contains('is-collapsed')?T.all+' '+items.length:T.less)+' '+chev};upd();mb.onclick=function(){card.classList.toggle('is-collapsed');upd()};card.appendChild(mb)}
-ez.parentNode.insertBefore(card,ez);ez.classList.add('lt-hidden');
+if(svc){dataBox.parentNode.insertBefore(card,dataBox.nextSibling);card.style.marginTop='24px'}else{ez.parentNode.insertBefore(card,ez);ez.classList.add('lt-hidden')}
 var lists=[card.querySelector('.lt-list')], bars=[], curEls=[], cntEls=[], showEls=[];
 var close=function(){};
 function mkSheet(){var sh=document.createElement('div');sh.className='lt-sheet';sh.innerHTML='<div class="lt-sheet__bg"></div><div class="lt-sheet__panel" role="dialog" aria-modal="true"><div class="lt-sheet__grip"></div><div class="lt-card__title" style="margin-bottom:8px"></div></div>';sh.querySelector('.lt-card__title').textContent=title;sh.querySelector('.lt-sheet__panel').appendChild(list(true));document.body.appendChild(sh);lists.push(sh.querySelector('.lt-list'));sh.querySelector('.lt-sheet__bg').onclick=function(){sh.classList.remove('is-open')};return sh}
@@ -235,7 +245,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 var last=-2,lastY=window.scrollY;
 function tick(){
  var y=Math.round(window.innerHeight*0.35),act=-1;for(var i=0;i<items.length;i++){if(items[i].el.getBoundingClientRect().top<=y)act=i;else break}
- var br=body.getBoundingClientRect(),cr=card.getBoundingClientRect();
+ var br=area.getBoundingClientRect(),cr=card.getBoundingClientRect();
  var prog=Math.min(1,Math.max(0,(y-br.top)/Math.max(1,br.height-window.innerHeight*0.6)));
  var on=cr.bottom<0&&br.bottom>window.innerHeight*0.5;
  showEls.forEach(function(e){e.classList.toggle('is-on',on)});

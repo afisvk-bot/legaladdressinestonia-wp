@@ -19,6 +19,7 @@ function lai_links_css(): string {
 	$X   = ':not(:is(.lt-card,.ez-toc-container,#ez-toc-container,.rank-math-breadcrumb,.author,.author-data,.lai-ab,.article-card,.wpcf7,.lcf,.lae-cookie-consent,nav,.menu,.tariffs) *)';
 	$A   = "$IN a$NOT$X";
 	// Пункты списков в тексте: тот же размер, что у абзацев (16/24). Пакеты цен, автор, оглавление, меню — без изменений.
+	$P   = 'body .content-page p:not(.lai-disc__note):not(.lai-ab__bio):not(.txt-sm):not(:is(.lt-card,.author-block,.ez-toc-container,#ez-toc-container,.rank-math-breadcrumb,.tariffs,.packag,.lai-ab,.article-card,.blog,nav,.menu,form,.wpcf7,.lai-disc,.lm,.lai-cookie-box,.lt-sheet,table) *)';
 	$LI  = 'body .content-page :is(ul,ol):not(.list-checked):not(.author-data) > li:not(:is(.lt-card,.author-block,.ez-toc-container,#ez-toc-container,.rank-math-breadcrumb,.tariffs,.packag,.lai-ab,.article-card,nav,.menu,form,.wpcf7) *)';
 	return <<<CSS
 :root{--lai-green:#31d44b;--lai-link:#15802a;--lai-link-line:rgba(49,212,75,.55);--lai-link-bg:rgba(49,212,75,.12);--lai-muted:#5b6475}
@@ -33,9 +34,10 @@ $A::before,$A::after{content:none!important;display:none!important}
 $A :is(b,strong){color:inherit;font-weight:600}
 
 /* ── Списки в тексте: размер как у абзацев ── */
-$LI{font-size:16px!important;line-height:24px!important}
+$LI,$P{font-size:16px!important;line-height:26px!important}
 
 /* ── Текст в карточках «картинка + текст»: вместо бледно-серого #a5a5a5 — читаемый приглушённый ── */
-body .content-page .service-img-text :is(p,li):not(.txt-grey){color:var(--lai-muted)!important}
+body .content-page .service-img-text :is(p,li):not(.txt-grey){color:#10192d!important}
+body .content-page :is(.txt-grey,.service-faq .card-body){color:var(--lai-muted)!important}
 CSS;
 }

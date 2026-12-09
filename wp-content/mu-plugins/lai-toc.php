@@ -29,7 +29,7 @@ function lai_toc_css(): string {
 :root{--lt-ink:#10192d;--lt-green:#31d44b;--lt-green-d:#15802a;--lt-muted:#6b7385;--lt-line:#eceef2;--lt-soft:#f4fbf5}
 html{scroll-behavior:smooth}
 .lt-target{scroll-margin-top:90px}
-#ez-toc-container.lt-hidden{display:none!important}
+#ez-toc-container.lt-hidden,.i10v-toc.lt-hidden{display:none!important}
 
 /* ── Карточка (все варианты): открыта сразу, нумерация, 2 колонки на компьютере ── */
 .lt-card{background:#fff;border:1px solid var(--lt-line);border-radius:24px;box-shadow:0 10px 40px rgba(16,25,45,.06);padding:28px 32px 24px;margin:8px 0 40px}

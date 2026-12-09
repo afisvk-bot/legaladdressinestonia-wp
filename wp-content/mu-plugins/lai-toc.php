@@ -193,6 +193,7 @@ body.admin-bar .lt-chips{top:32px}
 @media (min-width:768px){.lt-sheet--pop .lt-sheet__panel{bottom:82px!important;width:380px!important;border-radius:24px!important;border:1px solid var(--lt-line);animation:ltPop .18s ease-out!important}}
 @keyframes ltPop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 html.lt-open #LeadboosterContainer{visibility:hidden!important}
+.lt-dock--tight .lt-fab.lt-fab--site{font-size:12px;letter-spacing:.3px;padding:0 12px;gap:8px}.lt-dock--tight{gap:8px}.lt-dock--tight .lt-up{width:44px}
 CSS;
 }
 
@@ -255,7 +256,14 @@ if(S){
  if(V===8){fab.classList.add('lt-fab--site');fab.setAttribute('aria-haspopup','dialog');fab.innerHTML='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 4.5h12M3 9h12M3 13.5h7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lt-fab__lbl"></span>';fab.querySelector('.lt-fab__lbl').textContent=title;
   var dock=document.createElement('div');dock.className='lt-dock';document.body.appendChild(dock);dock.appendChild(fab);
   var up=document.createElement('button');up.type='button';up.className='lt-up';up.setAttribute('aria-label','Scroll to top');up.innerHTML='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 14V4M4.5 8.5L9 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';up.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};dock.appendChild(up);
-  var chatFit=function(){var c=document.getElementById('LeadboosterContainer'),h=0;if(window.innerWidth<768&&c){var r=c.getBoundingClientRect();if(r.height>0&&r.height<240&&r.bottom>=window.innerHeight-4)h=window.innerHeight-r.top}dock.style.bottom=h?Math.round(h+12)+'px':''};setInterval(chatFit,1500);window.addEventListener('resize',chatFit);
+  var chatFit=function(){var c=document.getElementById('LeadboosterContainer'),b='';dock.classList.remove('lt-dock--tight');
+   if(window.innerWidth<768&&c){var r=c.getBoundingClientRect(),ih=window.innerHeight;
+    if(r.height>0&&r.height<240&&r.bottom>=ih-4){
+     if(r.width<180){var cl=r.left+Math.max(0,(r.width-64)/2),fit=function(){return 16+dock.offsetWidth<=cl-10};
+      if(!fit())dock.classList.add('lt-dock--tight');
+      if(fit())b=Math.round(ih-(r.top+r.height/2)-24);else{dock.classList.remove('lt-dock--tight');b=Math.round(ih-r.top+12)}}
+     else b=Math.round(ih-r.top+12)}}
+   dock.style.bottom=b!==''?b+'px':''};setInterval(chatFit,600);window.addEventListener('resize',chatFit);
   var upT=function(){up.classList.toggle('is-on',window.scrollY>700)};window.addEventListener('scroll',upT,{passive:true});upT()}
  if(fab.querySelector('.lt-fab__cur'))curEls.push(fab.querySelector('.lt-fab__cur'));if(fab.querySelector('.lt-fab__cnt'))cntEls.push(fab.querySelector('.lt-fab__cnt'));
  var sh=document.createElement('div');sh.className='lt-sheet';sh.innerHTML='<div class="lt-sheet__bg"></div><div class="lt-sheet__panel" role="dialog" aria-modal="true"><div class="lt-sheet__grip"></div><div class="lt-card__title" style="margin-bottom:8px"></div></div>';sh.querySelector('.lt-card__title').textContent=title;sh.querySelector('.lt-sheet__panel').appendChild(list(true));document.body.appendChild(sh);

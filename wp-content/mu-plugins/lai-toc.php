@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 function lai_toc_variant(): int {
 	if ( ! is_singular( array( 'post', 'service', 'licensing', 'industry', 'target' ) ) ) return 0;
 	// По умолчанию — вариант 2 (карточка + липкое боковое оглавление). ?lai_toc=0 — старое оглавление Easy TOC, ?lai_toc=1…6 — превью других вариантов.
-	$v = isset( $_GET['lai_toc'] ) ? (int) $_GET['lai_toc'] : 2;
+	$v = isset( $_GET['lai_toc'] ) ? (int) $_GET['lai_toc'] : 8;
 	return ( $v >= 1 && $v <= 9 ) ? $v : 0;
 }
 
@@ -180,7 +180,7 @@ body.admin-bar .lt-chips{top:32px}
 .lt-up{width:48px;height:48px;box-sizing:border-box;border:2px solid var(--lt-green);border-radius:12px;background:#fff;color:var(--lt-green);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 6px 18px rgba(16,25,45,.10);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background-color .15s}
 .lt-up.is-on{opacity:1;visibility:visible;transform:none}
 .lt-up:hover{background:var(--lt-soft)}
-@media (max-width:767.98px){.lt-dock{bottom:92px}}
+@media (max-width:767.98px){.lt-dock{bottom:96px}}
 .lt-sheet--pop .lt-sheet__panel{padding:22px 18px 14px 22px}
 .lt-pop__title{font-size:20px!important;line-height:28px!important;font-weight:600!important;color:var(--lt-ink);margin:0 44px 10px 0!important}
 .lt-pop__x{position:absolute;top:18px;right:16px;width:34px;height:34px;border:0;border-radius:50%;background:#f2f4f7;color:var(--lt-ink);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LAI — Links (единый стиль ссылок в тексте)
  * Description: Один стиль текстовых ссылок во всех блоках услуг, лицензий, отраслей, клиентов, статей блога и обычных страниц: зелёный текст сайта (затемнённый до читаемого контраста 5:1), полупрозрачное зелёное подчёркивание, при наведении подчёркивание яркое и лёгкая зелёная подложка. Плюс один читаемый цвет текста в карточках «картинка + текст». Кнопки, меню, оглавление, хлебные крошки, карточки статей и формы не трогает. ?lai_old=1 — посмотреть страницу без правки.
- * Version:     1.0.0
+ * Version:     1.1.0
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -29,6 +29,9 @@ $A:focus-visible{outline:2px solid var(--lai-green);outline-offset:2px}
 /* у темы на ссылках услуг своя линия через ::before/::after — убираем, чтобы не было двойного подчёркивания */
 $A::before,$A::after{content:none!important;display:none!important}
 $A :is(b,strong){color:inherit;font-weight:600}
+
+/* ── Списки в тексте: размер как у абзацев ── */
+\$LI{font-size:16px!important;line-height:24px!important}
 
 /* ── Текст в карточках «картинка + текст»: вместо бледно-серого #a5a5a5 — читаемый приглушённый ── */
 body .content-page .service-img-text :is(p,li):not(.txt-grey){color:var(--lai-muted)!important}

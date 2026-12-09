@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 function lai_tbl_variant(): int {
-	$v = isset( $_GET['lai_tbl'] ) ? (int) $_GET['lai_tbl'] : 0;
+	$v = isset( $_GET['lai_tbl'] ) ? (int) $_GET['lai_tbl'] : 3;
 	return ( $v >= 0 && $v <= 3 ) ? $v : 0;
 }
 
@@ -20,7 +20,7 @@ body>header.lai-stuck{box-shadow:0 4px 20px rgba(16,25,45,.08)}
 html{scroll-padding-top:116px}.lt-target{scroll-margin-top:116px!important}
 .lt-side{top:124px!important;max-height:calc(100vh - 150px)!important}
 /* Хлебные крошки и дисклеймер — мельче */
-.rank-math-breadcrumb,.rank-math-breadcrumb a,.rank-math-breadcrumb span{font-size:13px!important;line-height:20px!important}
+.rank-math-breadcrumb,.rank-math-breadcrumb a,.rank-math-breadcrumb span{font-size:12px!important;line-height:16px!important;text-transform:uppercase;letter-spacing:.04em}
 .rank-math-breadcrumb{color:#6b7385!important}
 .lai-disc__note,.lai-disc__note *{font-size:12px!important;line-height:18px!important}
 .lai-disc__note{color:#8a919e!important}

@@ -169,6 +169,23 @@ body.admin-bar .lt-chips{top:32px}
  .lt-sheet--pop .lt-sheet__panel{left:16px!important;right:auto!important;bottom:76px!important;width:360px!important;max-height:65vh!important;border-radius:18px!important;box-shadow:0 14px 44px rgba(16,25,45,.18)!important}
  .lt-sheet--pop .lt-sheet__grip{display:none}
 }
+
+/* ── Вариант 8 в стиле сайта: зелёная кнопка «Оглавление» + карточка со списком ── */
+.lt-fab.lt-fab--site{background:var(--lt-green);color:var(--lt-ink);font-weight:600;font-size:15px;padding:13px 16px 13px 18px;gap:10px;box-shadow:0 10px 28px rgba(49,212,75,.38),0 2px 6px rgba(16,25,45,.10)}
+.lt-fab.lt-fab--site:hover{background:#2bc645}
+.lt-fab--site .lt-fab__lbl{white-space:nowrap}
+.lt-fab--site .lt-fab__cnt{color:var(--lt-ink);background:rgba(255,255,255,.6);border-radius:999px;padding:2px 9px;font-size:12px;line-height:18px;font-weight:600}
+.lt-sheet--pop .lt-sheet__panel{padding:22px 18px 14px 22px}
+.lt-pop__title{font-size:20px!important;line-height:28px!important;font-weight:600!important;color:var(--lt-ink);margin:0 44px 10px 0!important}
+.lt-pop__x{position:absolute;top:18px;right:16px;width:34px;height:34px;border:0;border-radius:50%;background:#f2f4f7;color:var(--lt-ink);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.lt-pop__x:hover{background:var(--lt-soft);color:var(--lt-green-d)}
+.lt-sheet__panel{position:absolute}
+.lt-pop__bar{height:4px;background:var(--lt-line);border-radius:4px;margin:0 0 12px;overflow:hidden}
+.lt-pop__bar i{display:block;height:100%;width:0;background:var(--lt-green);transition:width .1s linear}
+.lt-sheet--pop .lt-list{grid-template-columns:1fr}
+.lt-sheet--pop .lt-list a.is-done{color:var(--lt-muted)!important}
+@media (min-width:768px){.lt-sheet--pop .lt-sheet__panel{bottom:82px!important;width:380px!important;border-radius:24px!important;border:1px solid var(--lt-line);animation:ltPop .18s ease-out!important}}
+@keyframes ltPop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 CSS;
 }
 
@@ -228,16 +245,20 @@ if(S){
  var side=document.createElement('aside');side.className='lt-side';side.innerHTML='<div class="lt-side__title"></div>';side.firstChild.textContent=title;side.appendChild(list(false));side.insertAdjacentHTML('beforeend','<div class="lt-side__bar"><i></i></div>');document.body.appendChild(side);
  lists.push(side.querySelector('.lt-list'));bars.push(side.querySelector('i'));
  var fab=document.createElement('button');fab.type='button';fab.className='lt-fab';fab.innerHTML='<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lt-fab__cur"></span><span class="lt-fab__cnt"></span>';document.body.appendChild(fab);
- curEls.push(fab.querySelector('.lt-fab__cur'));cntEls.push(fab.querySelector('.lt-fab__cnt'));
+ if(V===8){fab.classList.add('lt-fab--site');fab.setAttribute('aria-haspopup','dialog');fab.innerHTML='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 4.5h12M3 9h12M3 13.5h7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lt-fab__lbl"></span><span class="lt-fab__cnt"></span>';fab.querySelector('.lt-fab__lbl').textContent=title}
+ if(fab.querySelector('.lt-fab__cur'))curEls.push(fab.querySelector('.lt-fab__cur'));cntEls.push(fab.querySelector('.lt-fab__cnt'));
  var sh=document.createElement('div');sh.className='lt-sheet';sh.innerHTML='<div class="lt-sheet__bg"></div><div class="lt-sheet__panel" role="dialog" aria-modal="true"><div class="lt-sheet__grip"></div><div class="lt-card__title" style="margin-bottom:8px"></div></div>';sh.querySelector('.lt-card__title').textContent=title;sh.querySelector('.lt-sheet__panel').appendChild(list(true));document.body.appendChild(sh);
  lists.push(sh.querySelector('.lt-list'));
  fab.onclick=function(){sh.classList.add('is-open')};close=function(){sh.classList.remove('is-open')};sh.querySelector('.lt-sheet__bg').onclick=close;
- away.push(fab);
+ if(V!==8)away.push(fab);
  if(V===7||V===9){rail=document.createElement('nav');rail.className='lt-rail2';rail.setAttribute('aria-label',title);var dw=document.createElement('div');dw.className='lt-rail2__dashes';
   items.forEach(function(it,k){var a=document.createElement('a');a.className='lt-dash';a.href='#'+it.id;a.dataset.i=k;a.setAttribute('aria-label',it.text);dw.appendChild(a)});
   var pop=document.createElement('div');pop.className='lt-rail2__pop lt-side';pop.innerHTML='<div class="lt-side__title"></div>';pop.firstChild.textContent=title;pop.appendChild(list(false));
   rail.appendChild(dw);rail.appendChild(pop);document.body.appendChild(rail);lists.push(dw);lists.push(pop.querySelector('.lt-list'))}
- if(V===8)sh.classList.add('lt-sheet--pop');
+ if(V===8){sh.classList.add('lt-sheet--pop');var pn=sh.querySelector('.lt-sheet__panel'),hd=pn.querySelector('.lt-card__title');hd.classList.add('lt-pop__title');
+  var x=document.createElement('button');x.type='button';x.className='lt-pop__x';x.setAttribute('aria-label','Close');x.innerHTML='<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';x.onclick=function(){close()};pn.insertBefore(x,hd);
+  var pb=document.createElement('div');pb.className='lt-pop__bar';pb.innerHTML='<i></i>';hd.parentNode.insertBefore(pb,hd.nextSibling);bars.push(pb.firstChild);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});[].forEach.call(pn.querySelectorAll('.lt-list a'),function(a){a.addEventListener('click',function(){setTimeout(close,50)})})}
  var place=function(){var r=body.getBoundingClientRect(),sw=Math.min(250,r.left-80),wide=window.innerWidth>=1280&&sw>=200;side.style.width=Math.max(200,sw)+'px';side.style.left=Math.max(16,r.left-sw-64)+'px';
   if(V===7){var w7=window.innerWidth>=1024;showEls=w7?[rail]:[fab];(w7?fab:rail).classList.remove('is-on');side.classList.remove('is-on');return}
   if(V===8){showEls=[fab];side.classList.remove('is-on');return}

@@ -64,13 +64,13 @@ function lai_meta_css(): string {
 :root{--lm-ink:#10192d;--lm-green:#31d44b;--lm-green-d:#15802a;--lm-muted:#6b7385;--lm-line:#eceef2}
 .data.lm-on{display:block!important;padding:0!important}
 .data.lm-on>.date,.data.lm-on>.author{display:none!important}
-.lm{font-size:14px;line-height:20px;color:var(--lm-ink)}
+.lm{font-size:14px;line-height:20px;font-weight:400;color:var(--lm-ink)}
 .lm a{text-decoration:none!important;color:inherit!important;background:none!important}
 .lm a:before,.lm a:after{content:none!important;display:none!important}
 .lm-ava{flex:0 0 auto;border-radius:50%;object-fit:cover;object-position:center top;display:block;background:#eef0f3}
 .lm-name{font-weight:600;color:var(--lm-ink)!important}
 .lm-name:hover{color:var(--lm-green-d)!important}
-.lm-job{font-size:13px;line-height:18px;color:var(--lm-muted)}
+.lm-job{font-size:13px;line-height:18px;font-weight:400;color:var(--lm-muted)}
 .lm-ico{flex:0 0 auto;color:var(--lm-green-d)}
 .lm-dot{width:3px;height:3px;border-radius:50%;background:#c3c7cf;flex:0 0 auto}
 

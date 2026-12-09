@@ -10,7 +10,7 @@ function lai_toc_variant(): int {
 	if ( ! is_singular( array( 'post', 'service', 'licensing', 'industry', 'target' ) ) ) return 0;
 	// По умолчанию — вариант 2 (карточка + липкое боковое оглавление). ?lai_toc=0 — старое оглавление Easy TOC, ?lai_toc=1…6 — превью других вариантов.
 	$v = isset( $_GET['lai_toc'] ) ? (int) $_GET['lai_toc'] : 2;
-	return ( $v >= 1 && $v <= 6 ) ? $v : 0;
+	return ( $v >= 1 && $v <= 9 ) ? $v : 0;
 }
 
 add_action( 'wp_head', function () {
@@ -154,6 +154,21 @@ body.admin-bar .lt-chips{top:32px}
 @media (max-width:767.98px){.lt-grid{grid-template-columns:1fr}.lt-grid a{padding:14px 16px}}
 /* телефон: плавающие кнопки над виджетом чата, прячутся при прокрутке вниз */
 @media (max-width:767.98px){.lt-fab,.lt-ring,.lt-back{bottom:92px}}
+
+/* ── Вариант 7: полоски у края экрана, при наведении — список; 8: кнопка внизу слева и на ПК; 9: боковой список, у широких блоков сворачивается в полоски ── */
+.lt-rail2{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:55;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.lt-rail2.is-on{opacity:1;visibility:visible}
+.lt-rail2__dashes{display:flex;flex-direction:column;gap:10px;padding:14px 11px;border-radius:14px;background:rgba(255,255,255,.94);box-shadow:0 4px 18px rgba(16,25,45,.10)}
+.lt-dash{display:block;width:14px;height:3px;border-radius:2px;background:#d5d9e0;transition:width .2s,background-color .2s}
+.lt-dash.is-done{background:#9aa1ad}.lt-dash.is-active{width:22px;background:var(--lt-green)}
+.lt-rail2 .lt-rail2__pop{position:absolute;left:0;top:50%;width:300px;max-height:72vh;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 14px 44px rgba(16,25,45,.18);padding:16px 14px 16px 8px;opacity:0;visibility:hidden;transform:translate(-6px,-50%);transition:opacity .18s,transform .18s,visibility .18s}
+.lt-rail2:hover .lt-rail2__pop,.lt-rail2:focus-within .lt-rail2__pop{opacity:1;visibility:visible;transform:translate(0,-50%)}
+.lt-rail2 .lt-rail2__pop .lt-side__bar{display:none}
+@media (min-width:768px){
+ .lt-sheet--pop .lt-sheet__bg{background:transparent!important}
+ .lt-sheet--pop .lt-sheet__panel{left:16px!important;right:auto!important;bottom:76px!important;width:360px!important;max-height:65vh!important;border-radius:18px!important;box-shadow:0 14px 44px rgba(16,25,45,.18)!important}
+ .lt-sheet--pop .lt-sheet__grip{display:none}
+}
 CSS;
 }
 
@@ -202,13 +217,14 @@ if(V===6){var gr=document.createElement('ol');gr.className='lt-grid lt-list';ite
 var limit=V===6?4:(window.innerWidth<768?5:6);
 if(items.length>limit+(V===6?1:2)){card.classList.add('is-collapsed');var mb=document.createElement('button');mb.type='button';mb.className='lt-more';var upd=function(){mb.innerHTML=(card.classList.contains('is-collapsed')?T.all+' '+items.length:T.less)+' '+chev};upd();mb.onclick=function(){card.classList.toggle('is-collapsed');upd()};card.appendChild(mb)}
 if(window.innerWidth<768&&V!==6){var hd=card.querySelector('.lt-card__head');card.classList.add('lt-foldable','is-folded');hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded','false');var fold=function(){var f=card.classList.toggle('is-folded');hd.setAttribute('aria-expanded',f?'false':'true')};hd.addEventListener('click',fold);hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fold()}})}
-if(V===2){if(ez)ez.classList.add('lt-hidden')}/* вариант 2: без карточки в начале — только боковой список / кнопка на телефоне */
+var S=V===2||V>=7;
+if(S){if(ez)ez.classList.add('lt-hidden')}/* вариант 2: без карточки в начале — только боковой список / кнопка на телефоне */
 else if(svc){dataBox.parentNode.insertBefore(card,dataBox.nextSibling);card.style.marginTop='24px'}else{ez.parentNode.insertBefore(card,ez);ez.classList.add('lt-hidden')}
 var lists=[card.querySelector('.lt-list')], bars=[], curEls=[], cntEls=[], showEls=[];
 var close=function(){};
 function mkSheet(){var sh=document.createElement('div');sh.className='lt-sheet';sh.innerHTML='<div class="lt-sheet__bg"></div><div class="lt-sheet__panel" role="dialog" aria-modal="true"><div class="lt-sheet__grip"></div><div class="lt-card__title" style="margin-bottom:8px"></div></div>';sh.querySelector('.lt-card__title').textContent=title;sh.querySelector('.lt-sheet__panel').appendChild(list(true));document.body.appendChild(sh);lists.push(sh.querySelector('.lt-list'));sh.querySelector('.lt-sheet__bg').onclick=function(){sh.classList.remove('is-open')};return sh}
-var away=[], rings=[];
-if(V===2){
+var away=[], rings=[], rail=null;
+if(S){
  var side=document.createElement('aside');side.className='lt-side';side.innerHTML='<div class="lt-side__title"></div>';side.firstChild.textContent=title;side.appendChild(list(false));side.insertAdjacentHTML('beforeend','<div class="lt-side__bar"><i></i></div>');document.body.appendChild(side);
  lists.push(side.querySelector('.lt-list'));bars.push(side.querySelector('i'));
  var fab=document.createElement('button');fab.type='button';fab.className='lt-fab';fab.innerHTML='<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lt-fab__cur"></span><span class="lt-fab__cnt"></span>';document.body.appendChild(fab);
@@ -217,7 +233,16 @@ if(V===2){
  lists.push(sh.querySelector('.lt-list'));
  fab.onclick=function(){sh.classList.add('is-open')};close=function(){sh.classList.remove('is-open')};sh.querySelector('.lt-sheet__bg').onclick=close;
  away.push(fab);
- var place=function(){var r=body.getBoundingClientRect(),sw=Math.min(250,r.left-80),wide=window.innerWidth>=1280&&sw>=200;side.style.width=Math.max(200,sw)+'px';side.style.left=Math.max(16,r.left-sw-64)+'px';showEls=wide?[side]:[fab];(wide?fab:side).classList.remove('is-on')};
+ if(V===7||V===9){rail=document.createElement('nav');rail.className='lt-rail2';rail.setAttribute('aria-label',title);var dw=document.createElement('div');dw.className='lt-rail2__dashes';
+  items.forEach(function(it,k){var a=document.createElement('a');a.className='lt-dash';a.href='#'+it.id;a.dataset.i=k;a.setAttribute('aria-label',it.text);dw.appendChild(a)});
+  var pop=document.createElement('div');pop.className='lt-rail2__pop lt-side';pop.innerHTML='<div class="lt-side__title"></div>';pop.firstChild.textContent=title;pop.appendChild(list(false));
+  rail.appendChild(dw);rail.appendChild(pop);document.body.appendChild(rail);lists.push(dw);lists.push(pop.querySelector('.lt-list'))}
+ if(V===8)sh.classList.add('lt-sheet--pop');
+ var place=function(){var r=body.getBoundingClientRect(),sw=Math.min(250,r.left-80),wide=window.innerWidth>=1280&&sw>=200;side.style.width=Math.max(200,sw)+'px';side.style.left=Math.max(16,r.left-sw-64)+'px';
+  if(V===7){var w7=window.innerWidth>=1024;showEls=w7?[rail]:[fab];(w7?fab:rail).classList.remove('is-on');side.classList.remove('is-on');return}
+  if(V===8){showEls=[fab];side.classList.remove('is-on');return}
+  if(V===9&&!wide){rail.classList.remove('is-on')}
+  showEls=wide?(V===9?[side,rail]:[side]):[fab];(wide?fab:side).classList.remove('is-on')};
  scanBlk=function(){blk=[];if(showEls[0]!==side)return;var lim=parseFloat(side.style.left)+side.offsetWidth+8,sy=window.scrollY;
   [].forEach.call(document.querySelectorAll('body *'),function(e){var r=e.getBoundingClientRect();if(r.left>=lim||r.right<=0||r.width<16||r.height<16||e.contains(body)||!e.offsetParent&&e.tagName!=='IMG')return;
    if(e.closest('.lt-side,.lt-fab,.lt-sheet,header,footer,script,style,noscript'))return;var cs=getComputedStyle(e);if(cs.position==='fixed'||cs.visibility==='hidden'||+cs.opacity===0)return;
@@ -260,11 +285,11 @@ function tick(){
  var y=Math.round(window.innerHeight*0.35),act=-1;for(var i=0;i<items.length;i++){if(items[i].el.getBoundingClientRect().top<=y)act=i;else break}
  var br=area.getBoundingClientRect(),cr=card.getBoundingClientRect();
  var prog=Math.min(1,Math.max(0,(y-br.top)/Math.max(1,br.height-window.innerHeight*0.6)));
- var st=V===2?(dataBox||body).getBoundingClientRect():cr;
- var on=(V===2?st.bottom<110:cr.bottom<0)&&br.bottom>window.innerHeight*0.5;
- if(V===2&&document.body.scrollHeight!==lastH){lastH=document.body.scrollHeight;scanBlk()}
- var hit=false;if(V===2&&on&&blk.length&&showEls[0]===side){var t0=window.scrollY+side.getBoundingClientRect().top,t1=t0+side.offsetHeight;for(var k=0;k<blk.length;k++){if(blk[k][0]<t1&&blk[k][1]>t0){hit=true;break}}}
- showEls.forEach(function(e){e.classList.toggle('is-on',on&&!hit)});
+ var st=S?(dataBox||body).getBoundingClientRect():cr;
+ var on=(S?st.bottom<110:cr.bottom<0)&&br.bottom>window.innerHeight*0.5;
+ if((V===2||V===9)&&document.body.scrollHeight!==lastH){lastH=document.body.scrollHeight;scanBlk()}
+ var hit=false;if((V===2||V===9)&&on&&blk.length&&showEls[0]===side){var t0=window.scrollY+side.getBoundingClientRect().top,t1=t0+side.offsetHeight;for(var k=0;k<blk.length;k++){if(blk[k][0]<t1&&blk[k][1]>t0){hit=true;break}}}
+ if(V===9&&showEls[0]===side){side.classList.toggle('is-on',on&&!hit);rail.classList.toggle('is-on',on&&hit)}else showEls.forEach(function(e){e.classList.toggle('is-on',on&&!hit)});
  if(!on)close();
  var dy=window.scrollY-lastY;if(Math.abs(dy)>6){away.forEach(function(e){e.classList.toggle('is-away',dy>0&&window.scrollY>300)});lastY=window.scrollY}
  rings.forEach(function(r){r.el.setAttribute('stroke-dashoffset',(r.c*(1-prog)).toFixed(1))});

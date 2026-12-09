@@ -54,8 +54,8 @@ add_action( 'wp_footer', function () {
 		'url'    => $p['url'],
 		'pub'    => gmdate( 'c', $pub ),
 		'pubF'   => $lc( wp_date( $fmt, $pub ) ),
-		'mod'    => ( $mod - $pub >= DAY_IN_SECONDS ) ? gmdate( 'c', $mod ) : '',
-		'modF'   => ( $mod - $pub >= DAY_IN_SECONDS ) ? $lc( wp_date( $fmt, $mod ) ) : '',
+		'mod'    => gmdate( 'c', max( $mod, $pub ) ),
+		'modF'   => $lc( wp_date( $fmt, max( $mod, $pub ) ) ),
 		't'      => lai_meta_labels(),
 	);
 	echo '<script id="lai-meta-js">window.LAI_META=' . wp_json_encode( $d ) . ";\n" . lai_meta_js() . "\n</script>\n";

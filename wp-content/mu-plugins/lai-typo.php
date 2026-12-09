@@ -56,7 +56,7 @@ html{scroll-padding-top:116px}.lt-target{scroll-margin-top:116px!important}
  .content-page table,.content-page table tbody,.content-page table tr,.content-page table td{display:block!important;width:100%!important}
  .content-page table tr{background:#fff;border:1px solid #e4e7ec;border-radius:14px;padding:12px 16px;margin:0 0 12px;box-shadow:0 4px 14px rgba(16,25,45,.05)}
  .content-page table tbody tr:nth-child(even) td,.content-page table td{background:transparent!important;border:0!important;padding:4px 0!important}
- .content-page table td:first-child{font-size:16px!important;line-height:24px!important;font-weight:600;padding-bottom:6px!important;border-bottom:1px solid #eef0f3!important;margin-bottom:4px}
+ .content-page table tr>td:first-child{font-size:16px!important;line-height:24px!important;font-weight:600!important;padding-bottom:6px!important;border-bottom:1px solid #eef0f3!important;margin-bottom:4px}
  .content-page table td[data-label]:not(:first-child):before{content:attr(data-label);display:block;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7385;margin:6px 0 2px}
 }
 <?php endif; ?>

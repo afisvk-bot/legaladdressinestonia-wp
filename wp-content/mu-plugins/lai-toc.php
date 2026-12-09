@@ -173,7 +173,7 @@ var titleEl=ez&&ez.querySelector('.ez-toc-title'), title=(titleEl&&titleEl.textC
 var slug=function(t){return t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'').slice(0,60)||'s'};
 var items=svc?[].slice.call(document.querySelectorAll('.content-page.single-page h2')).filter(function(h){
  if(h.closest('header,footer,nav,.head-title')) return false;
- var sec=h.closest('.flex-cont')||h.parentElement; if(sec&&sec.querySelector('.article-card')) return false;
+ if(h.closest('.blog,.article-card')) return false;
  return h.textContent.trim().length>2;
 }).sort(function(a,b){return a.getBoundingClientRect().top-b.getBoundingClientRect().top}).map(function(h,i){
  if(!h.id) h.id=slug(h.textContent)+'-'+i; h.classList.add('lt-target'); return {id:h.id,text:h.textContent.trim().replace(/\s+/g,' '),el:h};

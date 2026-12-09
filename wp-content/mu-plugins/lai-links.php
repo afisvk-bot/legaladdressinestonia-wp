@@ -18,6 +18,8 @@ function lai_links_css(): string {
 	$NOT = ':not(.btn):not([class*="btn-"]):not(.ez-toc-link):not(.ez-toc-btn):not(.collapsed):not([data-toggle]):not([data-bs-toggle])';
 	$X   = ':not(:is(.ez-toc-container,#ez-toc-container,.rank-math-breadcrumb,.author,.author-data,.lai-ab,.article-card,.wpcf7,.lcf,.lae-cookie-consent,nav,.menu,.tariffs) *)';
 	$A   = "$IN a$NOT$X";
+	// Пункты списков в тексте: тот же размер, что у абзацев (16/24). Пакеты цен, автор, оглавление, меню — без изменений.
+	$LI  = 'body .content-page :is(ul,ol):not(.list-checked) > li:not(.author-data):not(:is(.ez-toc-container,#ez-toc-container,.rank-math-breadcrumb,.tariffs,.packag,.lai-ab,.article-card,nav,.menu,form,.wpcf7) *)';
 	return <<<CSS
 :root{--lai-green:#31d44b;--lai-link:#15802a;--lai-link-line:rgba(49,212,75,.55);--lai-link-bg:rgba(49,212,75,.12);--lai-muted:#5b6475}
 
@@ -31,7 +33,7 @@ $A::before,$A::after{content:none!important;display:none!important}
 $A :is(b,strong){color:inherit;font-weight:600}
 
 /* ── Списки в тексте: размер как у абзацев ── */
-\$LI{font-size:16px!important;line-height:24px!important}
+$LI{font-size:16px!important;line-height:24px!important}
 
 /* ── Текст в карточках «картинка + текст»: вместо бледно-серого #a5a5a5 — читаемый приглушённый ── */
 body .content-page .service-img-text :is(p,li):not(.txt-grey){color:var(--lai-muted)!important}

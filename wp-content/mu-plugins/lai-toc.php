@@ -161,7 +161,7 @@ function lai_toc_js(): string {
 	return <<<'JS'
 (function(){
 var V=window.LAI_TOC, ez=document.getElementById('ez-toc-container')||document.querySelector('.content-page details.i10v-toc'), svc=!ez;
-var dataBox=document.querySelector('.content-page .data');
+var dataBox=document.querySelector('.content-page .data');var blk=[],lastH=0,scanBlk=function(){};
 if(svc&&!dataBox) return;
 var lang=(document.documentElement.lang||'en').slice(0,2);
 var T={
@@ -218,7 +218,12 @@ if(V===2){
  fab.onclick=function(){sh.classList.add('is-open')};close=function(){sh.classList.remove('is-open')};sh.querySelector('.lt-sheet__bg').onclick=close;
  away.push(fab);
  var place=function(){var r=body.getBoundingClientRect(),sw=Math.min(250,r.left-56),wide=window.innerWidth>=1280&&sw>=200;side.style.width=Math.max(200,sw)+'px';side.style.left=Math.max(16,r.left-sw-40)+'px';showEls=wide?[side]:[fab];(wide?fab:side).classList.remove('is-on')};
- place();window.addEventListener('resize',place);
+ scanBlk=function(){blk=[];if(showEls[0]!==side)return;var lim=parseFloat(side.style.left)+side.offsetWidth+16,sy=window.scrollY;
+  [].forEach.call(document.querySelectorAll('body *'),function(e){var r=e.getBoundingClientRect();if(r.left>=lim||r.right<=0||r.width<16||r.height<16||e.contains(body)||!e.offsetParent&&e.tagName!=='IMG')return;
+   if(e.closest('.lt-side,.lt-fab,.lt-sheet,header,footer,script,style,noscript'))return;var cs=getComputedStyle(e);if(cs.position==='fixed'||cs.visibility==='hidden'||+cs.opacity===0)return;
+   var v=cs.backgroundColor!=='rgba(0, 0, 0, 0)'||cs.backgroundImage!=='none'||cs.boxShadow!=='none'||/^(IMG|PICTURE|SVG|VIDEO|IFRAME|CANVAS|TABLE)$/.test(e.tagName)||[].some.call(e.childNodes,function(n){return n.nodeType===3&&n.textContent.trim()});
+   if(v)blk.push([r.top+sy-24,r.bottom+sy+24])})};
+ place();scanBlk();window.addEventListener('resize',function(){place();scanBlk();tick()});window.addEventListener('load',function(){scanBlk();tick()});setTimeout(function(){scanBlk();tick()},2500);
 }
 if(V===3){
  var top=document.createElement('div');top.className='lt-top';top.innerHTML='<div class="lt-top__row"><button type="button" class="lt-top__btn" aria-expanded="false"><span class="lt-top__lbl"></span><span class="lt-top__cur"></span><span class="lt-top__cnt"></span><span class="lt-top__chev">'+chev+'</span></button></div><div class="lt-top__drop"></div><div class="lt-top__bar"><i></i></div>';
@@ -257,7 +262,9 @@ function tick(){
  var prog=Math.min(1,Math.max(0,(y-br.top)/Math.max(1,br.height-window.innerHeight*0.6)));
  var st=V===2?(dataBox||body).getBoundingClientRect():cr;
  var on=(V===2?st.bottom<110:cr.bottom<0)&&br.bottom>window.innerHeight*0.5;
- showEls.forEach(function(e){e.classList.toggle('is-on',on)});
+ if(V===2&&document.body.scrollHeight!==lastH){lastH=document.body.scrollHeight;scanBlk()}
+ var hit=false;if(V===2&&on&&blk.length&&showEls[0]===side){var t0=window.scrollY+side.getBoundingClientRect().top,t1=t0+side.offsetHeight;for(var k=0;k<blk.length;k++){if(blk[k][0]<t1&&blk[k][1]>t0){hit=true;break}}}
+ showEls.forEach(function(e){e.classList.toggle('is-on',on&&!hit)});
  if(!on)close();
  var dy=window.scrollY-lastY;if(Math.abs(dy)>6){away.forEach(function(e){e.classList.toggle('is-away',dy>0&&window.scrollY>300)});lastY=window.scrollY}
  rings.forEach(function(r){r.el.setAttribute('stroke-dashoffset',(r.c*(1-prog)).toFixed(1))});

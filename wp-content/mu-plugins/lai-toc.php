@@ -180,7 +180,7 @@ body.admin-bar .lt-chips{top:32px}
 .lt-up{width:48px;height:48px;box-sizing:border-box;border:2px solid var(--lt-green);border-radius:12px;background:transparent;color:var(--lt-green);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:none;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background-color .15s}
 .lt-up.is-on{opacity:1;visibility:visible;transform:none}
 .lt-up:hover{background:rgba(49,212,75,.10)}
-@media (max-width:767.98px){.lt-dock{bottom:96px}}
+@media (max-width:767.98px){.lt-dock{bottom:112px}}
 .lt-sheet--pop .lt-sheet__panel{padding:22px 18px 14px 22px}
 .lt-pop__title{font-size:20px!important;line-height:28px!important;font-weight:600!important;color:var(--lt-ink);margin:0 44px 10px 0!important}
 .lt-pop__x{position:absolute;top:18px;right:16px;width:34px;height:34px;border:0;border-radius:50%;background:#f2f4f7;color:var(--lt-ink);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
@@ -255,6 +255,7 @@ if(S){
  if(V===8){fab.classList.add('lt-fab--site');fab.setAttribute('aria-haspopup','dialog');fab.innerHTML='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 4.5h12M3 9h12M3 13.5h7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lt-fab__lbl"></span>';fab.querySelector('.lt-fab__lbl').textContent=title;
   var dock=document.createElement('div');dock.className='lt-dock';document.body.appendChild(dock);dock.appendChild(fab);
   var up=document.createElement('button');up.type='button';up.className='lt-up';up.setAttribute('aria-label','Scroll to top');up.innerHTML='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 14V4M4.5 8.5L9 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';up.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};dock.appendChild(up);
+  var chatFit=function(){var c=document.getElementById('LeadboosterContainer'),h=0;if(window.innerWidth<768&&c){var r=c.getBoundingClientRect();if(r.height>0&&r.height<240&&r.bottom>=window.innerHeight-4)h=window.innerHeight-r.top}dock.style.bottom=h?Math.round(h+12)+'px':''};setInterval(chatFit,1500);window.addEventListener('resize',chatFit);
   var upT=function(){up.classList.toggle('is-on',window.scrollY>700)};window.addEventListener('scroll',upT,{passive:true});upT()}
  if(fab.querySelector('.lt-fab__cur'))curEls.push(fab.querySelector('.lt-fab__cur'));if(fab.querySelector('.lt-fab__cnt'))cntEls.push(fab.querySelector('.lt-fab__cnt'));
  var sh=document.createElement('div');sh.className='lt-sheet';sh.innerHTML='<div class="lt-sheet__bg"></div><div class="lt-sheet__panel" role="dialog" aria-modal="true"><div class="lt-sheet__grip"></div><div class="lt-card__title" style="margin-bottom:8px"></div></div>';sh.querySelector('.lt-card__title').textContent=title;sh.querySelector('.lt-sheet__panel').appendChild(list(true));document.body.appendChild(sh);

@@ -93,7 +93,7 @@ body.admin-bar .lt-top{top:32px}
 .lt-top.is-open .lt-top__drop{display:block}
 .lt-top__drop .lt-list{grid-template-columns:1fr}
 @media (max-width:782px){body.admin-bar .lt-top{top:46px}}
-@media (max-width:767.98px){.lt-top__lbl{display:none}.lt-top__row{height:54px}}
+@media (max-width:767.98px){.lt-fab{bottom:96px}.lt-top__lbl{display:none}.lt-top__row{height:54px}}
 CSS;
 }
 

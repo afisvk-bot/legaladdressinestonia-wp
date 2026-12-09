@@ -14,10 +14,12 @@ add_filter( 'wp_nav_menu_items', function ( $items, $args ) {
 
 /* Кнопка «Cookie settings» в начале страницы Cookie Notice (на всех языках): снова открывает баннер согласия (cookies.js ловит [data-lae-cookie-settings]). */
 add_filter( 'the_content', function ( $content ) {
-	if ( isset( $_GET['lai_old'] ) || ! is_page() || ! in_the_loop() || ! is_main_query() ) return $content;
+	if ( isset( $_GET['lai_old'] ) || ! is_page() ) return $content;
+	static $done = false; if ( $done ) return $content;
 	$slugs = array( 'cookies', 'cookies-cn', 'cookies-de', 'cookies-es', 'cookies-fr', 'cookies-ru', 'cookies-pt', 'cerezler', 'povidomlennia-pro-fayly-cookie' );
 	$p = get_post();
-	if ( ! $p || ! in_array( $p->post_name, $slugs, true ) ) return $content;
+	if ( ! $p || (int) $p->ID !== (int) get_queried_object_id() || ! in_array( $p->post_name, $slugs, true ) ) return $content;
+	$done = true;
 	$lang = function_exists( 'pll_get_post_language' ) ? ( pll_get_post_language( $p->ID, 'slug' ) ?: 'en' ) : 'en';
 	$txt = array(
 		'en' => 'You can change or withdraw your cookie consent at any time.',

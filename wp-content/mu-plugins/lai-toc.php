@@ -217,7 +217,7 @@ if(V===2){
  lists.push(sh.querySelector('.lt-list'));
  fab.onclick=function(){sh.classList.add('is-open')};close=function(){sh.classList.remove('is-open')};sh.querySelector('.lt-sheet__bg').onclick=close;
  away.push(fab);
- var place=function(){var r=body.getBoundingClientRect(),wide=window.innerWidth>=1280&&r.left>=300;side.style.left=Math.max(16,r.left-250-48)+'px';showEls=wide?[side]:[fab];(wide?fab:side).classList.remove('is-on')};
+ var place=function(){var r=body.getBoundingClientRect(),sw=Math.min(250,r.left-56),wide=window.innerWidth>=1280&&sw>=200;side.style.width=Math.max(200,sw)+'px';side.style.left=Math.max(16,r.left-sw-40)+'px';showEls=wide?[side]:[fab];(wide?fab:side).classList.remove('is-on')};
  place();window.addEventListener('resize',place);
 }
 if(V===3){

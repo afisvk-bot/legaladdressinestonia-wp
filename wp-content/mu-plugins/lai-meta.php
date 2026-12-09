@@ -92,6 +92,7 @@ function lai_meta_css(): string {
 .lm2__pill--upd{background:#f1fbf3;border-color:#cdeed3}
 .lm2__pill span{color:var(--lm-muted)}
 a.lm2__pill:hover{border-color:var(--lm-green)}
+@media (max-width:575.98px){.lm2{gap:6px}.lm2__pill{height:32px;padding:0 11px;gap:6px;font-size:12.5px}.lm2__pill--who{padding-left:3px}.lm2__pill--who .lm-ava{width:24px;height:24px}.lm1__when{gap:6px;font-size:12.5px}}
 
 /* 3 — карточка автора с датами */
 .lm3{display:grid;grid-template-columns:1fr auto;gap:16px 32px;align-items:center;padding:18px 22px;border-radius:18px;background:#f8f9fb;border:1px solid var(--lm-line)}

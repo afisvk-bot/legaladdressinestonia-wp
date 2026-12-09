@@ -116,7 +116,7 @@ var D=window.LAI_META, box=document.querySelector('.content-page .data');
 if(!D||!box) return;
 var T=D.t, esc=function(s){var e=document.createElement('i');e.textContent=s||'';return e.innerHTML};
 var area=document.querySelector('.article-content')||document.querySelector('.content-page.single-page')||document.body;
-var words=(area.innerText||'').split(/\s+/).length, mins=Math.max(1,Math.round(words/200));
+var words=(area.innerText||'').split(/\s+/).length, mins=/^zh/.test(document.documentElement.lang||'')?Math.max(1,Math.round((area.innerText||'').replace(/\s+/g,'').length/450)):Math.max(1,Math.round(words/200));
 var ava=function(sz){return D.image?'<img class="lm-ava" src="'+esc(D.image)+'" width="'+sz+'" height="'+sz+'" alt="'+esc(D.name)+'" loading="lazy" decoding="async">':''};
 var name='<a class="lm-name" href="'+esc(D.url)+'" rel="author">'+esc(D.name)+'</a>';
 var cal='<svg class="lm-ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.8v2.6M10.5 1.8v2.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>';

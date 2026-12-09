@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: LAI — Meta preview (варианты блока даты и автора)
+ * Plugin Name: LAI — Meta (карточка автора с датами в статьях и услугах)
  * Description: Превью трёх вариантов строки «дата + автор» в статьях и на страницах услуг. Включается только параметром: ?lai_meta=1 (строка с фото автора), ?lai_meta=2 (метки-«пилюли»), ?lai_meta=3 (карточка автора с датами). Без параметра страница не меняется. Данные автора берутся из профиля (как в блоке «Об авторе»), даты — публикации и обновления, на языке страницы.
  * Version:     0.1.0
  */
@@ -8,22 +8,23 @@ defined( 'ABSPATH' ) || exit;
 
 function lai_meta_variant(): int {
 	if ( ! is_singular( array( 'post', 'service', 'licensing', 'industry', 'target' ) ) ) return 0;
-	$v = isset( $_GET['lai_meta'] ) ? (int) $_GET['lai_meta'] : 0;
+	// По умолчанию — вариант 3 (карточка автора). ?lai_meta=0 — старая строка темы, ?lai_meta=1|2 — превью других вариантов.
+	$v = isset( $_GET['lai_meta'] ) ? (int) $_GET['lai_meta'] : 3;
 	return ( $v >= 1 && $v <= 3 ) ? $v : 0;
 }
 
 function lai_meta_labels(): array {
 	$l = function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : 'en';
 	$t = array(
-		'en' => array( 'pub' => 'Published', 'upd' => 'Updated', 'min' => 'min read', 'by' => 'Written by', 'read' => 'Reading time' ),
-		'ru' => array( 'pub' => 'Опубликовано', 'upd' => 'Обновлено', 'min' => 'мин чтения', 'by' => 'Автор', 'read' => 'Время чтения' ),
-		'uk' => array( 'pub' => 'Опубліковано', 'upd' => 'Оновлено', 'min' => 'хв читання', 'by' => 'Автор', 'read' => 'Час читання' ),
-		'de' => array( 'pub' => 'Veröffentlicht', 'upd' => 'Aktualisiert', 'min' => 'Min. Lesezeit', 'by' => 'Autorin/Autor', 'read' => 'Lesezeit' ),
-		'es' => array( 'pub' => 'Publicado', 'upd' => 'Actualizado', 'min' => 'min de lectura', 'by' => 'Autor', 'read' => 'Lectura' ),
-		'fr' => array( 'pub' => 'Publié', 'upd' => 'Mis à jour', 'min' => 'min de lecture', 'by' => 'Auteur', 'read' => 'Lecture' ),
-		'pt' => array( 'pub' => 'Publicado', 'upd' => 'Atualizado', 'min' => 'min de leitura', 'by' => 'Autor', 'read' => 'Leitura' ),
-		'tr' => array( 'pub' => 'Yayınlandı', 'upd' => 'Güncellendi', 'min' => 'dk okuma', 'by' => 'Yazar', 'read' => 'Okuma süresi' ),
-		'zh' => array( 'pub' => '发布于', 'upd' => '更新于', 'min' => '分钟阅读', 'by' => '作者', 'read' => '阅读时间' ),
+		'en' => array( 'pub' => 'Published', 'upd' => 'Updated', 'min' => 'min read', 'by' => 'Written by', 'read' => 'Reading time', 'ms' => 'min' ),
+		'ru' => array( 'pub' => 'Опубликовано', 'upd' => 'Обновлено', 'min' => 'мин чтения', 'by' => 'Автор', 'read' => 'Время чтения', 'ms' => 'мин' ),
+		'uk' => array( 'pub' => 'Опубліковано', 'upd' => 'Оновлено', 'min' => 'хв читання', 'by' => 'Автор', 'read' => 'Час читання', 'ms' => 'хв' ),
+		'de' => array( 'pub' => 'Veröffentlicht', 'upd' => 'Aktualisiert', 'min' => 'Min. Lesezeit', 'by' => 'Geschrieben von', 'read' => 'Lesezeit', 'ms' => 'Min.' ),
+		'es' => array( 'pub' => 'Publicado', 'upd' => 'Actualizado', 'min' => 'min de lectura', 'by' => 'Autor', 'read' => 'Lectura', 'ms' => 'min' ),
+		'fr' => array( 'pub' => 'Publié', 'upd' => 'Mis à jour', 'min' => 'min de lecture', 'by' => 'Auteur', 'read' => 'Lecture', 'ms' => 'min' ),
+		'pt' => array( 'pub' => 'Publicado', 'upd' => 'Atualizado', 'min' => 'min de leitura', 'by' => 'Autor', 'read' => 'Leitura', 'ms' => 'min' ),
+		'tr' => array( 'pub' => 'Yayınlandı', 'upd' => 'Güncellendi', 'min' => 'dk okuma', 'by' => 'Yazar', 'read' => 'Okuma süresi', 'ms' => 'dk' ),
+		'zh' => array( 'pub' => '发布于', 'upd' => '更新于', 'min' => '分钟阅读', 'by' => '作者', 'read' => '阅读时间', 'ms' => '分钟' ),
 	);
 	return $t[ $l ] ?? $t['en'];
 }
@@ -41,9 +42,9 @@ add_action( 'wp_footer', function () {
 	$p   = ( $uid && function_exists( 'lai_author_profile' ) ) ? lai_author_profile( $uid ) : array( 'name' => '', 'job' => '', 'image' => '', 'url' => '' );
 	$pub = (int) get_post_time( 'U', true, $id );
 	$mod = (int) get_post_modified_time( 'U', true, $id );
-	$fmt = in_array( function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : 'en', array( 'en' ), true ) ? 'F j, Y' : 'j F Y';
-	if ( 'zh' === ( function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : '' ) ) $fmt = 'Y年n月j日';
-	if ( 'de' === ( function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : '' ) ) $fmt = 'j. F Y';
+	$lang = function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : 'en';
+	$fmts = array( 'en' => 'M j, Y', 'de' => 'j. M Y', 'zh' => 'Y年n月j日' );
+	$fmt  = $fmts[ $lang ] ?? 'j M Y'; // ru/uk/es/fr/pt/tr: 23 ноя 2026
 	$d = array(
 		'v'      => $v,
 		'name'   => $p['name'],
@@ -103,7 +104,7 @@ a.lm2__pill:hover{border-color:var(--lm-green)}
 .lm3__facts{display:flex;gap:24px}
 .lm3__facts div{min-width:0}
 .lm3__facts b{display:block;font-size:14px;line-height:20px;font-weight:500;white-space:nowrap}
-@media (max-width:767.98px){.lm3{grid-template-columns:1fr;padding:16px}.lm3__facts{gap:16px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--lm-line)}}
+@media (max-width:767.98px){.lm3{grid-template-columns:1fr;gap:14px;padding:16px}.lm3__who .lm-ava{width:52px;height:52px}.lm3__facts{gap:20px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--lm-line)}}
 CSS;
 }
 
@@ -132,8 +133,8 @@ if(D.v===2){
    '<span class="lm2__pill">'+clk+mins+' '+esc(T.min)+'</span></div>';
 }
 if(D.v===3){
- h='<div class="lm lm3"><div class="lm3__who">'+ava(56)+'<div><span class="lm3__lbl">'+esc(T.by)+'</span>'+name.replace('lm-name','lm-name lm3__name')+(D.job?'<div class="lm-job">'+esc(D.job)+'</div>':'')+'</div></div>'+
-   '<div class="lm3__facts"><div><span class="lm3__lbl">'+esc(T.pub)+'</span><b>'+tPub+'</b></div>'+(tMod?'<div><span class="lm3__lbl">'+esc(T.upd)+'</span><b>'+tMod+'</b></div>':'')+'<div><span class="lm3__lbl">'+esc(T.read)+'</span><b>'+mins+' '+esc(T.min)+'</b></div></div></div>';
+ h='<div class="lm lm3"><div class="lm3__who">'+ava(56)+'<div><span class="lm3__lbl">'+esc(T.by)+'</span>'+name.replace('lm-name','lm-name lm3__name')+'</div></div>'+
+   '<div class="lm3__facts"><div><span class="lm3__lbl">'+esc(T.pub)+'</span><b>'+tPub+'</b></div>'+(tMod?'<div><span class="lm3__lbl">'+esc(T.upd)+'</span><b>'+tMod+'</b></div>':'')+'<div><span class="lm3__lbl">'+esc(T.read)+'</span><b>'+mins+' '+esc(T.ms||T.min)+'</b></div></div></div>';
 }
 box.insertAdjacentHTML('beforeend',h);box.classList.add('lm-on');
 })();

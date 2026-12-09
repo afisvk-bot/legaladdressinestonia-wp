@@ -133,7 +133,7 @@ body.admin-bar .lt-chips{top:32px}
 .lt-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}
 .lt-grid li{padding:0!important;margin:0!important}
 .lt-grid li:before{content:none!important;display:none!important}
-.lt-grid a{display:block;height:100%;padding:16px 18px;border:1px solid var(--lt-line);border-radius:16px;background:#fff;text-decoration:none!important;color:var(--lt-ink)!important;transition:border-color .15s,box-shadow .15s,transform .15s}
+.lt-grid a{display:block;height:100%;margin:0!important;padding:16px 18px;border:1px solid var(--lt-line);border-radius:16px;background:#fff;text-decoration:none!important;color:var(--lt-ink)!important;transition:border-color .15s,box-shadow .15s,transform .15s}
 .lt-grid a:hover{border-color:var(--lt-green);box-shadow:0 8px 24px rgba(16,25,45,.08);transform:translateY(-2px)}
 .lt-grid .lt-num{display:inline-block;font-size:12px;margin-bottom:4px}
 .lt-grid b{display:block;font-size:15px;line-height:21px;font-weight:600;margin-bottom:4px}
@@ -173,7 +173,7 @@ var items=[].slice.call(ez.querySelectorAll('a.ez-toc-link')).map(function(a){
 if(items.length<2) return;
 var body=ez.parentElement, words=(body.innerText||'').split(/\s+/).length, mins=Math.max(1,Math.round(words/200));
 var pad=function(n){return (n<10?'0':'')+n};
-function excerpt(h){var n=h.nextElementSibling,k=0;while(n&&k<6){if(/^H[1-3]$/.test(n.tagName))break;var p=n.tagName==='P'?n:n.querySelector&&n.querySelector('p');if(p&&p.textContent.trim().length>30){var t=p.textContent.trim().replace(/\s+/g,' ');if(t.length>110){t=t.slice(0,110);t=t.slice(0,t.lastIndexOf(' '))+'…'}return t}n=n.nextElementSibling;k++}return ''}
+function excerpt(h){var n=h.nextElementSibling,k=0;while(n&&k<6){if(/^H[1-3]$/.test(n.tagName))break;var p=n.tagName==='P'?n:n.querySelector&&n.querySelector('p,li');var tb=!p&&(n.tagName==='TABLE'?n:n.querySelector&&n.querySelector('table'));if(tb){var th=[].slice.call(tb.querySelectorAll('tr:first-child th, tr:first-child td')).map(function(c){return c.textContent.trim()}).filter(Boolean);if(th.length>1)return th.slice(1).join(' · ').slice(0,110)}if(p&&p.textContent.trim().length>30){var t=p.textContent.trim().replace(/\s+/g,' ');if(t.length>110){t=t.slice(0,110);t=t.slice(0,t.lastIndexOf(' '))+'…'}return t}n=n.nextElementSibling;k++}return ''}
 var chev='<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function list(num){var ol=document.createElement('ol');ol.className='lt-list';items.forEach(function(it,i){var li=document.createElement('li');var a=document.createElement('a');a.href='#'+encodeURIComponent(it.id);a.dataset.i=i;a.innerHTML=(num?'<span class="lt-num">'+pad(i+1)+'</span>':'')+'<span></span>';a.lastChild.textContent=it.text;li.appendChild(a);ol.appendChild(li)});return ol}
 /* карточка вместо свёрнутого Easy TOC */

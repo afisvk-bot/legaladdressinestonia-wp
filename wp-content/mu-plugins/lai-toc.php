@@ -94,7 +94,7 @@ body.admin-bar .lt-top{top:32px}
 .lt-top.is-open .lt-top__drop{display:block}
 .lt-top__drop .lt-list{grid-template-columns:1fr}
 @media (max-width:782px){body.admin-bar .lt-top{top:46px}}
-@media (max-width:767.98px){.lt-fab,.lt-ring,.lt-back{bottom:92px}.lt-top__lbl{display:none}.lt-top__row{height:54px}}
+@media (max-width:767.98px){.lt-top__lbl{display:none}.lt-top__row{height:54px}}
 
 /* ── Вариант 4: липкие вкладки-чипы ── */
 .lt-chips{position:fixed;left:0;right:0;top:0;z-index:90;background:#fff;box-shadow:0 4px 20px rgba(16,25,45,.08);transform:translateY(-100%);transition:transform .22s}
@@ -144,6 +144,8 @@ body.admin-bar .lt-chips{top:32px}
 .lt-back.is-on{opacity:1;visibility:visible;transform:none}
 .lt-back svg{color:var(--lt-green-d)}
 @media (max-width:767.98px){.lt-grid{grid-template-columns:1fr}.lt-grid a{padding:14px 16px}}
+/* телефон: плавающие кнопки над виджетом чата, прячутся при прокрутке вниз */
+@media (max-width:767.98px){.lt-fab,.lt-ring,.lt-back{bottom:92px}}
 CSS;
 }
 

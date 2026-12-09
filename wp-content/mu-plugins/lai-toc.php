@@ -202,7 +202,8 @@ if(V===6){var gr=document.createElement('ol');gr.className='lt-grid lt-list';ite
 var limit=V===6?4:(window.innerWidth<768?5:6);
 if(items.length>limit+(V===6?1:2)){card.classList.add('is-collapsed');var mb=document.createElement('button');mb.type='button';mb.className='lt-more';var upd=function(){mb.innerHTML=(card.classList.contains('is-collapsed')?T.all+' '+items.length:T.less)+' '+chev};upd();mb.onclick=function(){card.classList.toggle('is-collapsed');upd()};card.appendChild(mb)}
 if(window.innerWidth<768&&V!==6){var hd=card.querySelector('.lt-card__head');card.classList.add('lt-foldable','is-folded');hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded','false');var fold=function(){var f=card.classList.toggle('is-folded');hd.setAttribute('aria-expanded',f?'false':'true')};hd.addEventListener('click',fold);hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fold()}})}
-if(svc){dataBox.parentNode.insertBefore(card,dataBox.nextSibling);card.style.marginTop='24px'}else{ez.parentNode.insertBefore(card,ez);ez.classList.add('lt-hidden')}
+if(V===2){if(ez)ez.classList.add('lt-hidden')}/* вариант 2: без карточки в начале — только боковой список / кнопка на телефоне */
+else if(svc){dataBox.parentNode.insertBefore(card,dataBox.nextSibling);card.style.marginTop='24px'}else{ez.parentNode.insertBefore(card,ez);ez.classList.add('lt-hidden')}
 var lists=[card.querySelector('.lt-list')], bars=[], curEls=[], cntEls=[], showEls=[];
 var close=function(){};
 function mkSheet(){var sh=document.createElement('div');sh.className='lt-sheet';sh.innerHTML='<div class="lt-sheet__bg"></div><div class="lt-sheet__panel" role="dialog" aria-modal="true"><div class="lt-sheet__grip"></div><div class="lt-card__title" style="margin-bottom:8px"></div></div>';sh.querySelector('.lt-card__title').textContent=title;sh.querySelector('.lt-sheet__panel').appendChild(list(true));document.body.appendChild(sh);lists.push(sh.querySelector('.lt-list'));sh.querySelector('.lt-sheet__bg').onclick=function(){sh.classList.remove('is-open')};return sh}
@@ -254,7 +255,8 @@ function tick(){
  var y=Math.round(window.innerHeight*0.35),act=-1;for(var i=0;i<items.length;i++){if(items[i].el.getBoundingClientRect().top<=y)act=i;else break}
  var br=area.getBoundingClientRect(),cr=card.getBoundingClientRect();
  var prog=Math.min(1,Math.max(0,(y-br.top)/Math.max(1,br.height-window.innerHeight*0.6)));
- var on=cr.bottom<0&&br.bottom>window.innerHeight*0.5;
+ var st=V===2?(dataBox||body).getBoundingClientRect():cr;
+ var on=(V===2?st.bottom<110:cr.bottom<0)&&br.bottom>window.innerHeight*0.5;
  showEls.forEach(function(e){e.classList.toggle('is-on',on)});
  if(!on)close();
  var dy=window.scrollY-lastY;if(Math.abs(dy)>6){away.forEach(function(e){e.classList.toggle('is-away',dy>0&&window.scrollY>300)});lastY=window.scrollY}

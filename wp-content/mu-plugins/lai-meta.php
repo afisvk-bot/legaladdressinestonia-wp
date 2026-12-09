@@ -135,7 +135,7 @@ if(D.v===2){
 }
 if(D.v===3){
  h='<div class="lm lm3"><div class="lm3__who">'+ava(56)+'<div><span class="lm3__lbl">'+esc(T.by)+'</span>'+name.replace('lm-name','lm-name lm3__name')+'</div></div>'+
-   '<div class="lm3__facts"><div><span class="lm3__lbl">'+esc(T.pub)+'</span><b>'+tPub+'</b></div>'+(tMod?'<div><span class="lm3__lbl">'+esc(T.upd)+'</span><b>'+tMod+'</b></div>':'')+'<div><span class="lm3__lbl">'+esc(T.read)+'</span><b>'+mins+' '+esc(T.ms||T.min)+'</b></div></div></div>';
+   '<div class="lm3__facts"><div><span class="lm3__lbl">'+esc(T.pub)+'</span><b>'+tPub+'</b></div>'+(tMod?'<div><span class="lm3__lbl">'+esc(T.upd)+'</span><b>'+tMod+'</b></div>':'')+'</div></div>';
 }
 box.insertAdjacentHTML('beforeend',h);box.classList.add('lm-on');
 })();

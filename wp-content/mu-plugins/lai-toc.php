@@ -34,7 +34,7 @@ html{scroll-behavior:smooth}
 .lt-card__head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
 .lt-card__title{font-size:20px;line-height:28px;font-weight:600;color:var(--lt-ink)}
 .lt-card__meta{font-size:13px;line-height:20px;color:var(--lt-muted);white-space:nowrap}
-.lt-list{list-style:none;margin:0;padding:0;counter-reset:lt;columns:2;column-gap:32px}
+.lt-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;row-gap:2px}
 .lt-list li{break-inside:avoid;padding:0!important;margin:0!important}
 .lt-list li:before{content:none!important;display:none!important}
 .lt-list a{display:flex;gap:12px;padding:9px 10px;margin:0 -10px;border-radius:12px;color:var(--lt-ink)!important;text-decoration:none!important;font-size:15px!important;line-height:22px;font-weight:400;background:none;transition:background-color .15s,color .15s}
@@ -49,7 +49,7 @@ html{scroll-behavior:smooth}
 .lt-card:not(.is-collapsed) .lt-more svg{transform:rotate(180deg)}
 @media (max-width:767.98px){
  .lt-card{padding:22px 20px 18px;border-radius:20px}
- .lt-list{columns:1}
+ .lt-list{grid-template-columns:1fr}
  .lt-card__head{flex-direction:column;gap:2px}
  .lt-card.is-collapsed .lt-list li:nth-child(n+6){display:none}
 }
@@ -58,7 +58,7 @@ html{scroll-behavior:smooth}
 .lt-side{position:fixed;top:110px;width:250px;max-height:calc(100vh - 140px);overflow:auto;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:50;padding-right:4px}
 .lt-side.is-on{opacity:1;visibility:visible;transform:none}
 .lt-side__title{font-size:13px;line-height:20px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--lt-muted);margin:0 0 10px 14px}
-.lt-side .lt-list{columns:1;border-left:2px solid var(--lt-line)}
+.lt-side .lt-list{grid-template-columns:1fr;row-gap:0;border-left:2px solid var(--lt-line)}
 .lt-side .lt-list a{margin:0 0 0 -2px;padding:7px 10px 7px 14px;border-radius:0 10px 10px 0;border-left:2px solid transparent;font-size:14px!important;line-height:20px}
 .lt-side .lt-list a.is-active{border-left-color:var(--lt-green);background:var(--lt-soft)}
 .lt-side .lt-num{display:none}
@@ -73,7 +73,7 @@ html{scroll-behavior:smooth}
 .lt-sheet__bg{position:absolute;inset:0;background:rgba(16,25,45,.45)}
 .lt-sheet__panel{position:absolute;left:0;right:0;bottom:0;max-height:75vh;overflow:auto;background:#fff;border-radius:24px 24px 0 0;padding:12px 20px 28px;animation:ltUp .22s ease-out}
 .lt-sheet__grip{width:40px;height:4px;border-radius:4px;background:#d9dce2;margin:0 auto 14px}
-.lt-sheet .lt-list{columns:1}
+.lt-sheet .lt-list{grid-template-columns:1fr}
 @keyframes ltUp{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
 
 /* ── Вариант 3: липкая полоса сверху с текущим разделом и прогрессом ── */
@@ -91,7 +91,7 @@ body.admin-bar .lt-top{top:32px}
 .lt-top__bar i{display:block;height:100%;width:0;background:var(--lt-green);transition:width .1s linear}
 .lt-top__drop{display:none;max-width:900px;margin:0 auto;padding:8px 20px 20px;max-height:65vh;overflow:auto}
 .lt-top.is-open .lt-top__drop{display:block}
-.lt-top__drop .lt-list{columns:1}
+.lt-top__drop .lt-list{grid-template-columns:1fr}
 @media (max-width:782px){body.admin-bar .lt-top{top:46px}}
 @media (max-width:767.98px){.lt-top__lbl{display:none}.lt-top__row{height:54px}}
 CSS;

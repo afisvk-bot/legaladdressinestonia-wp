@@ -53,6 +53,12 @@ html{scroll-behavior:smooth}
  .lt-card{padding:22px 20px 18px;border-radius:20px}
  .lt-list{grid-template-columns:1fr}
  .lt-card__head{flex-direction:column;gap:2px}
+ .lt-card.is-folded{padding-bottom:22px}
+ .lt-card.is-folded .lt-list,.lt-card.is-folded .lt-more{display:none!important}
+ .lt-card.is-folded .lt-card__head{margin-bottom:0}
+ .lt-card.lt-foldable .lt-card__head{position:relative;cursor:pointer;padding-right:36px;-webkit-tap-highlight-color:transparent}
+ .lt-card.lt-foldable .lt-card__head:after{content:"";position:absolute;right:4px;top:8px;width:9px;height:9px;border-right:2px solid var(--lt-ink);border-bottom:2px solid var(--lt-ink);transform:rotate(45deg);transition:transform .2s}
+ .lt-card.lt-foldable:not(.is-folded) .lt-card__head:after{transform:rotate(-135deg);top:12px}
  .lt-card.is-collapsed .lt-list li:nth-child(n+6){display:none}
 }
 
@@ -195,6 +201,7 @@ card.querySelector('.lt-card__title').textContent=V===6?T.inart:title;
 if(V===6){var gr=document.createElement('ol');gr.className='lt-grid lt-list';items.forEach(function(it,i){var li=document.createElement('li'),a=document.createElement('a');a.href='#'+it.id;a.dataset.i=i;a.innerHTML='<span class="lt-num">'+pad(i+1)+'</span><b></b><small></small>';a.querySelector('b').textContent=it.text;a.querySelector('small').textContent=excerpt(it.el);li.appendChild(a);gr.appendChild(li)});card.appendChild(gr)}else card.appendChild(list(true));
 var limit=V===6?4:(window.innerWidth<768?5:6);
 if(items.length>limit+(V===6?1:2)){card.classList.add('is-collapsed');var mb=document.createElement('button');mb.type='button';mb.className='lt-more';var upd=function(){mb.innerHTML=(card.classList.contains('is-collapsed')?T.all+' '+items.length:T.less)+' '+chev};upd();mb.onclick=function(){card.classList.toggle('is-collapsed');upd()};card.appendChild(mb)}
+if(window.innerWidth<768&&V!==6){var hd=card.querySelector('.lt-card__head');card.classList.add('lt-foldable','is-folded');hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded','false');var fold=function(){var f=card.classList.toggle('is-folded');hd.setAttribute('aria-expanded',f?'false':'true')};hd.addEventListener('click',fold);hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fold()}})}
 if(svc){dataBox.parentNode.insertBefore(card,dataBox.nextSibling);card.style.marginTop='24px'}else{ez.parentNode.insertBefore(card,ez);ez.classList.add('lt-hidden')}
 var lists=[card.querySelector('.lt-list')], bars=[], curEls=[], cntEls=[], showEls=[];
 var close=function(){};

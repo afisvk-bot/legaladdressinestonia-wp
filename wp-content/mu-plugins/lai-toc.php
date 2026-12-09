@@ -77,7 +77,7 @@ html{scroll-behavior:smooth}
 @keyframes ltUp{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
 
 /* ── Вариант 3: липкая полоса сверху с текущим разделом и прогрессом ── */
-.lt-top{position:fixed;left:0;right:0;top:0;z-index:90;background:rgba(255,255,255,.97);backdrop-filter:saturate(1.4) blur(8px);box-shadow:0 4px 20px rgba(16,25,45,.08);transform:translateY(-100%);transition:transform .22s}
+.lt-top{position:fixed;left:0;right:0;top:0;z-index:90;background:#fff;box-shadow:0 4px 20px rgba(16,25,45,.08);transform:translateY(-100%);transition:transform .22s}
 body.admin-bar .lt-top{top:32px}
 .lt-top.is-on{transform:none}
 .lt-top__row{max-width:900px;margin:0 auto;padding:0 20px;height:58px;display:flex;align-items:center;gap:14px}
@@ -155,7 +155,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 var last=-2;
 function tick(){
- var y=110,act=-1;for(var i=0;i<items.length;i++){if(items[i].el.getBoundingClientRect().top<=y)act=i;else break}
+ var y=Math.round(window.innerHeight*0.35),act=-1;for(var i=0;i<items.length;i++){if(items[i].el.getBoundingClientRect().top<=y)act=i;else break}
  var br=body.getBoundingClientRect(),cr=card.getBoundingClientRect();
  var prog=Math.min(1,Math.max(0,(y-br.top)/Math.max(1,br.height-window.innerHeight*0.6)));
  var on=cr.bottom<0&&br.bottom>window.innerHeight*0.5;

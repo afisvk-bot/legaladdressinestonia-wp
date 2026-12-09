@@ -31,6 +31,6 @@ $A::before,$A::after{content:none!important;display:none!important}
 $A :is(b,strong){color:inherit;font-weight:600}
 
 /* ── Текст в карточках «картинка + текст»: вместо бледно-серого #a5a5a5 — читаемый приглушённый ── */
-body .content-page .service-img-text :is(p,li){color:var(--lai-muted)}
+body .content-page .service-img-text :is(p,li):not(.txt-grey){color:var(--lai-muted)!important}
 CSS;
 }

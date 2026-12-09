@@ -77,7 +77,7 @@ html{scroll-behavior:smooth}
 .lt-fab.is-on.is-away,.lt-ring.is-on.is-away,.lt-back.is-on.is-away{opacity:0;visibility:hidden;transform:translateY(24px)}
 .lt-fab__cur{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;color:#cfd3db}
 .lt-fab__cnt{color:var(--lt-green);font-variant-numeric:tabular-nums}
-.lt-sheet{position:fixed;inset:0;z-index:100;display:none}
+.lt-sheet{position:fixed;inset:0;z-index:2147483647;display:none}
 .lt-sheet.is-open{display:block}
 .lt-sheet__bg{position:absolute;inset:0;background:rgba(16,25,45,.45)}
 .lt-sheet__panel{position:absolute;left:0;right:0;bottom:0;max-height:75vh;overflow:auto;background:#fff;border-radius:24px 24px 0 0;padding:12px 20px 28px;animation:ltUp .22s ease-out}

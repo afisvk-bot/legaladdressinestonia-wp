@@ -200,7 +200,8 @@
    "n": "статей",
    "topics": "Темы",
    "empty": "В этой теме пока нет статей.",
-   "upd": "Обновлено"
+   "upd": "Обновлено",
+   "sub": "Гайды и разборы для владельцев эстонских компаний: налоги, отчётность, банки, e-Residency и лицензии."
   },
   "en": {
    "all": "All articles",
@@ -210,7 +211,8 @@
    "n": "articles",
    "topics": "Topics",
    "empty": "No articles in this topic yet.",
-   "upd": "Updated"
+   "upd": "Updated",
+   "sub": "Guides and explainers for owners of Estonian companies: tax, reporting, banking, e-Residency and licences."
   },
   "uk": {
    "all": "Усі статті",
@@ -220,7 +222,8 @@
    "n": "статей",
    "topics": "Теми",
    "empty": "У цій темі поки немає статей.",
-   "upd": "Оновлено"
+   "upd": "Оновлено",
+   "sub": "Гайди та розбори для власників естонських компаній: податки, звітність, банки, e-Residency і ліцензії."
   },
   "de": {
    "all": "Alle Beiträge",
@@ -230,7 +233,8 @@
    "n": "Beiträge",
    "topics": "Themen",
    "empty": "Zu diesem Thema gibt es noch keine Beiträge.",
-   "upd": "Aktualisiert"
+   "upd": "Aktualisiert",
+   "sub": "Ratgeber für Inhaber estnischer Firmen: Steuern, Berichte, Banken, e-Residency und Lizenzen."
   },
   "es": {
    "all": "Todos los artículos",
@@ -240,7 +244,8 @@
    "n": "artículos",
    "topics": "Temas",
    "empty": "Aún no hay artículos en este tema.",
-   "upd": "Actualizado"
+   "upd": "Actualizado",
+   "sub": "Guías para propietarios de empresas estonias: impuestos, informes, bancos, e-Residency y licencias."
   },
   "fr": {
    "all": "Tous les articles",
@@ -250,7 +255,8 @@
    "n": "articles",
    "topics": "Thèmes",
    "empty": "Pas encore d'articles sur ce thème.",
-   "upd": "Mis à jour"
+   "upd": "Mis à jour",
+   "sub": "Guides pour les dirigeants de sociétés estoniennes : fiscalité, reporting, banques, e-Residency et licences."
   },
   "pt": {
    "all": "Todos os artigos",
@@ -260,7 +266,8 @@
    "n": "artigos",
    "topics": "Temas",
    "empty": "Ainda não há artigos neste tema.",
-   "upd": "Atualizado"
+   "upd": "Atualizado",
+   "sub": "Guias para donos de empresas estonianas: impostos, relatórios, bancos, e-Residency e licenças."
   },
   "tr": {
    "all": "Tüm yazılar",
@@ -270,7 +277,8 @@
    "n": "yazı",
    "topics": "Konular",
    "empty": "Bu konuda henüz yazı yok.",
-   "upd": "Güncellendi"
+   "upd": "Güncellendi",
+   "sub": "Estonya şirket sahipleri için rehberler: vergiler, raporlama, bankalar, e-Residency ve lisanslar."
   },
   "zh": {
    "all": "全部文章",
@@ -280,7 +288,8 @@
    "n": "篇文章",
    "topics": "主题",
    "empty": "该主题暂无文章。",
-   "upd": "更新于"
+   "upd": "更新于",
+   "sub": "为爱沙尼亚公司所有者准备的指南：税务、申报、银行、电子居民与牌照。"
   }
  },
  "slugs": {

@@ -128,7 +128,7 @@ function lai_blog_filtered(): array {
 function lai_blog_url( int $topic ): string {
 	$v    = lai_blog_variant();
 	// параметры превью переносим в ссылки вкладок, только если они заданы в адресе
-	$args = 4 === $v ? array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1 ) ) : array( 'lai_blog' => $v );
+	$args = 4 === $v ? array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1, 'lai_head' => 1 ) ) : array( 'lai_blog' => $v );
 	$args = array_map( 'intval', $args );
 	$link = $topic ? get_term_link( $topic, 'post_tag' ) : get_category_link( lai_blog_cat() );
 	return add_query_arg( $args, is_wp_error( $link ) ? home_url( '/' ) : $link );
@@ -291,7 +291,7 @@ function lai_blog_primary( int $pid ): array {
 }
 
 function lai_blog_topic_url( int $k ): string {
-	$args = array_map( 'intval', array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1 ) ) );
+	$args = array_map( 'intval', array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1, 'lai_head' => 1 ) ) );
 	$link = get_term_link( $k, 'post_tag' );
 	return is_wp_error( $link ) ? '' : add_query_arg( $args, $link );
 }
@@ -393,6 +393,12 @@ function lai_card_css(): string {
 CSS;
 }
 
+
+/** ?lai_head=1..3 — превью вариантов верха страницы блога; 0 — как сейчас. */
+function lai_head_variant(): int {
+	$q = isset( $_GET['lai_head'] ) ? (int) $_GET['lai_head'] : 0;
+	return ( $q >= 1 && $q <= 3 ) ? $q : 0;
+}
 
 /** Вкладки тем: по умолчанию вариант 12 (белая рамка, активная светло-зелёная); ?lai_tabs=1..3 — превью других, ?lai_tabs=0 — подчёркнутые. */
 function lai_tabs_variant(): int {
@@ -499,6 +505,22 @@ function lai_tabs_css(): string {
 .lb-t--11 a[aria-current]{background:#31d44b;color:#fff!important;font-weight:600!important}
 /* 12: активная — светло-зелёная */
 .lb-t--12 a[aria-current]{background:#e6f9e9;color:#15802a!important;font-weight:600!important}
+/* ===== варианты верха страницы (?lai_head) ===== */
+.lb-h1 .head-title,.lb-h3 .head-title{padding:28px 40px 32px!important}
+.lb .lb-hcrumb .rank-math-breadcrumb{margin:0}
+.lb .lb-hcrumb .rank-math-breadcrumb p{margin:0;font-size:13px}
+.lb-h1 .head-title h1,.lb-h3 .head-title h1{margin:10px 0 8px!important}
+.lb .lb-sub{font-size:17px;line-height:27px;color:#3d4657;margin:0;max-width:760px}
+.lb .lb-meta-c{display:inline-block;margin:16px 0 0;font-size:13px;font-weight:600;color:#15802a;background:rgba(255,255,255,.7);border-radius:20px;padding:5px 14px}
+/* 2: без зелёного блока, крупный заголовок на белом */
+.lb-h2-top{padding-top:136px!important;padding-bottom:0!important}
+.lb .lb-h1{font-size:48px;line-height:56px;font-weight:600;margin:14px 0 10px;letter-spacing:-.01em}
+.lb-h2 .lb-h2-top .lb-sub{color:#5b6475}
+.lb-h2 .lb-t{margin-top:28px!important}
+/* 3: вкладки внутри зелёного блока */
+.lb-h3 .head-title .lb-t{margin:24px 0 0!important;border-color:transparent!important;box-shadow:0 4px 16px rgba(16,25,45,.06)}
+.lb-h3 .lb-wrap{padding-top:28px}
+@media(max-width:767px){.lb-h1 .head-title,.lb-h3 .head-title{padding:20px 18px 22px!important}.lb .lb-sub{font-size:15px;line-height:23px}.lb .lb-h1{font-size:32px;line-height:40px}.lb-h2-top{padding-top:110px!important}}
 CSS;
 }
 

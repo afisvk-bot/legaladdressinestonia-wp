@@ -243,7 +243,7 @@ CSS;
 /** ?lai_card=1|2|3 — превью карточки; 0 — карточки темы без изменений. */
 function lai_card_variant(): int {
 	$q = isset( $_GET['lai_card'] ) ? (int) $_GET['lai_card'] : 0;
-	return ( $q >= 1 && $q <= 3 ) ? $q : 0;
+	return ( $q >= 1 && $q <= 6 ) ? $q : 0;
 }
 
 /** Основная тема статьи — первая в списке. */
@@ -273,15 +273,29 @@ function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
 	$tag  = $tl ? '<a class="lc-tag" href="' . esc_url( lai_blog_topic_url( $tk ) ) . '">' . esc_html( $tl ) . '</a>' : '';
 	$ava  = $au['image'] ? '<img class="lc-ava" src="' . esc_url( $au['image'] ) . '" width="24" height="24" alt="" loading="lazy" decoding="async">' : '';
 	$who  = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<span>' . esc_html( $au['name'] ) . '</span></a>';
+	$ui   = lai_blog_data()['ui'][ lai_blog_lang() ] ?? array();
+	$by   = (string) ( $ui['by'] ?? 'Автор' );
+	$ava2 = $au['image'] ? '<img class="lc-ava lc-ava--l" src="' . esc_url( $au['image'] ) . '" width="36" height="36" alt="" loading="lazy" decoding="async">' : '';
+	// автор с подписью: маленькая серая «Автор» над именем
+	$whoS = '<a class="lc-who lc-who--s" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava2 . '<span class="lc-wt"><small>' . esc_html( $by ) . '</small><span>' . esc_html( $au['name'] ) . '</span></span></a>';
+	// автор в строку: «Автор: Имя»
+	$whoI = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<small class="lc-by">' . esc_html( $by ) . ':</small><span>' . esc_html( $au['name'] ) . '</span></a>';
+	$more = '<span class="lc-more" aria-hidden="true">' . esc_html( (string) ( $ui['read'] ?? '' ) ) . ' <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>';
 	$ttl  = '<' . $hx . ' class="lc-title"><a href="' . esc_url( $url ) . '">' . esc_html( get_the_title( $p ) ) . '</a></' . $hx . '>';
 	$exh  = '<p class="lc-ex">' . esc_html( $ex ) . '</p>';
-	$med  = '<div class="lc-media"><a class="lc-imgl" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . '</a>' . ( 1 === $v ? $tag : '' ) . '</div>';
+	$med  = '<div class="lc-media"><a class="lc-imgl" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . '</a>' . ( in_array( $v, array( 1, 6 ), true ) ? $tag : '' ) . '</div>';
 	if ( 1 === $v ) { // тема на обложке, внизу автор · дата
 		$in = $med . $ttl . $exh . '<div class="lc-foot">' . $who . '<span class="lc-dot"></span>' . $date . '</div>';
 	} elseif ( 2 === $v ) { // сверху тема · дата (как сейчас дата), внизу автор
 		$in = '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $med . $ttl . $exh . '<div class="lc-foot">' . $who . '</div>';
-	} else { // компактная: без анонса, тема и дата под обложкой, автор внизу
-		$in = $med . '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $ttl . '<div class="lc-foot">' . $who . '</div>';
+	} elseif ( 4 === $v ) { // как 3 + анонс в 2 строки, автор с подписью
+		$in = $med . '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $ttl . $exh . '<div class="lc-foot">' . $whoS . '</div>';
+	} elseif ( 5 === $v ) { // анонс в 3 строки, внизу «Автор: Имя» и стрелка «Читать»
+		$in = $med . '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $ttl . $exh . '<div class="lc-foot">' . $whoI . $more . '</div>';
+	} elseif ( 6 === $v ) { // тема на обложке, анонс, внизу автор с подписью и дата справа
+		$in = $med . $ttl . $exh . '<div class="lc-foot">' . $whoS . $date . '</div>';
+	} else { // компактная: без анонса, тема и дата под обложкой, автор с подписью внизу
+		$in = $med . '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $ttl . '<div class="lc-foot">' . $whoS . '</div>';
 	}
 	return '<article class="lc lc--v' . $v . '">' . $in . '</article>';
 }
@@ -322,6 +336,17 @@ function lai_card_css(): string {
 .lc .lc-ava{width:24px!important;height:24px!important;border-radius:50%;object-fit:cover;margin:0 8px 0 0!important}
 .lc--v3 .lc-title{font-size:17px!important;line-height:24px!important}
 .lc--v3 .lc-foot{border-top:0;padding-top:4px}
+.lc-who--s{gap:10px}
+.lc .lc-ava--l{width:36px!important;height:36px!important;margin:0!important;flex:0 0 36px}
+.lc-wt{display:flex;flex-direction:column;line-height:18px}
+.lc-wt small{font-size:11px;line-height:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.lc-by{font-size:13px;font-weight:400;color:var(--mut);margin-right:-4px}
+.lc-more{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--gd)}
+.lc--v4 .lc-title,.lc--v5 .lc-title,.lc--v6 .lc-title{font-size:17px!important;line-height:24px!important}
+.lc--v4 .lc-ex{-webkit-line-clamp:2}
+.lc--v4 .lc-foot{border-top:0;padding-top:4px}
+.lc--v6 .lc-media .lc-tag{position:absolute!important;left:10px;top:10px;background:#fff;border-radius:8px;padding:4px 9px;box-shadow:0 2px 8px rgba(16,25,45,.12)}
+.lc--v6 .lc-foot{justify-content:space-between}
 /* вкладки тем в стиле сайта */
 .lb--v4 .lb-under{margin:8px 0 32px;border-bottom:1px solid #e3e6eb}
 .lb--v4 .lb-under a{font-family:Poppins,sans-serif;font-size:14px;line-height:20px;letter-spacing:.04em;text-transform:uppercase;font-weight:500;padding:14px 0 16px;color:#5b6475!important}

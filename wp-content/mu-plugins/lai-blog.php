@@ -45,9 +45,14 @@ function lai_blog_topic(): string {
 function lai_blog_posts(): array {
 	static $p = null;
 	if ( null !== $p ) return $p;
-	$p = get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'cat' => get_queried_object_id(), 'numberposts' => 100, 'orderby' => 'date', 'order' => 'DESC', 'suppress_filters' => false ) );
+	$p = get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'cat' => get_queried_object_id(), 'numberposts' => 100, 'orderby' => 'date', 'order' => 'DESC', 'suppress_filters' => false, 'lai_all' => 1 ) );
 	return $p;
 }
+
+// тема ставит 12 записей любому запросу в архиве — для полного списка снимаем ограничение
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( $q->get( 'lai_all' ) ) $q->set( 'posts_per_page', 100 );
+}, 99 );
 
 add_filter( 'template_include', function ( $tpl ) {
 	return lai_blog_variant() ? __DIR__ . '/lai-data/blog-template.php' : $tpl;
@@ -150,7 +155,7 @@ function lai_blog_css(): string {
 	return <<<'CSS'
 .lb{--g:#31d44b;--gd:#15802a;--ink:#10192d;--mut:#5b6475;--ln:#e3e6eb;--bg:#f6f7f9;font-family:inherit;color:var(--ink)}
 .lb-wrap{max-width:1200px;margin:0 auto;padding:0 20px 80px}
-.lb-head{padding:28px 0 8px}
+.lb-wrap{padding-top:8px}.lb-head{padding:8px 0 0}.lb-head .rank-math-breadcrumb{margin:0}
 .lb-head h1{font-size:40px;line-height:48px;margin:14px 0 6px;font-weight:600}
 .lb-head p{color:var(--mut);font-size:16px;line-height:26px;margin:0;max-width:720px}
 .lb nav ul{list-style:none;margin:0;padding:0;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -193,7 +198,7 @@ function lai_blog_css(): string {
 .lb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 @media(max-width:991px){.lb-grid{grid-template-columns:repeat(2,1fr);gap:20px}}
 @media(max-width:600px){.lb-grid{grid-template-columns:1fr}.lb-head h1{font-size:30px;line-height:38px}}
-.lb-card{background:#fff;border:1px solid var(--ln);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;position:relative}
+.lb .lb-card{background:#fff;border:1px solid var(--ln)!important;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;position:relative}
 .lb-card:hover{box-shadow:0 14px 34px rgba(16,25,45,.10);transform:translateY(-2px)}
 .lb-media{display:block;aspect-ratio:16/9;overflow:hidden;background:var(--bg)}
 .lb-img{width:100%!important;height:100%!important;object-fit:cover;display:block;max-width:none}

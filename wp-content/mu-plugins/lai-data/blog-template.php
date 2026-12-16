@@ -7,12 +7,16 @@ $d    = lai_blog_data();
 $l    = lai_blog_lang();
 get_header(); ?>
 <section class="blog lb lb--v<?php echo (int) $v; ?>">
+	<div class="container content-page">
+		<div class="row">
+			<div class="col-12 head-title"><h1 class="h2 my-4"><?php echo esc_html( lai_blog_h1() ); ?></h1></div>
+		</div>
+	</div>
 	<div class="lb-wrap">
-		<header class="lb-head">
+		<div class="lb-head">
 			<?php if ( function_exists( 'rank_math_the_breadcrumbs' ) ) rank_math_the_breadcrumbs(); ?>
-			<h1><?php echo esc_html( lai_blog_h1() ); ?></h1>
-			<?php $desc = category_description(); if ( $desc && ! lai_blog_topic() ) echo '<p>' . wp_kses_post( wp_strip_all_tags( $desc ) ) . '</p>'; ?>
-		</header>
+			<?php $desc = category_description(); if ( $desc && ! lai_blog_topic() ) echo '<p>' . esc_html( wp_strip_all_tags( $desc ) ) . '</p>'; ?>
+		</div>
 		<?php if ( 3 === $v ) : ?>
 			<div class="lb-3col">
 				<aside class="lb-side-wrap"><?php echo str_replace( '<ul>', '<p class="lb-side-t">' . esc_html( $d['ui'][ $l ]['topics'] ) . '</p><ul>', lai_blog_tabs( 'lb-side' ) ); ?></aside>

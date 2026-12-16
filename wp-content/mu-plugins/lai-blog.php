@@ -394,9 +394,9 @@ CSS;
 }
 
 
-/** Вкладки тем: по умолчанию вариант 4; ?lai_tabs=1..3 — превью других, ?lai_tabs=0 — подчёркнутые. */
+/** Вкладки тем: по умолчанию вариант 12 (белая рамка, активная светло-зелёная); ?lai_tabs=1..3 — превью других, ?lai_tabs=0 — подчёркнутые. */
 function lai_tabs_variant(): int {
-	if ( ! isset( $_GET['lai_tabs'] ) ) return 4;
+	if ( ! isset( $_GET['lai_tabs'] ) ) return 12;
 	$q = (int) $_GET['lai_tabs'];
 	return ( $q >= 1 && $q <= 12 ) ? $q : 0;
 }

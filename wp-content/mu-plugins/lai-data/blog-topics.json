@@ -160,6 +160,10 @@
   "estoniya-ili-kipr-gde-otkryt-kompaniyu": [
    "company",
    "tax"
+  ],
+  "estoniya-ili-kipr": [
+   "company",
+   "tax"
   ]
  },
  "ui": {

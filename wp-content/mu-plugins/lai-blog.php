@@ -398,7 +398,7 @@ CSS;
 function lai_tabs_variant(): int {
 	if ( ! isset( $_GET['lai_tabs'] ) ) return 4;
 	$q = (int) $_GET['lai_tabs'];
-	return ( $q >= 1 && $q <= 8 ) ? $q : 0;
+	return ( $q >= 1 && $q <= 12 ) ? $q : 0;
 }
 
 function lai_topic_icon( string $k ): string {
@@ -483,6 +483,22 @@ function lai_tabs_css(): string {
 .lb-t--8 a{gap:7px!important;padding:0 12px!important}
 .lb-t--8 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.06)}
 .lb-t--8 a[aria-current] .lb-ico{color:#31d44b}
+/* 9–12: белая рамка вместо серой подложки */
+.lb-t--9,.lb-t--10,.lb-t--11,.lb-t--12{margin:16px 0 36px!important;border:1px solid #e3e6eb!important;background:#fff;border-radius:16px;padding:6px}
+.lb-t--9 ul,.lb-t--10 ul,.lb-t--11 ul,.lb-t--12 ul{gap:4px!important}
+.lb-t--9 li,.lb-t--10 li,.lb-t--11 li,.lb-t--12 li{flex:1 0 auto!important}
+.lb-t--9 a,.lb-t--10 a,.lb-t--11 a,.lb-t--12 a{width:100%;justify-content:center;height:46px;padding:0 14px!important;border:1.5px solid transparent!important;border-radius:11px;font-family:Poppins,sans-serif;font-size:14px!important;font-weight:500;color:#5b6475!important;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.lb-t--9 a span,.lb-t--10 a span,.lb-t--11 a span,.lb-t--12 a span{display:none}
+.lb-t--9 a:hover,.lb-t--10 a:hover,.lb-t--11 a:hover,.lb-t--12 a:hover{color:#10192d!important;background:#f6f7f9}
+@media(min-width:992px){.lb-t--9 ul,.lb-t--10 ul,.lb-t--11 ul,.lb-t--12 ul{flex-wrap:wrap;overflow:visible}}
+/* 9: активная — светло-серая */
+.lb-t--9 a[aria-current]{background:#f2f4f7;color:#10192d!important;font-weight:600!important}
+/* 10: активная — зелёная рамка */
+.lb-t--10 a[aria-current]{background:#fff;border-color:#31d44b!important;color:#10192d!important;font-weight:600!important}
+/* 11: активная — зелёная заливка */
+.lb-t--11 a[aria-current]{background:#31d44b;color:#fff!important;font-weight:600!important}
+/* 12: активная — светло-зелёная */
+.lb-t--12 a[aria-current]{background:#e6f9e9;color:#15802a!important;font-weight:600!important}
 CSS;
 }
 

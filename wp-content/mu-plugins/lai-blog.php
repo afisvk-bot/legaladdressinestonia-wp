@@ -275,7 +275,7 @@ function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
 	$who  = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<span>' . esc_html( $au['name'] ) . '</span></a>';
 	$ttl  = '<' . $hx . ' class="lc-title"><a href="' . esc_url( $url ) . '">' . esc_html( get_the_title( $p ) ) . '</a></' . $hx . '>';
 	$exh  = '<p class="lc-ex">' . esc_html( $ex ) . '</p>';
-	$med  = '<a class="lc-media" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . ( 1 === $v ? $tag : '' ) . '</a>';
+	$med  = '<div class="lc-media"><a class="lc-imgl" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . '</a>' . ( 1 === $v ? $tag : '' ) . '</div>';
 	if ( 1 === $v ) { // тема на обложке, внизу автор · дата
 		$in = $med . $ttl . $exh . '<div class="lc-foot">' . $who . '<span class="lc-dot"></span>' . $date . '</div>';
 	} elseif ( 2 === $v ) { // сверху тема · дата (как сейчас дата), внизу автор
@@ -305,7 +305,7 @@ function lai_card_css(): string {
 .lc:hover{box-shadow:0 14px 34px rgba(16,25,45,.12);transform:translateY(-2px)}
 .lc a{text-decoration:none!important}
 .lc .lc-media{display:block;position:relative!important;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#f2f4f7;margin:0 0 14px}
-.lc .lc-img{width:100%!important;height:100%!important;object-fit:cover;display:block;margin:0!important;border-radius:0!important;max-width:none}
+.lc-imgl{display:block;width:100%;height:100%}.lc .lc-img{width:100%!important;height:100%!important;object-fit:cover;display:block;margin:0!important;border-radius:0!important;max-width:none}
 .lc-tag{display:inline-block;font-size:11px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gd)!important;position:relative;z-index:2}
 .lc-tag:hover{color:var(--ink)!important}
 .lc--v1 .lc-media .lc-tag{position:absolute!important;left:10px;top:10px;background:#fff;border-radius:8px;padding:4px 9px;box-shadow:0 2px 8px rgba(16,25,45,.12)}

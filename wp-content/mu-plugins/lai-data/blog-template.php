@@ -15,7 +15,7 @@ get_header(); ?>
 	<div class="lb-wrap">
 		<div class="lb-head">
 			<?php if ( function_exists( 'rank_math_the_breadcrumbs' ) ) rank_math_the_breadcrumbs(); ?>
-			<?php $desc = category_description(); if ( $desc && ! lai_blog_topic() ) echo '<p>' . esc_html( wp_strip_all_tags( $desc ) ) . '</p>'; ?>
+			<?php $desc = lai_blog_topic() ? tag_description() : category_description(); if ( $desc ) echo '<p>' . esc_html( wp_strip_all_tags( $desc ) ) . '</p>'; ?>
 		</div>
 		<?php if ( 3 === $v ) : ?>
 			<div class="lb-3col">

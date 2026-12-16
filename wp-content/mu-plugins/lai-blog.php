@@ -11,6 +11,7 @@ function lai_blog_variant(): int {
 	static $v = null;
 	if ( null !== $v ) return $v;
 	$v = 0;
+	if ( is_tag() ) return $v = ( lai_card_variant() && ! isset( $_GET['lai_blog'] ) ) ? 4 : 0; // страница темы (метки)
 	if ( ! is_category() ) return $v;
 	$t = get_queried_object();
 	if ( ! $t || ! preg_match( '#^blog(ue)?(-[a-z]{2})?$#', (string) $t->slug ) ) return $v;
@@ -30,23 +31,41 @@ function lai_blog_lang(): string {
 	return function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : ( function_exists( 'pll_current_language' ) ? (string) pll_current_language() : 'en' );
 }
 
-/** Темы статьи — по слагу её русской версии. */
-function lai_blog_post_topics( int $pid ): array {
-	$ru   = function_exists( 'pll_get_post' ) ? (int) pll_get_post( $pid, 'ru' ) : 0;
-	$slug = (string) get_post_field( 'post_name', $ru ?: $pid );
-	return (array) ( lai_blog_data()['map'][ $slug ] ?? array() );
+/** Рубрика «Блог» текущего языка. */
+function lai_blog_cat(): int {
+	if ( is_category() ) return (int) get_queried_object_id();
+	$c = function_exists( 'pll_get_term' ) ? (int) pll_get_term( 106, lai_blog_lang() ) : 0;
+	return $c ?: 106;
 }
 
-function lai_blog_topic(): string {
-	$k = isset( $_GET['topic'] ) ? sanitize_key( $_GET['topic'] ) : '';
-	return isset( lai_blog_data()['topics'][ $k ] ) ? $k : '';
+/** Порядок важности темы: какая тема показывается на карточке первой. */
+function lai_blog_rank( WP_Term $t ): int {
+	$i = array_search( (string) get_term_meta( $t->term_id, 'lai_topic', true ), (array) ( lai_blog_data()['primary'] ?? array() ), true );
+	return false === $i ? 99 : (int) $i;
+}
+
+/** Темы статьи = её метки (теги), самая важная первой. */
+function lai_blog_terms( int $pid ): array {
+	$t = get_the_terms( $pid, 'post_tag' );
+	if ( ! is_array( $t ) ) return array();
+	usort( $t, function ( $a, $b ) { return array( lai_blog_rank( $a ), $a->name ) <=> array( lai_blog_rank( $b ), $b->name ); } );
+	return $t;
+}
+
+function lai_blog_post_topics( int $pid ): array {
+	return wp_list_pluck( lai_blog_terms( $pid ), 'term_id' );
+}
+
+/** Текущая тема: метка, если открыта страница метки. */
+function lai_blog_topic(): int {
+	return is_tag() ? (int) get_queried_object_id() : 0;
 }
 
 /** Все статьи текущей рубрики «Блог» (до ~100), новые сверху. */
 function lai_blog_posts(): array {
 	static $p = null;
 	if ( null !== $p ) return $p;
-	$p = get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'cat' => get_queried_object_id(), 'numberposts' => 100, 'orderby' => 'date', 'order' => 'DESC', 'suppress_filters' => false, 'lai_all' => 1 ) );
+	$p = get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'cat' => lai_blog_cat(), 'numberposts' => 100, 'orderby' => 'date', 'order' => 'DESC', 'suppress_filters' => false, 'lai_all' => 1 ) );
 	return $p;
 }
 
@@ -63,7 +82,7 @@ add_filter( 'template_include', function ( $tpl ) {
 add_filter( 'rank_math/frontend/title', function ( $title ) {
 	if ( ! lai_blog_variant() || ! ( $k = lai_blog_topic() ) ) return $title;
 	$d = lai_blog_data();
-	return $d['topics'][ $k ][ lai_blog_lang() ] . ' — ' . $title;
+	return single_tag_title( '', false ) . ' — ' . ( $d['ui'][ lai_blog_lang() ]['h1'] ?? 'Blog' ) . ' | ' . get_bloginfo( 'name' );
 } );
 
 add_action( 'wp_head', function () {
@@ -86,24 +105,23 @@ add_action( 'wp_head', function () {
 function lai_blog_filtered(): array {
 	$k = lai_blog_topic();
 	if ( ! $k ) return lai_blog_posts();
-	return array_values( array_filter( lai_blog_posts(), function ( $p ) use ( $k ) { return in_array( $k, lai_blog_post_topics( $p->ID ), true ); } ) );
+	return array_values( array_filter( lai_blog_posts(), function ( $p ) use ( $k ) { return in_array( $k, array_map( 'intval', lai_blog_post_topics( $p->ID ) ), true ); } ) );
 }
 
-function lai_blog_url( string $topic ): string {
+function lai_blog_url( int $topic ): string {
 	$v    = lai_blog_variant();
 	// параметры превью переносим в ссылки вкладок, только если они заданы в адресе
 	$args = 4 === $v ? array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1 ) ) : array( 'lai_blog' => $v );
 	$args = array_map( 'intval', $args );
-	if ( $topic ) $args['topic'] = $topic;
-	return add_query_arg( $args, get_category_link( get_queried_object_id() ) );
+	$link = $topic ? get_term_link( $topic, 'post_tag' ) : get_category_link( lai_blog_cat() );
+	return add_query_arg( $args, is_wp_error( $link ) ? home_url( '/' ) : $link );
 }
 
 function lai_blog_h1(): string {
 	$d = lai_blog_data();
 	$l = lai_blog_lang();
-	$h = single_cat_title( '', false ) ?: ( $d['ui'][ $l ]['h1'] ?? 'Blog' );
-	$k = lai_blog_topic();
-	return $k ? $h . ': ' . $d['topics'][ $k ][ $l ] : $h;
+	if ( lai_blog_topic() ) return single_tag_title( '', false );
+	return single_cat_title( '', false ) ?: ( $d['ui'][ $l ]['h1'] ?? 'Blog' );
 }
 
 /** Вкладки тем с количеством статей. */
@@ -111,13 +129,13 @@ function lai_blog_tabs( string $cls ): string {
 	$d   = lai_blog_data();
 	$l   = lai_blog_lang();
 	$cur = lai_blog_topic();
-	$cnt = array();
-	foreach ( lai_blog_posts() as $p ) foreach ( lai_blog_post_topics( $p->ID ) as $k ) $cnt[ $k ] = ( $cnt[ $k ] ?? 0 ) + 1;
+	$cnt = $trm = array();
+	foreach ( lai_blog_posts() as $p ) foreach ( lai_blog_terms( $p->ID ) as $t ) { $cnt[ $t->term_id ] = ( $cnt[ $t->term_id ] ?? 0 ) + 1; $trm[ $t->term_id ] = $t; }
+	uasort( $trm, function ( $a, $b ) { $o = (array) ( lai_blog_data()['primary'] ?? array() ); $ia = array_search( (string) get_term_meta( $a->term_id, 'lai_topic', true ), $o, true ); $ib = array_search( (string) get_term_meta( $b->term_id, 'lai_topic', true ), $o, true ); return array( false === $ia ? 99 : $ia, $a->name ) <=> array( false === $ib ? 99 : $ib, $b->name ); } );
 	$h  = '<nav class="' . $cls . '" aria-label="' . esc_attr( $d['ui'][ $l ]['topics'] ) . '"><ul>';
-	$h .= '<li><a href="' . esc_url( lai_blog_url( '' ) ) . '"' . ( $cur ? '' : ' aria-current="page"' ) . '>' . lai_topic_icon( 'all' ) . '<b>' . esc_html( $d['ui'][ $l ]['all'] ) . '</b> <span>' . count( lai_blog_posts() ) . '</span></a></li>';
-	foreach ( $d['topics'] as $k => $lab ) {
-		if ( empty( $cnt[ $k ] ) ) continue;
-		$h .= '<li><a href="' . esc_url( lai_blog_url( $k ) ) . '"' . ( $cur === $k ? ' aria-current="page"' : '' ) . '>' . lai_topic_icon( $k ) . '<b>' . esc_html( $lab[ $l ] ?? $lab['en'] ) . '</b> <span>' . (int) $cnt[ $k ] . '</span></a></li>';
+	$h .= '<li><a href="' . esc_url( lai_blog_url( 0 ) ) . '"' . ( $cur ? '' : ' aria-current="page"' ) . '>' . lai_topic_icon( 'all' ) . '<b>' . esc_html( $d['ui'][ $l ]['all'] ) . '</b> <span>' . count( lai_blog_posts() ) . '</span></a></li>';
+	foreach ( $trm as $k => $t ) {
+		$h .= '<li><a href="' . esc_url( lai_blog_url( $k ) ) . '"' . ( $cur === $k ? ' aria-current="page"' : '' ) . '>' . lai_topic_icon( (string) get_term_meta( $k, 'lai_topic', true ) ) . '<b>' . esc_html( $t->name ) . '</b> <span>' . (int) $cnt[ $k ] . '</span></a></li>';
 	}
 	return $h . '</ul></nav>';
 }
@@ -142,7 +160,7 @@ function lai_blog_card( WP_Post $p, string $mod = '' ): string {
 	if ( '' === $ex ) $ex = wp_trim_words( wp_strip_all_tags( strip_shortcodes( preg_replace( '#<blockquote.*?</blockquote>#si', '', $p->post_content ) ) ), 'zh' === $l ? 60 : 26 );
 	$img = get_the_post_thumbnail( $p, 'medium_large', array( 'alt' => get_the_title( $p ), 'loading' => 'lazy', 'decoding' => 'async', 'class' => 'lb-img' ) );
 	$tags = '';
-	foreach ( lai_blog_post_topics( $p->ID ) as $k ) $tags .= '<a class="lb-tag" href="' . esc_url( lai_blog_url( $k ) ) . '">' . esc_html( $d['topics'][ $k ][ $l ] ?? '' ) . '</a>';
+	foreach ( lai_blog_terms( $p->ID ) as $t ) $tags .= '<a class="lb-tag" href="' . esc_url( lai_blog_url( $t->term_id ) ) . '">' . esc_html( $t->name ) . '</a>';
 	$ava = $au['image'] ? '<img class="lb-ava" src="' . esc_url( $au['image'] ) . '" width="32" height="32" alt="" loading="lazy" decoding="async">' : '';
 	return '<article class="lb-card ' . $mod . '">'
 		. '<a class="lb-media" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . '</a>'
@@ -249,18 +267,16 @@ function lai_card_variant(): int {
 	return ( $q >= 1 && $q <= 6 ) ? $q : 0;
 }
 
-/** Основная тема статьи — первая в списке. */
+/** Основная тема статьи — самая важная из её меток: array( term_id, название ). */
 function lai_blog_primary( int $pid ): array {
-	$k = lai_blog_post_topics( $pid )[0] ?? '';
-	if ( ! $k ) return array( '', '' );
-	$d = lai_blog_data();
-	return array( $k, (string) ( $d['topics'][ $k ][ lai_blog_lang() ] ?? '' ) );
+	$t = lai_blog_terms( $pid )[0] ?? null;
+	return $t ? array( (int) $t->term_id, $t->name ) : array( 0, '' );
 }
 
-function lai_blog_topic_url( string $k ): string {
-	$cat = function_exists( 'pll_get_term' ) ? (int) pll_get_term( 106 ) : 106;
-	$args = isset( $_GET['lai_card'] ) ? array( 'lai_card' => lai_card_variant() ) : array();
-	return add_query_arg( $args + array( 'topic' => $k ), get_category_link( $cat ?: 106 ) );
+function lai_blog_topic_url( int $k ): string {
+	$args = array_map( 'intval', array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1 ) ) );
+	$link = get_term_link( $k, 'post_tag' );
+	return is_wp_error( $link ) ? '' : add_query_arg( $args, $link );
 }
 
 function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
@@ -377,6 +393,8 @@ function lai_topic_icon( string $k ): string {
 		'residency'  => '<rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="9" cy="12" r="2"/><path d="M14 11h4M14 14h3"/>',
 		'banking'    => '<path d="M3 10h18L12 4z"/><path d="M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',
 		'compliance' => '<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+		'compare'    => '<path d="M4 8h14l-4-4M20 16H6l4 4"/>',
+		''           => '<path d="M20 12 12 20 4 12V4h8z"/><circle cx="8.5" cy="8.5" r="1.3"/>',
 	);
 	return '<i class="lb-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' . ( $p[ $k ] ?? '' ) . '</svg></i>';
 }
@@ -426,4 +444,63 @@ function lai_tabs_css(): string {
 .lb-t--4 a span{display:none}
 @media(min-width:992px){.lb-t--4 ul{flex-wrap:nowrap}}
 CSS;
+}
+
+/* ===== Однократно: создать метки-темы на 9 языках и проставить их статьям блога ===== */
+
+add_action( 'admin_notices', function () {
+	if ( ! current_user_can( 'manage_options' ) || ! function_exists( 'pll_set_term_language' ) ) return;
+	$st = get_option( 'lai_blog_tags_v1' );
+	if ( is_array( $st ) ) {
+		if ( isset( $_GET['lai_bt_k'] ) ) echo '<div class="notice notice-success"><p><b>LAI: метки-темы блога созданы.</b></p><pre style="white-space:pre-wrap;font-size:12px;max-height:420px;overflow:auto">' . esc_html( implode( "\n", $st['log'] ) ) . '</pre></div>';
+		return;
+	}
+	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_blog_tags_v1' ), 'lai_blog_tags_v1' );
+	echo '<div class="notice notice-warning"><p><b>LAI: темы блога.</b> Будут созданы метки-темы на 9 языках (Открытие компании, Налоги, … Сравнения) и проставлены статьям блога. Адреса статей не меняются.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Создать метки-темы</a></p></div>';
+} );
+
+add_action( 'admin_post_lai_blog_tags_v1', function () {
+	if ( ! current_user_can( 'manage_options' ) ) wp_die( 'forbidden' );
+	check_admin_referer( 'lai_blog_tags_v1' );
+	update_option( 'lai_blog_tags_v1', array( 'log' => lai_blog_tags_migrate(), 'time' => current_time( 'mysql' ) ), false );
+	wp_safe_redirect( admin_url( 'index.php?lai_bt_k=1' ) );
+	exit;
+} );
+
+function lai_blog_tags_migrate(): array {
+	$d   = lai_blog_data();
+	$log = array();
+	$ids = array(); // [topic][lang] => term_id
+	foreach ( $d['topics'] as $k => $names ) {
+		foreach ( $names as $l => $name ) {
+			$slug = (string) ( $d['slugs'][ $k ][ $l ] ?? $k . '-' . $l );
+			$t    = get_term_by( 'slug', $slug, 'post_tag' );
+			if ( $t ) { $tid = (int) $t->term_id; }
+			else {
+				$r = wp_insert_term( $name, 'post_tag', array( 'slug' => $slug ) );
+				if ( is_wp_error( $r ) ) { $log[] = "ERR $k/$l: " . $r->get_error_message(); continue; }
+				$tid = (int) $r['term_id'];
+			}
+			pll_set_term_language( $tid, $l );
+			update_term_meta( $tid, 'lai_topic', $k );
+			$ids[ $k ][ $l ] = $tid;
+		}
+		pll_save_term_translations( $ids[ $k ] ?? array() );
+		$log[] = "метка $k: " . implode( ', ', array_map( function ( $l, $id ) { return "$l#$id"; }, array_keys( $ids[ $k ] ?? array() ), $ids[ $k ] ?? array() ) );
+	}
+	$n = 0;
+	foreach ( $d['map'] as $ru_slug => $topics ) {
+		$ru = get_posts( array( 'name' => $ru_slug, 'post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 1, 'lang' => 'ru', 'fields' => 'ids' ) );
+		if ( ! $ru ) { $old = get_posts( array( 'meta_key' => '_wp_old_slug', 'meta_value' => $ru_slug, 'post_type' => 'post', 'numberposts' => 1, 'lang' => '', 'fields' => 'ids' ) ); $ru = $old; }
+		if ( ! $ru ) { $log[] = "нет статьи: $ru_slug"; continue; }
+		foreach ( pll_get_post_translations( (int) $ru[0] ) as $l => $pid ) {
+			$add = array();
+			foreach ( $topics as $k ) if ( ! empty( $ids[ $k ][ $l ] ) ) $add[] = $ids[ $k ][ $l ];
+			if ( $add ) { wp_set_post_terms( $pid, $add, 'post_tag', true ); $n++; }
+		}
+	}
+	$log[] = "метки проставлены записям: $n";
+	if ( function_exists( 'wp_cache_flush' ) ) wp_cache_flush();
+	do_action( 'litespeed_purge_all' );
+	return $log;
 }

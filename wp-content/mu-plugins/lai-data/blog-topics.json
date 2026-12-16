@@ -65,6 +65,17 @@
    "pt": "Licenças e compliance",
    "tr": "Lisanslar ve uyum",
    "zh": "牌照与合规"
+  },
+  "compare": {
+   "ru": "Сравнения",
+   "en": "Comparisons",
+   "uk": "Порівняння",
+   "de": "Vergleiche",
+   "es": "Comparativas",
+   "fr": "Comparatifs",
+   "pt": "Comparações",
+   "tr": "Karşılaştırmalar",
+   "zh": "对比"
   }
  },
  "map": {
@@ -96,7 +107,8 @@
   ],
   "o-ili-fie-kakuyu-formu-vybrat-v-estonii": [
    "company",
-   "tax"
+   "tax",
+   "compare"
   ],
   "kak-otkryt-bankovskij-schyot-dlya-estonskoj-kompanii": [
    "banking"
@@ -106,7 +118,8 @@
   ],
   "estoniya-ili-oae-dlya-nerezidenta": [
    "company",
-   "tax"
+   "tax",
+   "compare"
   ],
   "vat-registratsiya-estoniya-kogda-nuzhna": [
    "tax"
@@ -122,7 +135,8 @@
   ],
   "dividendy-ili-zarplata": [
    "tax",
-   "accounting"
+   "accounting",
+   "compare"
   ],
   "kak-chitat-balans-i-otchyot-o-pribyli-estonskoj-ou": [
    "accounting"
@@ -132,7 +146,8 @@
   ],
   "yuridicheskij-adres-vs-realnyj-ofis-v-estonii": [
    "company",
-   "compliance"
+   "compliance",
+   "compare"
   ],
   "novye-pravila-tsd-2026": [
    "tax",
@@ -159,11 +174,8 @@
   ],
   "estoniya-ili-kipr-gde-otkryt-kompaniyu": [
    "company",
-   "tax"
-  ],
-  "estoniya-ili-kipr": [
-   "company",
-   "tax"
+   "tax",
+   "compare"
   ]
  },
  "ui": {
@@ -257,5 +269,93 @@
    "empty": "该主题暂无文章。",
    "upd": "更新于"
   }
- }
+ },
+ "slugs": {
+  "company": {
+   "en": "company-formation",
+   "ru": "otkrytie-kompanii",
+   "uk": "vidkryttya-kompaniyi",
+   "de": "firmengruendung",
+   "es": "creacion-de-empresa",
+   "fr": "creation-de-societe",
+   "pt": "abertura-de-empresa",
+   "tr": "sirket-kurulusu",
+   "zh": "gongsi-zhuce"
+  },
+  "tax": {
+   "en": "tax",
+   "ru": "nalogi",
+   "uk": "podatky",
+   "de": "steuern",
+   "es": "impuestos",
+   "fr": "fiscalite",
+   "pt": "impostos",
+   "tr": "vergiler",
+   "zh": "shuiwu"
+  },
+  "accounting": {
+   "en": "accounting",
+   "ru": "buhgalteriya",
+   "uk": "bukhhalteriya",
+   "de": "buchhaltung",
+   "es": "contabilidad",
+   "fr": "comptabilite",
+   "pt": "contabilidade",
+   "tr": "muhasebe",
+   "zh": "kuaiji"
+  },
+  "residency": {
+   "en": "e-residency",
+   "ru": "e-residency-vnzh",
+   "uk": "e-residency-vnp",
+   "de": "e-residency-visa",
+   "es": "e-residency-visados",
+   "fr": "e-residency-visas",
+   "pt": "e-residency-vistos",
+   "tr": "e-residency-vize",
+   "zh": "dianzi-jumin"
+  },
+  "banking": {
+   "en": "banking",
+   "ru": "banki-i-platezhi",
+   "uk": "banky-i-platezhi",
+   "de": "banken",
+   "es": "bancos",
+   "fr": "banques",
+   "pt": "bancos-e-pagamentos",
+   "tr": "banka-ve-odemeler",
+   "zh": "yinhang"
+  },
+  "compliance": {
+   "en": "compliance",
+   "ru": "licenzii-i-komplaens",
+   "uk": "litsenziyi-i-komplayens",
+   "de": "lizenzen-compliance",
+   "es": "licencias-cumplimiento",
+   "fr": "licences-conformite",
+   "pt": "licencas-compliance",
+   "tr": "lisanslar-uyum",
+   "zh": "paizhao-hegui"
+  },
+  "compare": {
+   "en": "comparisons",
+   "ru": "sravneniya",
+   "uk": "porivnyannya",
+   "de": "vergleiche",
+   "es": "comparativas",
+   "fr": "comparatifs",
+   "pt": "comparacoes",
+   "tr": "karsilastirmalar",
+   "zh": "duibi"
+  }
+ },
+ "primary": [
+  "compare",
+  "company",
+  "tax",
+  "accounting",
+  "residency",
+  "banking",
+  "compliance"
+ ]
 }

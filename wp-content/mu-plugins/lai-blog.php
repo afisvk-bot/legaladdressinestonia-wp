@@ -304,11 +304,11 @@ function lai_card_css(): string {
 .lc{--g:#31d44b;--gd:#15802a;--ink:#10192d;--mut:#5b6475;--ln:#e8eaee;position:relative;display:flex!important;flex-direction:column;height:100%;background:#fff;border-radius:24px;padding:20px!important;box-shadow:0 6px 24px rgba(16,25,45,.06);transition:box-shadow .2s,transform .2s;text-align:left}
 .lc:hover{box-shadow:0 14px 34px rgba(16,25,45,.12);transform:translateY(-2px)}
 .lc a{text-decoration:none!important}
-.lc-media{display:block;position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#f2f4f7;margin:0 0 14px}
+.lc .lc-media{display:block;position:relative!important;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#f2f4f7;margin:0 0 14px}
 .lc .lc-img{width:100%!important;height:100%!important;object-fit:cover;display:block;margin:0!important;border-radius:0!important;max-width:none}
 .lc-tag{display:inline-block;font-size:11px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gd)!important;position:relative;z-index:2}
 .lc-tag:hover{color:var(--ink)!important}
-.lc--v1 .lc-tag{position:absolute;left:10px;top:10px;background:#fff;border-radius:8px;padding:4px 9px;box-shadow:0 2px 8px rgba(16,25,45,.12)}
+.lc--v1 .lc-media .lc-tag{position:absolute!important;left:10px;top:10px;background:#fff;border-radius:8px;padding:4px 9px;box-shadow:0 2px 8px rgba(16,25,45,.12)}
 .lc-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:12px;line-height:16px}
 .lc-dot{width:3px;height:3px;border-radius:50%;background:#b5bac4;flex:0 0 3px}
 .lc-date{color:var(--mut);font-size:12px;line-height:16px}
@@ -319,7 +319,7 @@ function lai_card_css(): string {
 .lc-foot{margin-top:auto;display:flex;align-items:center;gap:8px;padding-top:12px;border-top:1px solid var(--ln);font-size:13px;line-height:18px}
 .lc-who{display:inline-flex;align-items:center;gap:8px;color:var(--ink)!important;font-weight:600;position:relative;z-index:2}
 .lc-who:hover{color:var(--gd)!important}
-.lc .lc-ava{width:24px!important;height:24px!important;border-radius:50%;object-fit:cover;margin:0!important}
+.lc .lc-ava{width:24px!important;height:24px!important;border-radius:50%;object-fit:cover;margin:0 8px 0 0!important}
 .lc--v3 .lc-title{font-size:17px!important;line-height:24px!important}
 .lc--v3 .lc-foot{border-top:0;padding-top:4px}
 /* вкладки тем в стиле сайта */

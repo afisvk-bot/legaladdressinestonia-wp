@@ -398,7 +398,7 @@ CSS;
 function lai_tabs_variant(): int {
 	if ( ! isset( $_GET['lai_tabs'] ) ) return 4;
 	$q = (int) $_GET['lai_tabs'];
-	return ( $q >= 1 && $q <= 4 ) ? $q : 0;
+	return ( $q >= 1 && $q <= 8 ) ? $q : 0;
 }
 
 function lai_topic_icon( string $k ): string {
@@ -461,6 +461,28 @@ function lai_tabs_css(): string {
 .lb-t--4 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.08)}
 .lb-t--4 a span{display:none}
 @media(min-width:992px){.lb-t--4 ul{flex-wrap:wrap;overflow:visible}.lb-t--4 a{padding:0 14px!important}}
+/* 5–8: лёгкие варианты сегментов (общая основа как у 4) */
+.lb-t--5,.lb-t--6,.lb-t--7,.lb-t--8{margin:16px 0 36px!important;border:0!important;background:#f2f4f7;border-radius:16px;padding:6px}
+.lb-t--5 ul,.lb-t--6 ul,.lb-t--7 ul,.lb-t--8 ul{gap:4px!important}
+.lb-t--5 li,.lb-t--6 li,.lb-t--7 li,.lb-t--8 li{flex:1 0 auto!important}
+.lb-t--5 a,.lb-t--6 a,.lb-t--7 a,.lb-t--8 a{position:relative;width:100%;justify-content:center;height:48px;padding:0 14px!important;border:0!important;border-radius:12px;font-family:Poppins,sans-serif;font-size:14px!important;font-weight:500;color:#5b6475!important;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.lb-t--5 a span,.lb-t--6 a span,.lb-t--7 a span,.lb-t--8 a span{display:none}
+.lb-t--5 a:hover,.lb-t--6 a:hover,.lb-t--7 a:hover,.lb-t--8 a:hover{color:#10192d!important;background:rgba(255,255,255,.6)}
+@media(min-width:992px){.lb-t--5 ul,.lb-t--6 ul,.lb-t--7 ul,.lb-t--8 ul{flex-wrap:wrap;overflow:visible}}
+/* 5: активная — светло-зелёная */
+.lb-t--5 a[aria-current]{background:#dff7e3;color:#15802a!important;font-weight:600!important}
+/* 6: активная — белая с зелёной полоской снизу */
+.lb-t--6 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.06)}
+.lb-t--6 a[aria-current]::after{content:"";position:absolute;left:50%;bottom:7px;width:22px;height:3px;margin-left:-11px;border-radius:2px;background:#31d44b}
+/* 7: активная — белая с зелёной точкой */
+.lb-t--7 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.06)}
+.lb-t--7 a[aria-current]::before{content:"";width:7px;height:7px;border-radius:50%;background:#31d44b;margin-right:8px;flex:0 0 7px}
+/* 8: маленькие иконки у каждой темы */
+.lb-t--8 .lb-ico{display:inline-flex!important;color:#9aa1ad}
+.lb-t--8 .lb-ico svg{width:17px;height:17px}
+.lb-t--8 a{gap:7px!important;padding:0 12px!important}
+.lb-t--8 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.06)}
+.lb-t--8 a[aria-current] .lb-ico{color:#31d44b}
 CSS;
 }
 

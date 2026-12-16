@@ -102,6 +102,15 @@ add_action( 'wp_head', function () {
 	echo '<script type="application/ld+json" id="lai-blog-ld">' . wp_json_encode( $ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . "</script>\n";
 }, 104 );
 
+// Страницы меток (тем) закрыты от индексации, ссылки на статьи учитываются; в карту сайта не попадают
+add_filter( 'rank_math/frontend/robots', function ( $robots ) {
+	if ( is_tag() ) { $robots['index'] = 'noindex'; $robots['follow'] = 'follow'; }
+	return $robots;
+} );
+add_filter( 'rank_math/sitemap/exclude_taxonomy', function ( $exclude, $tax ) {
+	return 'post_tag' === $tax ? true : $exclude;
+}, 10, 2 );
+
 // Хлебные крошки страницы темы: Главная — Блог — Тема
 add_filter( 'rank_math/frontend/breadcrumb/items', function ( $crumbs ) {
 	if ( ! lai_blog_topic() || ! lai_blog_variant() || count( $crumbs ) < 2 ) return $crumbs;
@@ -402,6 +411,7 @@ function lai_topic_icon( string $k ): string {
 		'banking'    => '<path d="M3 10h18L12 4z"/><path d="M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',
 		'compliance' => '<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
 		'compare'    => '<path d="M4 8h14l-4-4M20 16H6l4 4"/>',
+		'news'       => '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10M7 16h7"/>',
 		''           => '<path d="M20 12 12 20 4 12V4h8z"/><circle cx="8.5" cy="8.5" r="1.3"/>',
 	);
 	return '<i class="lb-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' . ( $p[ $k ] ?? '' ) . '</svg></i>';
@@ -464,7 +474,7 @@ add_action( 'admin_notices', function () {
 		return;
 	}
 	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_blog_tags_v1' ), 'lai_blog_tags_v1' );
-	echo '<div class="notice notice-warning"><p><b>LAI: темы блога.</b> Будут созданы метки-темы на 9 языках (Открытие компании, Налоги, … Сравнения) и проставлены статьям блога. Адреса статей не меняются.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Создать метки-темы</a></p></div>';
+	echo '<div class="notice notice-warning"><p><b>LAI: темы блога.</b> Будут созданы метки-темы на 9 языках (Компания, Налоги, … Сравнения, Новости) и проставлены статьям блога. Адреса статей не меняются.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Создать метки-темы</a></p></div>';
 } );
 
 add_action( 'admin_post_lai_blog_tags_v1', function () {
@@ -483,7 +493,7 @@ function lai_blog_tags_migrate(): array {
 		foreach ( $names as $l => $name ) {
 			$slug = (string) ( $d['slugs'][ $k ][ $l ] ?? $k . '-' . $l );
 			$t    = get_term_by( 'slug', $slug, 'post_tag' );
-			if ( $t ) { $tid = (int) $t->term_id; }
+			if ( $t ) { $tid = (int) $t->term_id; if ( $t->name !== $name ) wp_update_term( $tid, 'post_tag', array( 'name' => $name ) ); }
 			else {
 				$r = wp_insert_term( $name, 'post_tag', array( 'slug' => $slug ) );
 				if ( is_wp_error( $r ) ) { $log[] = "ERR $k/$l: " . $r->get_error_message(); continue; }

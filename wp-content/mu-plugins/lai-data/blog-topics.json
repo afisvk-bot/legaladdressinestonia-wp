@@ -1,15 +1,15 @@
 {
  "topics": {
   "company": {
-   "ru": "Открытие компании",
-   "en": "Company formation",
-   "uk": "Відкриття компанії",
-   "de": "Firmengründung",
-   "es": "Creación de empresa",
-   "fr": "Création de société",
-   "pt": "Abertura de empresa",
-   "tr": "Şirket kuruluşu",
-   "zh": "公司注册"
+   "ru": "Компания",
+   "en": "Company",
+   "uk": "Компанія",
+   "de": "Firma",
+   "es": "Empresa",
+   "fr": "Société",
+   "pt": "Empresa",
+   "tr": "Şirket",
+   "zh": "公司"
   },
   "tax": {
    "ru": "Налоги",
@@ -23,48 +23,48 @@
    "zh": "税务"
   },
   "accounting": {
-   "ru": "Бухгалтерия и отчётность",
-   "en": "Accounting & reporting",
-   "uk": "Бухгалтерія і звітність",
-   "de": "Buchhaltung & Berichte",
-   "es": "Contabilidad e informes",
-   "fr": "Comptabilité & reporting",
-   "pt": "Contabilidade e relatórios",
-   "tr": "Muhasebe ve raporlama",
-   "zh": "会计与申报"
+   "ru": "Бухгалтерия",
+   "en": "Accounting",
+   "uk": "Бухгалтерія",
+   "de": "Buchhaltung",
+   "es": "Contabilidad",
+   "fr": "Comptabilité",
+   "pt": "Contabilidade",
+   "tr": "Muhasebe",
+   "zh": "会计"
   },
   "residency": {
-   "ru": "e-Residency и ВНЖ",
-   "en": "e-Residency & visas",
-   "uk": "e-Residency і ВНП",
-   "de": "e-Residency & Visa",
-   "es": "e-Residency y visados",
-   "fr": "e-Residency & visas",
-   "pt": "e-Residency e vistos",
-   "tr": "e-Residency ve vize",
-   "zh": "电子居民与签证"
+   "ru": "e-Residency",
+   "en": "e-Residency",
+   "uk": "e-Residency",
+   "de": "e-Residency",
+   "es": "e-Residency",
+   "fr": "e-Residency",
+   "pt": "e-Residency",
+   "tr": "e-Residency",
+   "zh": "电子居民"
   },
   "banking": {
-   "ru": "Банки и платежи",
-   "en": "Banking & payments",
-   "uk": "Банки і платежі",
-   "de": "Banken & Zahlungen",
-   "es": "Bancos y pagos",
-   "fr": "Banques & paiements",
-   "pt": "Bancos e pagamentos",
-   "tr": "Banka ve ödemeler",
-   "zh": "银行与支付"
+   "ru": "Банки",
+   "en": "Banking",
+   "uk": "Банки",
+   "de": "Banken",
+   "es": "Bancos",
+   "fr": "Banques",
+   "pt": "Bancos",
+   "tr": "Bankalar",
+   "zh": "银行"
   },
   "compliance": {
-   "ru": "Лицензии и комплаенс",
-   "en": "Licences & compliance",
-   "uk": "Ліцензії і комплаєнс",
-   "de": "Lizenzen & Compliance",
-   "es": "Licencias y cumplimiento",
-   "fr": "Licences & conformité",
-   "pt": "Licenças e compliance",
-   "tr": "Lisanslar ve uyum",
-   "zh": "牌照与合规"
+   "ru": "Лицензии",
+   "en": "Licences",
+   "uk": "Ліцензії",
+   "de": "Lizenzen",
+   "es": "Licencias",
+   "fr": "Licences",
+   "pt": "Licenças",
+   "tr": "Lisanslar",
+   "zh": "牌照"
   },
   "compare": {
    "ru": "Сравнения",
@@ -76,6 +76,17 @@
    "pt": "Comparações",
    "tr": "Karşılaştırmalar",
    "zh": "对比"
+  },
+  "news": {
+   "ru": "Новости",
+   "en": "News",
+   "uk": "Новини",
+   "de": "News",
+   "es": "Noticias",
+   "fr": "Actualités",
+   "pt": "Notícias",
+   "tr": "Haberler",
+   "zh": "新闻"
   }
  },
  "map": {
@@ -86,7 +97,8 @@
    "company"
   ],
   "korporativnyj-nalog-estoniya-2026": [
-   "tax"
+   "tax",
+   "news"
   ],
   "korporativnye-uslugi-estoniya": [
    "company",
@@ -151,7 +163,8 @@
   ],
   "novye-pravila-tsd-2026": [
    "tax",
-   "accounting"
+   "accounting",
+   "news"
   ],
   "trudovoj-dogovor-v-estonii": [
    "accounting"
@@ -347,10 +360,22 @@
    "pt": "comparacoes",
    "tr": "karsilastirmalar",
    "zh": "duibi"
+  },
+  "news": {
+   "en": "news",
+   "ru": "novosti",
+   "uk": "novyny",
+   "de": "nachrichten",
+   "es": "noticias",
+   "fr": "actualites",
+   "pt": "noticias-pt",
+   "tr": "haberler",
+   "zh": "xinwen"
   }
  },
  "primary": [
   "compare",
+  "news",
   "company",
   "tax",
   "accounting",

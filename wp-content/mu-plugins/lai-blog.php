@@ -280,7 +280,7 @@ function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
 	$whoS = '<a class="lc-who lc-who--s" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava2 . '<span class="lc-wt"><small>' . esc_html( $by ) . '</small><span>' . esc_html( $au['name'] ) . '</span></span></a>';
 	// автор в строку: «Автор: Имя»
 	$whoI = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<small class="lc-by">' . esc_html( $by ) . ':</small><span>' . esc_html( $au['name'] ) . '</span></a>';
-	$more = '<span class="lc-more" aria-hidden="true">' . esc_html( (string) ( $ui['read'] ?? '' ) ) . ' <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>';
+	$more = '<span class="lc-more" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>';
 	$ttl  = '<' . $hx . ' class="lc-title"><a href="' . esc_url( $url ) . '">' . esc_html( get_the_title( $p ) ) . '</a></' . $hx . '>';
 	$exh  = '<p class="lc-ex">' . esc_html( $ex ) . '</p>';
 	$med  = '<div class="lc-media"><a class="lc-imgl" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . '</a>' . ( in_array( $v, array( 1, 6 ), true ) ? $tag : '' ) . '</div>';
@@ -341,7 +341,7 @@ function lai_card_css(): string {
 .lc-wt{display:flex;flex-direction:column;line-height:18px}
 .lc-wt small{font-size:11px;line-height:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
 .lc-by{font-size:13px;font-weight:400;color:var(--mut);margin-right:-4px}
-.lc-more{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--gd)}
+.lc-more{margin-left:auto;flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#eafbed;color:var(--gd);transition:background .2s,color .2s}.lc:hover .lc-more{background:var(--g);color:#fff}.lc--v5 .lc-who{min-width:0;white-space:nowrap}.lc--v5 .lc-who span{overflow:hidden;text-overflow:ellipsis}
 .lc--v4 .lc-title,.lc--v5 .lc-title,.lc--v6 .lc-title{font-size:17px!important;line-height:24px!important}
 .lc--v4 .lc-ex{-webkit-line-clamp:2}
 .lc--v4 .lc-foot{border-top:0;padding-top:4px}

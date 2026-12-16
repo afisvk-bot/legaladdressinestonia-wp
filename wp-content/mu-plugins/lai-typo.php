@@ -19,6 +19,8 @@ body>header{position:fixed!important;top:0;left:0;right:0;transition:box-shadow 
 body>header.lai-stuck{box-shadow:0 4px 20px rgba(16,25,45,.08)}
 /* залогиненный: шапка под панелью WordPress, иначе между шапкой и страницей щель 32px */
 body.admin-bar>header{top:32px}@media(max-width:782px){body.admin-bar>header{top:46px}}@media(max-width:600px){body.admin-bar>header{top:0}}
+/* телефоны/планшеты: шапка 76px, а тема даёт контенту отступ 100px → над зелёным блоком щель 24px. Зелёный блок ставим вплотную к шапке */
+@media(max-width:991px){html body.mm .content-page:has(> .row:first-child > .head-title){padding-top:76px}}
 html{scroll-padding-top:116px}.lt-target{scroll-margin-top:116px!important}
 .lt-side{top:124px!important;max-height:calc(100vh - 150px)!important}
 /* Хлебные крошки и дисклеймер — мельче */

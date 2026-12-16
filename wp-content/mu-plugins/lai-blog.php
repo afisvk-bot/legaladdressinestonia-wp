@@ -16,6 +16,7 @@ function lai_blog_variant(): int {
 	if ( ! $t || ! preg_match( '#^blog(ue)?(-[a-z]{2})?$#', (string) $t->slug ) ) return $v;
 	$q = isset( $_GET['lai_blog'] ) ? (int) $_GET['lai_blog'] : 0;
 	$v = ( $q >= 1 && $q <= 3 ) ? $q : 0;
+	if ( ! $v && lai_card_variant() ) $v = 4;
 	return $v;
 }
 
@@ -66,6 +67,7 @@ add_filter( 'rank_math/frontend/title', function ( $title ) {
 } );
 
 add_action( 'wp_head', function () {
+	if ( lai_card_variant() ) echo "<style id=\"lai-card\">\n" . lai_card_css() . "\n</style>\n";
 	if ( ! lai_blog_variant() ) return;
 	echo "<style id=\"lai-blog\">\n" . lai_blog_css() . "\n</style>\n";
 	// SEO: CollectionPage + ItemList статей текущего списка
@@ -88,7 +90,8 @@ function lai_blog_filtered(): array {
 }
 
 function lai_blog_url( string $topic ): string {
-	$args = array( 'lai_blog' => lai_blog_variant() );
+	$v    = lai_blog_variant();
+	$args = 4 === $v ? array( 'lai_card' => lai_card_variant() ) : array( 'lai_blog' => $v );
 	if ( $topic ) $args['topic'] = $topic;
 	return add_query_arg( $args, get_category_link( get_queried_object_id() ) );
 }
@@ -231,5 +234,99 @@ function lai_blog_css(): string {
 .lb-card--row{min-height:200px}
 @media(max-width:700px){.lb .lb-card--row{grid-template-columns:1fr}.lb-card--row .lb-media{aspect-ratio:16/9}}
 .lb-empty{padding:40px;text-align:center;color:var(--mut);background:var(--bg);border-radius:18px}
+CSS;
+}
+
+
+/* ===== Маленькая карточка статьи (блог, страницы услуг, похожие статьи, главная) ===== */
+
+/** ?lai_card=1|2|3 — превью карточки; 0 — карточки темы без изменений. */
+function lai_card_variant(): int {
+	$q = isset( $_GET['lai_card'] ) ? (int) $_GET['lai_card'] : 0;
+	return ( $q >= 1 && $q <= 3 ) ? $q : 0;
+}
+
+/** Основная тема статьи — первая в списке. */
+function lai_blog_primary( int $pid ): array {
+	$k = lai_blog_post_topics( $pid )[0] ?? '';
+	if ( ! $k ) return array( '', '' );
+	$d = lai_blog_data();
+	return array( $k, (string) ( $d['topics'][ $k ][ lai_blog_lang() ] ?? '' ) );
+}
+
+function lai_blog_topic_url( string $k ): string {
+	$cat = function_exists( 'pll_get_term' ) ? (int) pll_get_term( 106 ) : 106;
+	return add_query_arg( array_filter( array( 'lai_card' => lai_card_variant(), 'topic' => $k ) ), get_category_link( $cat ?: 106 ) );
+}
+
+function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
+	$v   = lai_card_variant() ?: 1;
+	$url = get_permalink( $p );
+	$au  = function_exists( 'lai_author_profile' ) ? lai_author_profile( (int) $p->post_author ) : array( 'name' => get_the_author_meta( 'display_name', $p->post_author ), 'image' => '', 'url' => get_author_posts_url( $p->post_author ) );
+	$pub = (int) get_post_time( 'U', true, $p );
+	list( $tk, $tl ) = lai_blog_primary( $p->ID );
+	$ex  = trim( (string) $p->post_excerpt );
+	if ( '' === $ex ) $ex = trim( (string) get_post_meta( $p->ID, 'rank_math_description', true ) );
+	if ( '' === $ex ) $ex = wp_trim_words( wp_strip_all_tags( strip_shortcodes( preg_replace( '#<blockquote.*?</blockquote>#si', '', $p->post_content ) ) ), 22 );
+	$img  = get_the_post_thumbnail( $p, 'medium_large', array( 'alt' => get_the_title( $p ), 'loading' => 'lazy', 'decoding' => 'async', 'class' => 'lc-img' ) );
+	$date = '<time class="lc-date" datetime="' . esc_attr( gmdate( 'c', $pub ) ) . '">' . esc_html( lai_blog_date( $pub ) ) . '</time>';
+	$tag  = $tl ? '<a class="lc-tag" href="' . esc_url( lai_blog_topic_url( $tk ) ) . '">' . esc_html( $tl ) . '</a>' : '';
+	$ava  = $au['image'] ? '<img class="lc-ava" src="' . esc_url( $au['image'] ) . '" width="24" height="24" alt="" loading="lazy" decoding="async">' : '';
+	$who  = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<span>' . esc_html( $au['name'] ) . '</span></a>';
+	$ttl  = '<' . $hx . ' class="lc-title"><a href="' . esc_url( $url ) . '">' . esc_html( get_the_title( $p ) ) . '</a></' . $hx . '>';
+	$exh  = '<p class="lc-ex">' . esc_html( $ex ) . '</p>';
+	$med  = '<a class="lc-media" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . ( 1 === $v ? $tag : '' ) . '</a>';
+	if ( 1 === $v ) { // тема на обложке, внизу автор · дата
+		$in = $med . $ttl . $exh . '<div class="lc-foot">' . $who . '<span class="lc-dot"></span>' . $date . '</div>';
+	} elseif ( 2 === $v ) { // сверху тема · дата (как сейчас дата), внизу автор
+		$in = '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $med . $ttl . $exh . '<div class="lc-foot">' . $who . '</div>';
+	} else { // компактная: без анонса, тема и дата под обложкой, автор внизу
+		$in = $med . '<div class="lc-top">' . $tag . '<span class="lc-dot"></span>' . $date . '</div>' . $ttl . '<div class="lc-foot">' . $who . '</div>';
+	}
+	return '<article class="lc lc--v' . $v . '">' . $in . '</article>';
+}
+
+// Превью на всех страницах: карточки темы (блог, услуги, похожие статьи, главная) заменяются новой карточкой.
+add_action( 'template_redirect', function () {
+	if ( ! lai_card_variant() || is_admin() ) return;
+	ob_start( function ( $html ) {
+		return preg_replace_callback( '#<(article|div)\b([^>]*)>\s*<a href="([^"]+)">\s*<span class="date[^"]*">.*?</a>\s*</\1>#s', function ( $m ) {
+			if ( 'div' === $m[1] && false === strpos( $m[2], 'article-card' ) ) return $m[0];
+			$pid = url_to_postid( $m[3] );
+			if ( ! $pid || 'post' !== get_post_type( $pid ) ) return $m[0];
+			return lai_card_html( get_post( $pid ), is_category() ? 'h2' : 'h3' );
+		}, $html );
+	} );
+}, 1 );
+
+function lai_card_css(): string {
+	return <<<'CSS'
+.lc{--g:#31d44b;--gd:#15802a;--ink:#10192d;--mut:#5b6475;--ln:#e8eaee;position:relative;display:flex!important;flex-direction:column;height:100%;background:#fff;border-radius:24px;padding:20px!important;box-shadow:0 6px 24px rgba(16,25,45,.06);transition:box-shadow .2s,transform .2s;text-align:left}
+.lc:hover{box-shadow:0 14px 34px rgba(16,25,45,.12);transform:translateY(-2px)}
+.lc a{text-decoration:none!important}
+.lc-media{display:block;position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#f2f4f7;margin:0 0 14px}
+.lc .lc-img{width:100%!important;height:100%!important;object-fit:cover;display:block;margin:0!important;border-radius:0!important;max-width:none}
+.lc-tag{display:inline-block;font-size:11px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gd)!important;position:relative;z-index:2}
+.lc-tag:hover{color:var(--ink)!important}
+.lc--v1 .lc-tag{position:absolute;left:10px;top:10px;background:#fff;border-radius:8px;padding:4px 9px;box-shadow:0 2px 8px rgba(16,25,45,.12)}
+.lc-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:12px;line-height:16px}
+.lc-dot{width:3px;height:3px;border-radius:50%;background:#b5bac4;flex:0 0 3px}
+.lc-date{color:var(--mut);font-size:12px;line-height:16px}
+.lc-title{font-size:18px!important;line-height:26px!important;font-weight:600;margin:0 0 8px!important}
+.lc-title a{color:var(--ink)!important}
+.lc-title a::after{content:"";position:absolute;inset:0;z-index:1}
+.lc-ex{font-size:14px;line-height:22px;color:var(--mut);margin:0 0 14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lc-foot{margin-top:auto;display:flex;align-items:center;gap:8px;padding-top:12px;border-top:1px solid var(--ln);font-size:13px;line-height:18px}
+.lc-who{display:inline-flex;align-items:center;gap:8px;color:var(--ink)!important;font-weight:600;position:relative;z-index:2}
+.lc-who:hover{color:var(--gd)!important}
+.lc .lc-ava{width:24px!important;height:24px!important;border-radius:50%;object-fit:cover;margin:0!important}
+.lc--v3 .lc-title{font-size:17px!important;line-height:24px!important}
+.lc--v3 .lc-foot{border-top:0;padding-top:4px}
+/* вкладки тем в стиле сайта */
+.lb--v4 .lb-under{margin:8px 0 32px;border-bottom:1px solid #e3e6eb}
+.lb--v4 .lb-under a{font-family:Poppins,sans-serif;font-size:14px;line-height:20px;letter-spacing:.04em;text-transform:uppercase;font-weight:500;padding:14px 0 16px;color:#5b6475!important}
+.lb--v4 .lb-under a[aria-current]{color:#10192d!important;font-weight:600;border-bottom-color:#31d44b}
+.lb--v4 .lb-under a span{display:none}
+.lb--v4 .lb-grid{gap:28px}
 CSS;
 }

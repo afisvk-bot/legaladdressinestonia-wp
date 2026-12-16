@@ -27,10 +27,16 @@ get_header(); ?>
 			</div>
 		<?php else : ?>
 			<?php echo lai_blog_tabs( 1 === $v ? 'lb-pills' : 'lb-under' ); ?>
+			<?php if ( 4 === $v ) : ?>
+			<div class="lb-grid">
+				<?php foreach ( $list as $p ) echo lai_card_html( $p, 'h2' ); ?>
+			</div>
+			<?php else : ?>
 			<?php if ( 2 === $v && $list ) echo lai_blog_card( array_shift( $list ), 'lb-card--hero' ); ?>
 			<div class="lb-grid">
 				<?php foreach ( $list as $p ) echo lai_blog_card( $p ); ?>
 			</div>
+			<?php endif; ?>
 			<?php if ( ! lai_blog_filtered() ) echo '<p class="lb-empty">' . esc_html( $d['ui'][ $l ]['empty'] ) . '</p>'; ?>
 		<?php endif; ?>
 	</div>

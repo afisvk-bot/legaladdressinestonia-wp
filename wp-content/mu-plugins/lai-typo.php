@@ -17,6 +17,8 @@ add_action( 'wp_head', function () {
 /* Шапка закреплена при скролле (в теме она position:absolute, поэтому сдвига контента нет) */
 body>header{position:fixed!important;top:0;left:0;right:0;transition:box-shadow .2s}
 body>header.lai-stuck{box-shadow:0 4px 20px rgba(16,25,45,.08)}
+/* залогиненный: шапка под панелью WordPress, иначе между шапкой и страницей щель 32px */
+body.admin-bar>header{top:32px}@media(max-width:782px){body.admin-bar>header{top:46px}}@media(max-width:600px){body.admin-bar>header{top:0}}
 html{scroll-padding-top:116px}.lt-target{scroll-margin-top:116px!important}
 .lt-side{top:124px!important;max-height:calc(100vh - 150px)!important}
 /* Хлебные крошки и дисклеймер — мельче */

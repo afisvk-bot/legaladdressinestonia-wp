@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LAI — Blog (темы-вкладки, автор в карточках, SEO списка статей)
  * Description: Превью новой страницы блога на всех языках. Включается параметром ?lai_blog=1 (вкладки-«пилюли» + сетка), ?lai_blog=2 (подчёркнутые вкладки + главная статья), ?lai_blog=3 (темы в боковой колонке + список). Без параметра страница блога не меняется. Тема — ?topic=tax и т. п. Темы статей задаются в lai-data/blog-topics.json по слагу русской версии и действуют для всех переводов.
- * Version:     0.1.0
+ * Version:     0.2.0
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -91,7 +91,9 @@ function lai_blog_filtered(): array {
 
 function lai_blog_url( string $topic ): string {
 	$v    = lai_blog_variant();
-	$args = 4 === $v ? array_filter( array( 'lai_card' => lai_card_variant(), 'lai_tabs' => lai_tabs_variant() ) ) : array( 'lai_blog' => $v );
+	// параметры превью переносим в ссылки вкладок, только если они заданы в адресе
+	$args = 4 === $v ? array_intersect_key( $_GET, array( 'lai_card' => 1, 'lai_tabs' => 1 ) ) : array( 'lai_blog' => $v );
+	$args = array_map( 'intval', $args );
 	if ( $topic ) $args['topic'] = $topic;
 	return add_query_arg( $args, get_category_link( get_queried_object_id() ) );
 }
@@ -240,9 +242,10 @@ CSS;
 
 /* ===== Маленькая карточка статьи (блог, страницы услуг, похожие статьи, главная) ===== */
 
-/** ?lai_card=1|2|3 — превью карточки; 0 — карточки темы без изменений. */
+/** Карточка статьи: по умолчанию вариант 5; ?lai_card=1..6 — превью другого варианта, ?lai_card=0 — карточки темы без изменений. */
 function lai_card_variant(): int {
-	$q = isset( $_GET['lai_card'] ) ? (int) $_GET['lai_card'] : 0;
+	if ( ! isset( $_GET['lai_card'] ) ) return 5;
+	$q = (int) $_GET['lai_card'];
 	return ( $q >= 1 && $q <= 6 ) ? $q : 0;
 }
 
@@ -256,7 +259,8 @@ function lai_blog_primary( int $pid ): array {
 
 function lai_blog_topic_url( string $k ): string {
 	$cat = function_exists( 'pll_get_term' ) ? (int) pll_get_term( 106 ) : 106;
-	return add_query_arg( array_filter( array( 'lai_card' => lai_card_variant(), 'topic' => $k ) ), get_category_link( $cat ?: 106 ) );
+	$args = isset( $_GET['lai_card'] ) ? array( 'lai_card' => lai_card_variant() ) : array();
+	return add_query_arg( $args + array( 'topic' => $k ), get_category_link( $cat ?: 106 ) );
 }
 
 function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
@@ -302,7 +306,7 @@ function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
 
 // Превью на всех страницах: карточки темы (блог, услуги, похожие статьи, главная) заменяются новой карточкой.
 add_action( 'template_redirect', function () {
-	if ( ! lai_card_variant() || is_admin() ) return;
+	if ( ! lai_card_variant() || is_admin() || is_feed() ) return;
 	ob_start( function ( $html ) {
 		return preg_replace_callback( '#<(article|div)\b([^>]*)>\s*<a href="([^"]+)">\s*<span class="date[^"]*">.*?</a>\s*</\1>#s', function ( $m ) {
 			if ( 'div' === $m[1] && false === strpos( $m[2], 'article-card' ) ) return $m[0];
@@ -357,9 +361,10 @@ CSS;
 }
 
 
-/** ?lai_tabs=1..4 — варианты выбора темы на странице блога (с ?lai_card). */
+/** Вкладки тем: по умолчанию вариант 4; ?lai_tabs=1..3 — превью других, ?lai_tabs=0 — подчёркнутые. */
 function lai_tabs_variant(): int {
-	$q = isset( $_GET['lai_tabs'] ) ? (int) $_GET['lai_tabs'] : 0;
+	if ( ! isset( $_GET['lai_tabs'] ) ) return 4;
+	$q = (int) $_GET['lai_tabs'];
 	return ( $q >= 1 && $q <= 4 ) ? $q : 0;
 }
 

@@ -1,0 +1,257 @@
+{
+ "topics": {
+  "company": {
+   "ru": "Открытие компании",
+   "en": "Company formation",
+   "uk": "Відкриття компанії",
+   "de": "Firmengründung",
+   "es": "Creación de empresa",
+   "fr": "Création de société",
+   "pt": "Abertura de empresa",
+   "tr": "Şirket kuruluşu",
+   "zh": "公司注册"
+  },
+  "tax": {
+   "ru": "Налоги",
+   "en": "Tax",
+   "uk": "Податки",
+   "de": "Steuern",
+   "es": "Impuestos",
+   "fr": "Fiscalité",
+   "pt": "Impostos",
+   "tr": "Vergiler",
+   "zh": "税务"
+  },
+  "accounting": {
+   "ru": "Бухгалтерия и отчётность",
+   "en": "Accounting & reporting",
+   "uk": "Бухгалтерія і звітність",
+   "de": "Buchhaltung & Berichte",
+   "es": "Contabilidad e informes",
+   "fr": "Comptabilité & reporting",
+   "pt": "Contabilidade e relatórios",
+   "tr": "Muhasebe ve raporlama",
+   "zh": "会计与申报"
+  },
+  "residency": {
+   "ru": "e-Residency и ВНЖ",
+   "en": "e-Residency & visas",
+   "uk": "e-Residency і ВНП",
+   "de": "e-Residency & Visa",
+   "es": "e-Residency y visados",
+   "fr": "e-Residency & visas",
+   "pt": "e-Residency e vistos",
+   "tr": "e-Residency ve vize",
+   "zh": "电子居民与签证"
+  },
+  "banking": {
+   "ru": "Банки и платежи",
+   "en": "Banking & payments",
+   "uk": "Банки і платежі",
+   "de": "Banken & Zahlungen",
+   "es": "Bancos y pagos",
+   "fr": "Banques & paiements",
+   "pt": "Bancos e pagamentos",
+   "tr": "Banka ve ödemeler",
+   "zh": "银行与支付"
+  },
+  "compliance": {
+   "ru": "Лицензии и комплаенс",
+   "en": "Licences & compliance",
+   "uk": "Ліцензії і комплаєнс",
+   "de": "Lizenzen & Compliance",
+   "es": "Licencias y cumplimiento",
+   "fr": "Licences & conformité",
+   "pt": "Licenças e compliance",
+   "tr": "Lisanslar ve uyum",
+   "zh": "牌照与合规"
+  }
+ },
+ "map": {
+  "protsess-registratsii-o-v-estonii": [
+   "company"
+  ],
+  "preimuschestva-otkrytiya-biznesa-v-estonii": [
+   "company"
+  ],
+  "korporativnyj-nalog-estoniya-2026": [
+   "tax"
+  ],
+  "korporativnye-uslugi-estoniya": [
+   "company",
+   "compliance"
+  ],
+  "godovoy-otchet-estoniya": [
+   "accounting"
+  ],
+  "nalogi-dlya-kompaniy-v-estonii": [
+   "tax"
+  ],
+  "chto-takoe-e-residency-estonii": [
+   "residency"
+  ],
+  "kak-otkryt-kompaniyu-v-estonii-nerezedentu": [
+   "company",
+   "residency"
+  ],
+  "o-ili-fie-kakuyu-formu-vybrat-v-estonii": [
+   "company",
+   "tax"
+  ],
+  "kak-otkryt-bankovskij-schyot-dlya-estonskoj-kompanii": [
+   "banking"
+  ],
+  "oss-i-ioss-v-estonii": [
+   "tax"
+  ],
+  "estoniya-ili-oae-dlya-nerezidenta": [
+   "company",
+   "tax"
+  ],
+  "vat-registratsiya-estoniya-kogda-nuzhna": [
+   "tax"
+  ],
+  "kak-vybrat-buhgaltera-v-estonii": [
+   "accounting"
+  ],
+  "merchant-akkaunt-dlya-internet-magazina-v-estonii": [
+   "banking"
+  ],
+  "kak-poluchit-e-residency-2026": [
+   "residency"
+  ],
+  "dividendy-ili-zarplata": [
+   "tax",
+   "accounting"
+  ],
+  "kak-chitat-balans-i-otchyot-o-pribyli-estonskoj-ou": [
+   "accounting"
+  ],
+  "ukrainian-entrepreneurs-estonia-e-residency": [
+   "residency"
+  ],
+  "yuridicheskij-adres-vs-realnyj-ofis-v-estonii": [
+   "company",
+   "compliance"
+  ],
+  "novye-pravila-tsd-2026": [
+   "tax",
+   "accounting"
+  ],
+  "trudovoj-dogovor-v-estonii": [
+   "accounting"
+  ],
+  "viza-i-vnzh-dlya-osnovatelya-estonskoj-kompanii": [
+   "residency"
+  ],
+  "pochemu-horoshij-komplaens-eto-ne-otkazy-klientam": [
+   "compliance"
+  ],
+  "kak-vesti-buhgalteriyu-o-samostoyatelno": [
+   "accounting"
+  ],
+  "kriptovalyutnaya-kompaniya-v-estonii-2026": [
+   "compliance"
+  ],
+  "komplaens-kalendar-2026-2027": [
+   "accounting",
+   "compliance"
+  ],
+  "estoniya-ili-kipr-gde-otkryt-kompaniyu": [
+   "company",
+   "tax"
+  ]
+ },
+ "ui": {
+  "ru": {
+   "all": "Все статьи",
+   "h1": "Блог",
+   "by": "Автор",
+   "read": "Читать статью",
+   "n": "статей",
+   "topics": "Темы",
+   "empty": "В этой теме пока нет статей.",
+   "upd": "Обновлено"
+  },
+  "en": {
+   "all": "All articles",
+   "h1": "Blog",
+   "by": "By",
+   "read": "Read article",
+   "n": "articles",
+   "topics": "Topics",
+   "empty": "No articles in this topic yet.",
+   "upd": "Updated"
+  },
+  "uk": {
+   "all": "Усі статті",
+   "h1": "Блог",
+   "by": "Автор",
+   "read": "Читати статтю",
+   "n": "статей",
+   "topics": "Теми",
+   "empty": "У цій темі поки немає статей.",
+   "upd": "Оновлено"
+  },
+  "de": {
+   "all": "Alle Beiträge",
+   "h1": "Blog",
+   "by": "Von",
+   "read": "Beitrag lesen",
+   "n": "Beiträge",
+   "topics": "Themen",
+   "empty": "Zu diesem Thema gibt es noch keine Beiträge.",
+   "upd": "Aktualisiert"
+  },
+  "es": {
+   "all": "Todos los artículos",
+   "h1": "Blog",
+   "by": "Por",
+   "read": "Leer artículo",
+   "n": "artículos",
+   "topics": "Temas",
+   "empty": "Aún no hay artículos en este tema.",
+   "upd": "Actualizado"
+  },
+  "fr": {
+   "all": "Tous les articles",
+   "h1": "Blogue",
+   "by": "Par",
+   "read": "Lire l'article",
+   "n": "articles",
+   "topics": "Thèmes",
+   "empty": "Pas encore d'articles sur ce thème.",
+   "upd": "Mis à jour"
+  },
+  "pt": {
+   "all": "Todos os artigos",
+   "h1": "Blogue",
+   "by": "Por",
+   "read": "Ler artigo",
+   "n": "artigos",
+   "topics": "Temas",
+   "empty": "Ainda não há artigos neste tema.",
+   "upd": "Atualizado"
+  },
+  "tr": {
+   "all": "Tüm yazılar",
+   "h1": "Blog",
+   "by": "Yazar",
+   "read": "Yazıyı oku",
+   "n": "yazı",
+   "topics": "Konular",
+   "empty": "Bu konuda henüz yazı yok.",
+   "upd": "Güncellendi"
+  },
+  "zh": {
+   "all": "全部文章",
+   "h1": "博客",
+   "by": "作者",
+   "read": "阅读全文",
+   "n": "篇文章",
+   "topics": "主题",
+   "empty": "该主题暂无文章。",
+   "upd": "更新于"
+  }
+ }
+}

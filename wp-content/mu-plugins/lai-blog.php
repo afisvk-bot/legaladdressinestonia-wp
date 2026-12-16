@@ -1,0 +1,228 @@
+<?php
+/**
+ * Plugin Name: LAI — Blog (темы-вкладки, автор в карточках, SEO списка статей)
+ * Description: Превью новой страницы блога на всех языках. Включается параметром ?lai_blog=1 (вкладки-«пилюли» + сетка), ?lai_blog=2 (подчёркнутые вкладки + главная статья), ?lai_blog=3 (темы в боковой колонке + список). Без параметра страница блога не меняется. Тема — ?topic=tax и т. п. Темы статей задаются в lai-data/blog-topics.json по слагу русской версии и действуют для всех переводов.
+ * Version:     0.1.0
+ */
+defined( 'ABSPATH' ) || exit;
+
+/** Вариант для текущей страницы: 0 — блог темы без изменений. */
+function lai_blog_variant(): int {
+	static $v = null;
+	if ( null !== $v ) return $v;
+	$v = 0;
+	if ( ! is_category() ) return $v;
+	$t = get_queried_object();
+	if ( ! $t || ! preg_match( '#^blog(ue)?(-[a-z]{2})?$#', (string) $t->slug ) ) return $v;
+	$q = isset( $_GET['lai_blog'] ) ? (int) $_GET['lai_blog'] : 0;
+	$v = ( $q >= 1 && $q <= 3 ) ? $q : 0;
+	return $v;
+}
+
+function lai_blog_data(): array {
+	static $d = null;
+	if ( null === $d ) $d = (array) json_decode( (string) file_get_contents( __DIR__ . '/lai-data/blog-topics.json' ), true );
+	return $d;
+}
+
+function lai_blog_lang(): string {
+	return function_exists( 'lai_ab_lang' ) ? lai_ab_lang() : ( function_exists( 'pll_current_language' ) ? (string) pll_current_language() : 'en' );
+}
+
+/** Темы статьи — по слагу её русской версии. */
+function lai_blog_post_topics( int $pid ): array {
+	$ru   = function_exists( 'pll_get_post' ) ? (int) pll_get_post( $pid, 'ru' ) : 0;
+	$slug = (string) get_post_field( 'post_name', $ru ?: $pid );
+	return (array) ( lai_blog_data()['map'][ $slug ] ?? array() );
+}
+
+function lai_blog_topic(): string {
+	$k = isset( $_GET['topic'] ) ? sanitize_key( $_GET['topic'] ) : '';
+	return isset( lai_blog_data()['topics'][ $k ] ) ? $k : '';
+}
+
+/** Все статьи текущей рубрики «Блог» (до ~100), новые сверху. */
+function lai_blog_posts(): array {
+	static $p = null;
+	if ( null !== $p ) return $p;
+	$p = get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'cat' => get_queried_object_id(), 'numberposts' => 100, 'orderby' => 'date', 'order' => 'DESC', 'suppress_filters' => false ) );
+	return $p;
+}
+
+add_filter( 'template_include', function ( $tpl ) {
+	return lai_blog_variant() ? __DIR__ . '/lai-data/blog-template.php' : $tpl;
+}, 99 );
+
+// Заголовок страницы темы для поисковиков: «Налоги — Блог | …»
+add_filter( 'rank_math/frontend/title', function ( $title ) {
+	if ( ! lai_blog_variant() || ! ( $k = lai_blog_topic() ) ) return $title;
+	$d = lai_blog_data();
+	return $d['topics'][ $k ][ lai_blog_lang() ] . ' — ' . $title;
+} );
+
+add_action( 'wp_head', function () {
+	if ( ! lai_blog_variant() ) return;
+	echo "<style id=\"lai-blog\">\n" . lai_blog_css() . "\n</style>\n";
+	// SEO: CollectionPage + ItemList статей текущего списка
+	$items = array();
+	foreach ( lai_blog_filtered() as $i => $post ) {
+		$items[] = array( '@type' => 'ListItem', 'position' => $i + 1, 'url' => get_permalink( $post ), 'name' => get_the_title( $post ) );
+	}
+	$ld = array(
+		'@context' => 'https://schema.org', '@type' => 'CollectionPage',
+		'name' => wp_strip_all_tags( lai_blog_h1() ), 'url' => lai_blog_url( lai_blog_topic() ), 'inLanguage' => lai_blog_lang(),
+		'mainEntity' => array( '@type' => 'ItemList', 'numberOfItems' => count( $items ), 'itemListElement' => $items ),
+	);
+	echo '<script type="application/ld+json" id="lai-blog-ld">' . wp_json_encode( $ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . "</script>\n";
+}, 104 );
+
+function lai_blog_filtered(): array {
+	$k = lai_blog_topic();
+	if ( ! $k ) return lai_blog_posts();
+	return array_values( array_filter( lai_blog_posts(), function ( $p ) use ( $k ) { return in_array( $k, lai_blog_post_topics( $p->ID ), true ); } ) );
+}
+
+function lai_blog_url( string $topic ): string {
+	$args = array( 'lai_blog' => lai_blog_variant() );
+	if ( $topic ) $args['topic'] = $topic;
+	return add_query_arg( $args, get_category_link( get_queried_object_id() ) );
+}
+
+function lai_blog_h1(): string {
+	$d = lai_blog_data();
+	$l = lai_blog_lang();
+	$h = single_cat_title( '', false ) ?: ( $d['ui'][ $l ]['h1'] ?? 'Blog' );
+	$k = lai_blog_topic();
+	return $k ? $h . ': ' . $d['topics'][ $k ][ $l ] : $h;
+}
+
+/** Вкладки тем с количеством статей. */
+function lai_blog_tabs( string $cls ): string {
+	$d   = lai_blog_data();
+	$l   = lai_blog_lang();
+	$cur = lai_blog_topic();
+	$cnt = array();
+	foreach ( lai_blog_posts() as $p ) foreach ( lai_blog_post_topics( $p->ID ) as $k ) $cnt[ $k ] = ( $cnt[ $k ] ?? 0 ) + 1;
+	$h  = '<nav class="' . $cls . '" aria-label="' . esc_attr( $d['ui'][ $l ]['topics'] ) . '"><ul>';
+	$h .= '<li><a href="' . esc_url( lai_blog_url( '' ) ) . '"' . ( $cur ? '' : ' aria-current="page"' ) . '>' . esc_html( $d['ui'][ $l ]['all'] ) . ' <span>' . count( lai_blog_posts() ) . '</span></a></li>';
+	foreach ( $d['topics'] as $k => $lab ) {
+		if ( empty( $cnt[ $k ] ) ) continue;
+		$h .= '<li><a href="' . esc_url( lai_blog_url( $k ) ) . '"' . ( $cur === $k ? ' aria-current="page"' : '' ) . '>' . esc_html( $lab[ $l ] ?? $lab['en'] ) . ' <span>' . (int) $cnt[ $k ] . '</span></a></li>';
+	}
+	return $h . '</ul></nav>';
+}
+
+function lai_blog_date( int $ts ): string {
+	$l    = lai_blog_lang();
+	$fmts = array( 'en' => 'M j, Y', 'de' => 'j. M Y', 'zh' => 'Y年n月j日' );
+	$s    = wp_date( $fmts[ $l ] ?? 'j M Y', $ts );
+	return in_array( $l, array( 'ru', 'uk', 'es', 'fr', 'pt', 'tr' ), true ) ? mb_strtolower( $s ) : $s;
+}
+
+/** Карточка статьи: обложка, темы, заголовок h2, анонс, автор и дата. */
+function lai_blog_card( WP_Post $p, string $mod = '' ): string {
+	$d   = lai_blog_data();
+	$l   = lai_blog_lang();
+	$url = get_permalink( $p );
+	$au  = function_exists( 'lai_author_profile' ) ? lai_author_profile( (int) $p->post_author ) : array( 'name' => get_the_author_meta( 'display_name', $p->post_author ), 'image' => '', 'url' => get_author_posts_url( $p->post_author ) );
+	$pub = (int) get_post_time( 'U', true, $p );
+	$mod_t = max( $pub, (int) get_post_modified_time( 'U', true, $p ) );
+	$ex  = trim( (string) $p->post_excerpt );
+	if ( '' === $ex ) $ex = wp_trim_words( wp_strip_all_tags( strip_shortcodes( $p->post_content ) ), 'zh' === $l ? 60 : 26 );
+	$img = get_the_post_thumbnail( $p, 'medium_large', array( 'alt' => get_the_title( $p ), 'loading' => 'lazy', 'decoding' => 'async', 'class' => 'lb-img' ) );
+	$tags = '';
+	foreach ( lai_blog_post_topics( $p->ID ) as $k ) $tags .= '<a class="lb-tag" href="' . esc_url( lai_blog_url( $k ) ) . '">' . esc_html( $d['topics'][ $k ][ $l ] ?? '' ) . '</a>';
+	$ava = $au['image'] ? '<img class="lb-ava" src="' . esc_url( $au['image'] ) . '" width="32" height="32" alt="" loading="lazy" decoding="async">' : '';
+	return '<article class="lb-card ' . $mod . '">'
+		. '<a class="lb-media" href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . $img . '</a>'
+		. '<div class="lb-body">'
+		. ( $tags ? '<div class="lb-tags">' . $tags . '</div>' : '' )
+		. '<h2 class="lb-title"><a href="' . esc_url( $url ) . '">' . esc_html( get_the_title( $p ) ) . '</a></h2>'
+		. '<p class="lb-ex">' . esc_html( $ex ) . '</p>'
+		. '<div class="lb-meta">' . $ava . '<span class="lb-who"><a href="' . esc_url( $au['url'] ) . '" rel="author">' . esc_html( $au['name'] ) . '</a>'
+		. '<span class="lb-when"><time datetime="' . esc_attr( gmdate( 'c', $pub ) ) . '">' . esc_html( lai_blog_date( $pub ) ) . '</time>'
+		. ( $mod_t - $pub > DAY_IN_SECONDS ? ' · ' . esc_html( $d['ui'][ $l ]['upd'] ) . ' <time datetime="' . esc_attr( gmdate( 'c', $mod_t ) ) . '">' . esc_html( lai_blog_date( $mod_t ) ) . '</time>' : '' )
+		. '</span></span></div>'
+		. '</div></article>';
+}
+
+function lai_blog_css(): string {
+	return <<<'CSS'
+.lb{--g:#31d44b;--gd:#15802a;--ink:#10192d;--mut:#5b6475;--ln:#e3e6eb;--bg:#f6f7f9;font-family:inherit;color:var(--ink)}
+.lb-wrap{max-width:1200px;margin:0 auto;padding:0 20px 80px}
+.lb-head{padding:28px 0 8px}
+.lb-head h1{font-size:40px;line-height:48px;margin:14px 0 6px;font-weight:600}
+.lb-head p{color:var(--mut);font-size:16px;line-height:26px;margin:0;max-width:720px}
+.lb nav ul{list-style:none;margin:0;padding:0;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.lb nav ul::-webkit-scrollbar{display:none}
+.lb nav li{flex:0 0 auto;margin:0}
+.lb nav a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none!important;transition:.15s}
+.lb nav a span{font-size:12px;line-height:16px;font-weight:600;border-radius:10px;padding:1px 7px;background:rgba(16,25,45,.07);color:var(--mut)}
+/* V1: пилюли */
+.lb-pills{margin:24px 0 28px}
+.lb-pills a{height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--ln);background:#fff;color:var(--ink)!important;font-size:15px;font-weight:500}
+.lb-pills a:hover{border-color:var(--g)}
+.lb-pills a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff!important}
+.lb-pills a[aria-current] span{background:rgba(255,255,255,.18);color:#fff}
+/* V2: подчёркнутые вкладки */
+.lb-under{margin:24px 0 28px;border-bottom:1px solid var(--ln)}
+.lb-under ul{gap:28px}
+.lb-under a{padding:12px 0 14px;color:var(--mut)!important;font-size:15px;font-weight:500;border-bottom:3px solid transparent;margin-bottom:-1px}
+.lb-under a:hover{color:var(--ink)!important}
+.lb-under a[aria-current]{color:var(--ink)!important;border-bottom-color:var(--g)}
+.lb-under a[aria-current] span{background:var(--g);color:#fff}
+/* V3: боковая колонка */
+.lb-side{margin:0}
+@media(min-width:992px){
+ .lb-3col{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:start;margin-top:28px}
+ .lb-side{position:sticky;top:120px}
+ .lb-side .lb-side-t{font-size:12px;line-height:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:0 0 10px 14px}
+ .lb-side ul{flex-direction:column;gap:2px;overflow:visible}
+ .lb-side a{display:flex;justify-content:space-between;padding:10px 14px;border-radius:10px;color:var(--ink)!important;font-size:15px}
+ .lb-side a:hover{background:var(--bg)}
+ .lb-side a[aria-current]{background:#eafbea;color:var(--gd)!important;font-weight:600}
+ .lb-side a[aria-current] span{background:var(--g);color:#fff}
+}
+@media(max-width:991px){
+ .lb-side{margin:20px 0 24px}.lb-side .lb-side-t{display:none}
+ .lb-side a{height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--ln);background:#fff;color:var(--ink)!important;font-size:14px}
+ .lb-side a[aria-current]{background:var(--g);border-color:var(--g);color:#fff!important}
+ .lb-side a[aria-current] span{background:rgba(255,255,255,.25);color:#fff}
+}
+/* сетка и карточки */
+.lb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:991px){.lb-grid{grid-template-columns:repeat(2,1fr);gap:20px}}
+@media(max-width:600px){.lb-grid{grid-template-columns:1fr}.lb-head h1{font-size:30px;line-height:38px}}
+.lb-card{background:#fff;border:1px solid var(--ln);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;position:relative}
+.lb-card:hover{box-shadow:0 14px 34px rgba(16,25,45,.10);transform:translateY(-2px)}
+.lb-media{display:block;aspect-ratio:16/9;overflow:hidden;background:var(--bg)}
+.lb-img{width:100%!important;height:100%!important;object-fit:cover;display:block;max-width:none}
+.lb-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.lb-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.lb-tag{font-size:11px;line-height:16px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--gd)!important;background:#eafbea;border-radius:6px;padding:3px 8px;text-decoration:none!important;position:relative;z-index:2}
+.lb-tag:hover{background:#d6f5d9}
+.lb-title{font-size:20px;line-height:28px;font-weight:600;margin:0 0 8px}
+.lb-title a{color:var(--ink)!important;text-decoration:none!important}
+.lb-title a::after{content:"";position:absolute;inset:0;z-index:1}
+.lb-ex{font-size:15px;line-height:24px;color:var(--mut);margin:0 0 16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lb-meta{margin-top:auto;display:flex;align-items:center;gap:10px;padding-top:14px;border-top:1px solid var(--ln)}
+.lb-ava{width:32px!important;height:32px!important;border-radius:50%;object-fit:cover;flex:0 0 32px}
+.lb-who{display:flex;flex-direction:column;font-size:13px;line-height:18px}
+.lb-who a{color:var(--ink)!important;font-weight:600;text-decoration:none!important;position:relative;z-index:2}
+.lb-who a:hover{color:var(--gd)!important}
+.lb-when{color:var(--mut)}
+/* V2: главная статья */
+.lb-card--hero{display:grid;grid-template-columns:1.25fr 1fr;margin-bottom:28px}
+.lb-card--hero .lb-media{aspect-ratio:auto;min-height:100%}
+.lb-card--hero .lb-body{padding:32px 36px}
+.lb-card--hero .lb-title{font-size:28px;line-height:36px}
+.lb-card--hero .lb-ex{-webkit-line-clamp:5;font-size:16px;line-height:26px}
+@media(max-width:991px){.lb-card--hero{grid-template-columns:1fr}.lb-card--hero .lb-media{aspect-ratio:16/9}.lb-card--hero .lb-body{padding:20px}.lb-card--hero .lb-title{font-size:22px;line-height:30px}}
+/* V3: список */
+.lb-list{display:flex;flex-direction:column;gap:20px}
+.lb-card--row{display:grid;grid-template-columns:280px 1fr}
+.lb-card--row .lb-media{aspect-ratio:auto;height:100%}
+@media(max-width:700px){.lb-card--row{grid-template-columns:1fr}.lb-card--row .lb-media{aspect-ratio:16/9}}
+.lb-empty{padding:40px;text-align:center;color:var(--mut);background:var(--bg);border-radius:18px}
+CSS;
+}

@@ -1,0 +1,27 @@
+permalink: /%category%/%postname%/
+cat base: 
+polylang: 3.8.9 pro=yes
+pll force_lang=0 hide_default=1 rewrite=1
+ru 5129 https://staging.dragonslots-gr.gr/blog-ru/estoniya-ili-kipr-gde-otkryt-kompaniyu/ cats=blog-ru
+en 5132 https://staging.dragonslots-gr.gr/blog/estonia-or-cyprus-company-eu-2027/ cats=blog
+uk 5133 https://staging.dragonslots-gr.gr/blog-uk/estoniya-chy-kipr-de-vidkryty-kompaniyu/ cats=blog-uk
+de 5134 https://staging.dragonslots-gr.gr/blog-de/estland-oder-zypern-firmengruendung-eu-2027/ cats=blog-de
+zh 5139 https://staging.dragonslots-gr.gr/blog-cn/aishaniya-haishi-saipulusi-kaishe-gongsi-2027/ cats=blog-cn
+cat 122 blog-tr parent=0 lang=tr n=15
+cat 114 blog-es parent=0 lang=es n=15
+cat 106 blog parent=0 lang=en n=28
+cat 108 blog-de parent=0 lang=de n=16
+cat 110 blogue-fr parent=0 lang=fr n=15
+cat 118 blogue-pt parent=0 lang=pt n=15
+cat 65 uncategorized-es parent=0 lang=es n=0
+cat 69 uncategorized-zh parent=0 lang=zh n=0
+cat 15 uncategorized parent=0 lang=en n=0
+cat 73 uncategorized-pt parent=0 lang=pt n=0
+cat 53 uncategorized-de parent=0 lang=de n=0
+cat 77 uncategorized-tr parent=0 lang=tr n=0
+cat 57 uncategorized-fr parent=0 lang=fr n=0
+cat 61 uncategorized-ru parent=0 lang=ru n=0
+cat 136 bez-rubriki-uk parent=0 lang=uk n=0
+cat 112 blog-ru parent=0 lang=ru n=28
+cat 142 blog-uk parent=0 lang=uk n=19
+cat 116 blog-cn parent=0 lang=zh n=15

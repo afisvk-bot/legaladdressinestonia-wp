@@ -156,7 +156,7 @@ function lai_blog_css(): string {
 	return <<<'CSS'
 .lb{--g:#31d44b;--gd:#15802a;--ink:#10192d;--mut:#5b6475;--ln:#e3e6eb;--bg:#f6f7f9;font-family:inherit;color:var(--ink)}
 .lb-wrap{max-width:1200px;margin:0 auto;padding:0 20px 80px}
-.lb .content-page{padding-bottom:12px!important;margin-bottom:0!important}.lb-wrap{padding-top:8px}.lb-head{padding:8px 0 0}.lb-head .rank-math-breadcrumb{margin:0}
+.lb .content-page{padding-bottom:12px!important;margin-bottom:0!important;min-height:0!important}.lb-wrap{padding-top:8px}.lb-head{padding:8px 0 0}.lb-head .rank-math-breadcrumb{margin:0}
 .lb-head h1{font-size:40px;line-height:48px;margin:14px 0 6px;font-weight:600}
 .lb-head p{color:var(--mut);font-size:16px;line-height:26px;margin:0;max-width:720px}
 .lb nav ul{list-style:none;margin:0;padding:0;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}

@@ -510,7 +510,7 @@ function lai_tabs_css(): string {
 .lb .lb-hcrumb .rank-math-breadcrumb{margin:0}
 .lb .lb-hcrumb .rank-math-breadcrumb p{margin:0;font-size:13px}
 .lb-h1 .head-title h1,.lb-h3 .head-title h1{margin:10px 0 8px!important}
-.lb .lb-sub{font-size:17px;line-height:27px;color:#3d4657;margin:0;max-width:760px}
+.lb .lb-sub{font-size:17px;line-height:27px;color:#3d4657;margin:0;max-width:920px}
 .lb .lb-meta-c{display:inline-block;margin:16px 0 0;font-size:13px;font-weight:600;color:#15802a;background:rgba(255,255,255,.7);border-radius:20px;padding:5px 14px}
 /* 2: без зелёного блока, крупный заголовок на белом */
 .lb-h2-top{padding-top:136px!important;padding-bottom:0!important}

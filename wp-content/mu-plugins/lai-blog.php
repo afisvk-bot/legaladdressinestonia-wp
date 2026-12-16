@@ -102,6 +102,14 @@ add_action( 'wp_head', function () {
 	echo '<script type="application/ld+json" id="lai-blog-ld">' . wp_json_encode( $ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . "</script>\n";
 }, 104 );
 
+// Хлебные крошки страницы темы: Главная — Блог — Тема
+add_filter( 'rank_math/frontend/breadcrumb/items', function ( $crumbs ) {
+	if ( ! lai_blog_topic() || ! lai_blog_variant() || count( $crumbs ) < 2 ) return $crumbs;
+	$blog = array( single_cat_title( '', false ) ?: get_cat_name( lai_blog_cat() ), get_category_link( lai_blog_cat() ) );
+	array_splice( $crumbs, count( $crumbs ) - 1, 0, array( $blog ) );
+	return $crumbs;
+} );
+
 function lai_blog_filtered(): array {
 	$k = lai_blog_topic();
 	if ( ! $k ) return lai_blog_posts();
@@ -442,7 +450,7 @@ function lai_tabs_css(): string {
 .lb-t--4 a:hover{color:#10192d!important}
 .lb-t--4 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.08)}
 .lb-t--4 a span{display:none}
-@media(min-width:992px){.lb-t--4 ul{flex-wrap:nowrap}}
+@media(min-width:992px){.lb-t--4 ul{flex-wrap:wrap;overflow:visible}.lb-t--4 a{padding:0 14px!important}}
 CSS;
 }
 

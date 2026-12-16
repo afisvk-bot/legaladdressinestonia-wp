@@ -91,7 +91,7 @@ function lai_blog_filtered(): array {
 
 function lai_blog_url( string $topic ): string {
 	$v    = lai_blog_variant();
-	$args = 4 === $v ? array( 'lai_card' => lai_card_variant() ) : array( 'lai_blog' => $v );
+	$args = 4 === $v ? array_filter( array( 'lai_card' => lai_card_variant(), 'lai_tabs' => lai_tabs_variant() ) ) : array( 'lai_blog' => $v );
 	if ( $topic ) $args['topic'] = $topic;
 	return add_query_arg( $args, get_category_link( get_queried_object_id() ) );
 }
@@ -112,10 +112,10 @@ function lai_blog_tabs( string $cls ): string {
 	$cnt = array();
 	foreach ( lai_blog_posts() as $p ) foreach ( lai_blog_post_topics( $p->ID ) as $k ) $cnt[ $k ] = ( $cnt[ $k ] ?? 0 ) + 1;
 	$h  = '<nav class="' . $cls . '" aria-label="' . esc_attr( $d['ui'][ $l ]['topics'] ) . '"><ul>';
-	$h .= '<li><a href="' . esc_url( lai_blog_url( '' ) ) . '"' . ( $cur ? '' : ' aria-current="page"' ) . '>' . esc_html( $d['ui'][ $l ]['all'] ) . ' <span>' . count( lai_blog_posts() ) . '</span></a></li>';
+	$h .= '<li><a href="' . esc_url( lai_blog_url( '' ) ) . '"' . ( $cur ? '' : ' aria-current="page"' ) . '>' . lai_topic_icon( 'all' ) . '<b>' . esc_html( $d['ui'][ $l ]['all'] ) . '</b> <span>' . count( lai_blog_posts() ) . '</span></a></li>';
 	foreach ( $d['topics'] as $k => $lab ) {
 		if ( empty( $cnt[ $k ] ) ) continue;
-		$h .= '<li><a href="' . esc_url( lai_blog_url( $k ) ) . '"' . ( $cur === $k ? ' aria-current="page"' : '' ) . '>' . esc_html( $lab[ $l ] ?? $lab['en'] ) . ' <span>' . (int) $cnt[ $k ] . '</span></a></li>';
+		$h .= '<li><a href="' . esc_url( lai_blog_url( $k ) ) . '"' . ( $cur === $k ? ' aria-current="page"' : '' ) . '>' . lai_topic_icon( $k ) . '<b>' . esc_html( $lab[ $l ] ?? $lab['en'] ) . '</b> <span>' . (int) $cnt[ $k ] . '</span></a></li>';
 	}
 	return $h . '</ul></nav>';
 }
@@ -328,5 +328,72 @@ function lai_card_css(): string {
 .lb--v4 .lb-under a[aria-current]{color:#10192d!important;font-weight:600;border-bottom-color:#31d44b}
 .lb--v4 .lb-under a span{display:none}
 .lb--v4 .lb-grid{gap:28px}
+CSS;
+}
+
+
+/** ?lai_tabs=1..4 — варианты выбора темы на странице блога (с ?lai_card). */
+function lai_tabs_variant(): int {
+	$q = isset( $_GET['lai_tabs'] ) ? (int) $_GET['lai_tabs'] : 0;
+	return ( $q >= 1 && $q <= 4 ) ? $q : 0;
+}
+
+function lai_topic_icon( string $k ): string {
+	$p = array(
+		'all'        => '<path d="M4 5h16M4 12h16M4 19h10"/>',
+		'company'    => '<path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/>',
+		'tax'        => '<path d="M7 17 17 7"/><circle cx="8" cy="8" r="2"/><circle cx="16" cy="16" r="2"/>',
+		'accounting' => '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+		'residency'  => '<rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="9" cy="12" r="2"/><path d="M14 11h4M14 14h3"/>',
+		'banking'    => '<path d="M3 10h18L12 4z"/><path d="M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',
+		'compliance' => '<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+	);
+	return '<i class="lb-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' . ( $p[ $k ] ?? '' ) . '</svg></i>';
+}
+
+add_action( 'wp_head', function () {
+	if ( 4 !== lai_blog_variant() ) return;
+	echo "<style id=\"lai-tabs\">\n" . lai_tabs_css() . "\n</style>\n";
+}, 105 );
+
+function lai_tabs_css(): string {
+	return <<<'CSS'
+.lb .lb-ico{display:none;font-style:normal}
+.lb nav a b{font-weight:inherit}
+/* 1: кнопки с обводкой, как кнопки сайта */
+.lb-t--1{margin:16px 0 36px!important;border:0!important}
+.lb-t--1 ul{flex-wrap:wrap;gap:12px!important}
+.lb-t--1 a{height:48px;padding:0 22px!important;border:1.5px solid #d5d9e0!important;border-radius:12px;font-family:Poppins,sans-serif;font-size:14px!important;letter-spacing:.04em;text-transform:uppercase;font-weight:500;color:#10192d!important;background:#fff;margin:0!important}
+.lb-t--1 a:hover{border-color:#31d44b!important}
+.lb-t--1 a[aria-current]{background:#31d44b;border-color:#31d44b!important;color:#fff!important;font-weight:600!important}
+.lb-t--1 a span{display:none}
+/* 2: мягкие «пилюли» с количеством, зелёная активная */
+.lb-t--2{margin:16px 0 36px!important;border:0!important}
+.lb-t--2 ul{flex-wrap:wrap;gap:10px 12px!important}
+.lb-t--2 a{height:46px;padding:0 10px 0 20px!important;border:0!important;border-radius:23px;background:#f2f4f7;font-family:Poppins,sans-serif;font-size:15px!important;font-weight:500;color:#10192d!important;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.lb-t--2 a:hover{background:#e6f9e9}
+.lb-t--2 a span{display:inline-block!important;min-width:26px;text-align:center;background:#fff!important;color:#5b6475!important;border-radius:13px!important;padding:3px 8px!important;font-size:12px!important}
+.lb-t--2 a[aria-current]{background:#31d44b;color:#fff!important;font-weight:600!important}
+.lb-t--2 a[aria-current] span{color:#15802a!important}
+/* 3: плитки с иконками */
+.lb-t--3{margin:16px 0 36px!important;border:0!important}
+.lb-t--3 ul{display:grid!important;grid-template-columns:repeat(7,1fr);gap:12px!important;overflow:visible!important}
+.lb-t--3 a{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:10px!important;height:100%;padding:16px!important;border:1.5px solid #e3e6eb!important;border-radius:16px;background:#fff;white-space:normal!important;font-family:Poppins,sans-serif;font-size:14px!important;line-height:19px;font-weight:500;color:#10192d!important;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.lb-t--3 .lb-ico{display:inline-flex;width:40px;height:40px;border-radius:12px;background:#eafbea;color:#15802a;align-items:center;justify-content:center}
+.lb-t--3 a span{display:block!important;background:none!important;padding:0!important;font-size:12px!important;color:#5b6475!important;font-weight:400}
+.lb-t--3 a:hover{border-color:#31d44b!important;box-shadow:0 8px 20px rgba(16,25,45,.06)}
+.lb-t--3 a[aria-current]{border-color:#31d44b!important;background:#f4fbf5}
+.lb-t--3 a[aria-current] .lb-ico{background:#31d44b;color:#fff}
+@media(max-width:1199px){.lb-t--3 ul{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:767px){.lb-t--3 ul{display:flex!important;overflow-x:auto!important;gap:10px!important}.lb-t--3 li{flex:0 0 150px}}
+/* 4: сегменты на светлой подложке */
+.lb-t--4{margin:16px 0 36px!important;border:0!important;background:#f2f4f7;border-radius:16px;padding:6px}
+.lb-t--4 ul{gap:4px!important}
+.lb-t--4 li{flex:1 0 auto!important}
+.lb-t--4 a{width:100%;justify-content:center;height:48px;padding:0 18px!important;border:0!important;border-radius:12px;font-family:Poppins,sans-serif;font-size:14px!important;font-weight:500;color:#5b6475!important;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.lb-t--4 a:hover{color:#10192d!important}
+.lb-t--4 a[aria-current]{background:#fff;color:#10192d!important;font-weight:600!important;box-shadow:0 2px 8px rgba(16,25,45,.08)}
+.lb-t--4 a span{display:none}
+@media(min-width:992px){.lb-t--4 ul{flex-wrap:nowrap}}
 CSS;
 }

@@ -26,7 +26,7 @@ get_header(); ?>
 				</div>
 			</div>
 		<?php else : ?>
-			<?php echo lai_blog_tabs( 1 === $v ? 'lb-pills' : 'lb-under' ); ?>
+			<?php echo lai_blog_tabs( 1 === $v ? 'lb-pills' : ( 4 === $v && lai_tabs_variant() ? 'lb-t lb-t--' . lai_tabs_variant() : 'lb-under' ) ); ?>
 			<?php if ( 4 === $v ) : ?>
 			<div class="lb-grid">
 				<?php foreach ( $list as $p ) echo lai_card_html( $p, 'h2' ); ?>

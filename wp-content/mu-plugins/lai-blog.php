@@ -219,17 +219,17 @@ function lai_blog_css(): string {
 .lb-who a:hover{color:var(--gd)!important}
 .lb-when{color:var(--mut)}
 /* V2: главная статья */
-.lb-card--hero{display:grid;grid-template-columns:1.25fr 1fr;margin-bottom:28px}
+.lb .lb-card--hero{display:grid;grid-template-columns:1.25fr 1fr;margin-bottom:28px}
 .lb-card--hero{min-height:400px}.lb-card--hero .lb-media,.lb-card--row .lb-media{aspect-ratio:auto;position:relative}.lb-card--hero .lb-img,.lb-card--row .lb-img{position:absolute;inset:0}
 .lb-card--hero .lb-body{padding:32px 36px}
 .lb-card--hero .lb-title{font-size:28px;line-height:36px}
 .lb-card--hero .lb-ex{-webkit-line-clamp:5;font-size:16px;line-height:26px}
-@media(max-width:991px){.lb-card--hero{grid-template-columns:1fr;min-height:0}.lb-card--hero .lb-media{aspect-ratio:16/9}.lb-card--hero .lb-body{padding:20px}.lb-card--hero .lb-title{font-size:22px;line-height:30px}}
+@media(max-width:991px){.lb .lb-card--hero{grid-template-columns:1fr;min-height:0}.lb-card--hero .lb-media{aspect-ratio:16/9}.lb-card--hero .lb-body{padding:20px}.lb-card--hero .lb-title{font-size:22px;line-height:30px}}
 /* V3: список */
 .lb-list{display:flex;flex-direction:column;gap:20px}
-.lb-card--row{display:grid;grid-template-columns:280px 1fr}
+.lb .lb-card--row{display:grid;grid-template-columns:280px 1fr}
 .lb-card--row{min-height:200px}
-@media(max-width:700px){.lb-card--row{grid-template-columns:1fr}.lb-card--row .lb-media{aspect-ratio:16/9}}
+@media(max-width:700px){.lb .lb-card--row{grid-template-columns:1fr}.lb-card--row .lb-media{aspect-ratio:16/9}}
 .lb-empty{padding:40px;text-align:center;color:var(--mut);background:var(--bg);border-radius:18px}
 CSS;
 }

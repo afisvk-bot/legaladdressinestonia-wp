@@ -105,7 +105,7 @@ add_action( 'wp_head', function () {
 // Хлебные крошки страницы темы: Главная — Блог — Тема
 add_filter( 'rank_math/frontend/breadcrumb/items', function ( $crumbs ) {
 	if ( ! lai_blog_topic() || ! lai_blog_variant() || count( $crumbs ) < 2 ) return $crumbs;
-	$blog = array( single_cat_title( '', false ) ?: get_cat_name( lai_blog_cat() ), get_category_link( lai_blog_cat() ) );
+	$blog = array( get_cat_name( lai_blog_cat() ), get_category_link( lai_blog_cat() ) );
 	array_splice( $crumbs, count( $crumbs ) - 1, 0, array( $blog ) );
 	return $crumbs;
 } );

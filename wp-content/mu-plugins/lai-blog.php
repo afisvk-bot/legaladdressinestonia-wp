@@ -336,7 +336,7 @@ function lai_card_css(): string {
 .lc .lc-ava{width:24px!important;height:24px!important;border-radius:50%;object-fit:cover;margin:0 8px 0 0!important}
 .lc--v3 .lc-title{font-size:17px!important;line-height:24px!important}
 .lc--v3 .lc-foot{border-top:0;padding-top:4px}
-.lc-who--s{gap:10px}
+.lc .lc-who{display:inline-flex!important;align-items:center}.lc .lc-who--s{gap:10px}.lc .lc-wt{display:flex!important;flex-direction:column}
 .lc .lc-ava--l{width:36px!important;height:36px!important;margin:0!important;flex:0 0 36px}
 .lc-wt{display:flex;flex-direction:column;line-height:18px}
 .lc-wt small{font-size:11px;line-height:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}

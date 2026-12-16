@@ -133,7 +133,8 @@ function lai_blog_card( WP_Post $p, string $mod = '' ): string {
 	$pub = (int) get_post_time( 'U', true, $p );
 	$mod_t = max( $pub, (int) get_post_modified_time( 'U', true, $p ) );
 	$ex  = trim( (string) $p->post_excerpt );
-	if ( '' === $ex ) $ex = wp_trim_words( wp_strip_all_tags( strip_shortcodes( $p->post_content ) ), 'zh' === $l ? 60 : 26 );
+	if ( '' === $ex ) $ex = trim( (string) get_post_meta( $p->ID, 'rank_math_description', true ) );
+	if ( '' === $ex ) $ex = wp_trim_words( wp_strip_all_tags( strip_shortcodes( preg_replace( '#<blockquote.*?</blockquote>#si', '', $p->post_content ) ) ), 'zh' === $l ? 60 : 26 );
 	$img = get_the_post_thumbnail( $p, 'medium_large', array( 'alt' => get_the_title( $p ), 'loading' => 'lazy', 'decoding' => 'async', 'class' => 'lb-img' ) );
 	$tags = '';
 	foreach ( lai_blog_post_topics( $p->ID ) as $k ) $tags .= '<a class="lb-tag" href="' . esc_url( lai_blog_url( $k ) ) . '">' . esc_html( $d['topics'][ $k ][ $l ] ?? '' ) . '</a>';

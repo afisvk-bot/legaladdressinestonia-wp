@@ -131,7 +131,7 @@ function lai_blog_tabs( string $cls ): string {
 	$cur = lai_blog_topic();
 	$cnt = $trm = array();
 	foreach ( lai_blog_posts() as $p ) foreach ( lai_blog_terms( $p->ID ) as $t ) { $cnt[ $t->term_id ] = ( $cnt[ $t->term_id ] ?? 0 ) + 1; $trm[ $t->term_id ] = $t; }
-	uasort( $trm, function ( $a, $b ) { $o = (array) ( lai_blog_data()['primary'] ?? array() ); $ia = array_search( (string) get_term_meta( $a->term_id, 'lai_topic', true ), $o, true ); $ib = array_search( (string) get_term_meta( $b->term_id, 'lai_topic', true ), $o, true ); return array( false === $ia ? 99 : $ia, $a->name ) <=> array( false === $ib ? 99 : $ib, $b->name ); } );
+	uasort( $trm, function ( $a, $b ) { $o = array_keys( (array) lai_blog_data()['topics'] ); $ia = array_search( (string) get_term_meta( $a->term_id, 'lai_topic', true ), $o, true ); $ib = array_search( (string) get_term_meta( $b->term_id, 'lai_topic', true ), $o, true ); return array( false === $ia ? 99 : $ia, $a->name ) <=> array( false === $ib ? 99 : $ib, $b->name ); } );
 	$h  = '<nav class="' . $cls . '" aria-label="' . esc_attr( $d['ui'][ $l ]['topics'] ) . '"><ul>';
 	$h .= '<li><a href="' . esc_url( lai_blog_url( 0 ) ) . '"' . ( $cur ? '' : ' aria-current="page"' ) . '>' . lai_topic_icon( 'all' ) . '<b>' . esc_html( $d['ui'][ $l ]['all'] ) . '</b> <span>' . count( lai_blog_posts() ) . '</span></a></li>';
 	foreach ( $trm as $k => $t ) {

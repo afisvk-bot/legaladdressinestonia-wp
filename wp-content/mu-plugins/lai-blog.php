@@ -164,7 +164,7 @@ function lai_blog_css(): string {
 .lb nav li{flex:0 0 auto;margin:0}
 .lb nav a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none!important;transition:.15s}
 .lb nav a span{font-size:12px;line-height:16px;font-weight:600;border-radius:10px;padding:1px 7px;background:rgba(16,25,45,.07);color:var(--mut)}
-@media(min-width:992px){.lb-pills ul,.lb-under ul{flex-wrap:wrap}}
+@media(min-width:992px){.lb-pills ul{flex-wrap:wrap}}
 /* V1: пилюли */
 .lb-pills{margin:24px 0 28px}
 .lb-pills a{height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--ln);background:#fff;color:var(--ink)!important;font-size:15px;font-weight:500}
@@ -173,7 +173,7 @@ function lai_blog_css(): string {
 .lb-pills a[aria-current] span{background:rgba(255,255,255,.18);color:#fff}
 /* V2: подчёркнутые вкладки */
 .lb-under{margin:24px 0 28px;border-bottom:1px solid var(--ln)}
-.lb-under ul{gap:28px}
+.lb-under ul{gap:24px}
 .lb-under a{padding:12px 0 14px;color:var(--mut)!important;font-size:15px;font-weight:500;border-bottom:3px solid transparent;margin-bottom:-1px}
 .lb-under a:hover{color:var(--ink)!important}
 .lb-under a[aria-current]{color:var(--ink)!important;border-bottom-color:var(--g)}
@@ -220,15 +220,15 @@ function lai_blog_css(): string {
 .lb-when{color:var(--mut)}
 /* V2: главная статья */
 .lb-card--hero{display:grid;grid-template-columns:1.25fr 1fr;margin-bottom:28px}
-.lb-card--hero .lb-media{aspect-ratio:auto;min-height:100%}
+.lb-card--hero{min-height:400px}.lb-card--hero .lb-media,.lb-card--row .lb-media{aspect-ratio:auto;position:relative}.lb-card--hero .lb-img,.lb-card--row .lb-img{position:absolute;inset:0}
 .lb-card--hero .lb-body{padding:32px 36px}
 .lb-card--hero .lb-title{font-size:28px;line-height:36px}
 .lb-card--hero .lb-ex{-webkit-line-clamp:5;font-size:16px;line-height:26px}
-@media(max-width:991px){.lb-card--hero{grid-template-columns:1fr}.lb-card--hero .lb-media{aspect-ratio:16/9}.lb-card--hero .lb-body{padding:20px}.lb-card--hero .lb-title{font-size:22px;line-height:30px}}
+@media(max-width:991px){.lb-card--hero{grid-template-columns:1fr;min-height:0}.lb-card--hero .lb-media{aspect-ratio:16/9}.lb-card--hero .lb-body{padding:20px}.lb-card--hero .lb-title{font-size:22px;line-height:30px}}
 /* V3: список */
 .lb-list{display:flex;flex-direction:column;gap:20px}
 .lb-card--row{display:grid;grid-template-columns:280px 1fr}
-.lb-card--row .lb-media{aspect-ratio:auto;height:100%}
+.lb-card--row{min-height:200px}
 @media(max-width:700px){.lb-card--row{grid-template-columns:1fr}.lb-card--row .lb-media{aspect-ratio:16/9}}
 .lb-empty{padding:40px;text-align:center;color:var(--mut);background:var(--bg);border-radius:18px}
 CSS;

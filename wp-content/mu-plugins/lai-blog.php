@@ -283,7 +283,7 @@ function lai_card_html( WP_Post $p, string $hx = 'h3' ): string {
 	// автор с подписью: маленькая серая «Автор» над именем
 	$whoS = '<a class="lc-who lc-who--s" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava2 . '<span class="lc-wt"><small>' . esc_html( $by ) . '</small><span>' . esc_html( $au['name'] ) . '</span></span></a>';
 	// автор в строку: «Автор: Имя»
-	$whoI = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<small class="lc-by">' . esc_html( $by ) . ':</small><span>' . esc_html( $au['name'] ) . '</span></a>';
+	$whoI = '<a class="lc-who" href="' . esc_url( $au['url'] ) . '" rel="author">' . $ava . '<small class="lc-by">' . esc_html( $by . ( array( 'ru' => ':', 'uk' => ':', 'tr' => ':', 'zh' => '：' )[ lai_blog_lang() ] ?? '' ) ) . '</small><span>' . esc_html( $au['name'] ) . '</span></a>';
 	$more = '<span class="lc-more" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>';
 	$ttl  = '<' . $hx . ' class="lc-title"><a href="' . esc_url( $url ) . '">' . esc_html( get_the_title( $p ) ) . '</a></' . $hx . '>';
 	$exh  = '<p class="lc-ex">' . esc_html( $ex ) . '</p>';

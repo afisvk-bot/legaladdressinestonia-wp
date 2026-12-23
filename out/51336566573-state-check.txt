@@ -1,0 +1,80 @@
+== mu-plugins
+lai-0-config.php 1096 9f6c85c85b1e5e925572718f76ea2e88
+lai-article-schema.php 9846 b4558f27d3b363f790846125abbd63f9
+lai-auto-menu.php 23223 97e5867c2786362a9a889e60adfec70c
+lai-blog.php 43349 73682571663acb1f7721fc60d4b176b2
+lai-book-call.php 35145 fc530e351effd185211be5c8596cf161
+lai-disclaimer.php 10762 8458b44235bf2c11b616ffc202f0eca7
+lai-expert.php 3573 4de9ff6ddb0db28c029f4c50dd73aaa0
+lai-footer.php 3586 8486f23060b9982468cf9c0f40257e48
+lai-i18n-helpers.php 10121 886033c2f90ad7b3ac92e701e242300f
+lai-interlinking.php 18226 cbe7c01d193e2cab0d82049db8d8b0db
+lai-lead-source.php 10666 77535c4960d7495df70dd3ed94a03464
+lai-lead-tracking.php 5518 84b135f71747cffa1ab8d3c5c41e6d9d
+lai-links.php 4460 0635a295f2375432cced07c19f74a3e7
+lai-menu-sync.php 27579 5bc1ff5600eba9239f8e7b6275136db1
+lai-meta.php 10811 bdac836178508b9444c58bbb6195b8da
+lai-migrate-20261106.php 7584 ec235d2ae5d242a563fc9db38840a763
+lai-migrate-20261106b.php 5090 1d7d91a53fa6d3b40901cf435dee4c10
+lai-migrate-20261106c.php 7289 f94d2b6b02dcf6cee247b79b6ab5bbd5
+lai-migrate-20261110.php 4797 676e5922d231181af94f9d41b88fde26
+lai-migrate-20261110b.php 8251 ecf10841104ec0377b3fdf91e30cb8cb
+lai-migrate-20261117.php 13079 65abbe66b528e15019ba7e1d488acdbd
+lai-migrate-20261124.php 4228 d067a82ddaab9198ef7712f1a4b8fe1f
+lai-migrate-20261125.php 11529 7661433f3f01a4831fa22f3164cd6b69
+lai-migrate-20261126.php 8312 9441be9df45fb0b4858b22fed5e97cb3
+lai-migrate-20261127.php 12347 af5cc8d00e5d0b8f8a2c2c44a43dbb19
+lai-migrate-20261128.php 18215 8c336b5425c8ae890b5256425f978312
+lai-migrate-20261208.php 25171 7259489ef7811ddf71103e436e50db6d
+lai-migrate-20261216.php 14918 3e2ec03b68114ba1fe735bb3d9f7133e
+lai-redirects.php 3438 f5e09ad603e268e0bdc5fba0687df81a
+lai-service-routes.php 2148 aabd5f6375151696e7e2d92136bdcdaf
+lai-table-format.php 8345 2fd41f0e391d0d64a71f122020e462fa
+lai-thumb-alt.php 1381 d0162c8505a667891648d34f6b65c534
+lai-toc.php 39767 f2ae07ed602e9ec3e4a9ab7da9eb8b1b
+lai-typo.php 6429 4f15bdb383267088c75a98e0c829f383
+rank-math-author-seo-per-language.php 4700 4c0f0ee1afd21e8ddfe3072e79f5e552
+staging-guard.php 5049 7e7190dc4eab2cbbd8cab4053dce81a4
+lai-data/blog-template.php 3114 e872de713e26ef7e4a9589fb99474d85
+lai-data/blog-topics.json 9214 ddc3b96b725de2dc3447a24197786650
+lai-data/crypto-company-estonia-2026.webp 78572 7d0ea95fe96a43524949d69925dc2089
+lai-data/index.php 28 67442c5615eba73d105c0715c6620850
+lai-data/lai-link-matrix.json 36808 33385cea2c6be1f0b34f8a268137db73
+lai-data/lai-menu-strings.json 13117 47e167a2f401e639960fa2420a917d78
+lai-data/meta-20261106.json 335073 871e86c95ba3683fc4df2f9dd7f0baf0
+lai-data/migrate-20261110.json 24179 7f8efa3aac3e8c34be29e0c741ddca40
+lai-data/migrate-20261110b-blog.json 573114 4cabca1866904cbe1772aeb33d7a855b
+lai-data/migrate-20261117.json 165356 6078e795064f82b141e01074a51462a3
+lai-data/migrate-20261125.json 177632 39714c45e3570d20eaf872a3d02aa79c
+lai-data/migrate-20261126.json 146741 8e9c36e7d055e26cad84fc3b94f298e8
+lai-data/migrate-20261127.json 468363 29926aebe165651b33f37cf930038fe1
+lai-data/migrate-20261128.json 848962 f5bbf5f82559df3847f2e0ad4c27242f
+lai-data/migrate-20261208.json 1004517 0daf4df10e5944f99c5c6cdcf598d836
+lai-data/migrate-20261216.json 243146 82ebebd771757595473902141be519f0
+lai-data/uk-3624.json 30947 31546938a8b0b836f6567f35089d4b96
+== options
+lai_mig_20261216: 2026-12-16 13:05:40
+lai_blog_tags_v1: 2026-12-16 16:23:02
+== cyprus
+ru #5133 publish
+  ru #5133 publish https://staging.dragonslots-gr.gr/blog-ru/estoniya-ili-kipr-gde-otkryt-kompaniyu/
+  en #5139 publish https://staging.dragonslots-gr.gr/blog/estonia-or-cyprus-company-eu-2027/
+  uk #5140 publish https://staging.dragonslots-gr.gr/blog-uk/estoniya-chy-kipr-de-vidkryty-kompaniyu/
+  de #5141 publish https://staging.dragonslots-gr.gr/blog-de/estland-oder-zypern-firmengruendung-eu-2027/
+  es #5142 publish https://staging.dragonslots-gr.gr/blog-es/estonia-o-chipre-empresa-ue-2027/
+  fr #5143 publish https://staging.dragonslots-gr.gr/blogue-fr/estonie-ou-chypre-creer-societe-ue-2027/
+  pt #5144 publish https://staging.dragonslots-gr.gr/blogue-pt/estonia-ou-chipre-empresa-ue-2027/
+  tr #5145 publish https://staging.dragonslots-gr.gr/blog-tr/estonya-mi-kibris-mi-sirket-kurulusu-2027/
+  zh #5146 publish https://staging.dragonslots-gr.gr/blog-cn/aishaniya-haishi-saipulusi-kaishe-gongsi-2027/
+== tags
+count 73
+accounting(en,8,accounting) actualites(fr,2,news) bancos(es,1,banking) bancos-e-pagamentos(pt,1,banking) banka-ve-odemeler(tr,1,banking) banken(de,1,banking) banking(en,2,banking) banques(fr,1,banking) buchhaltung(de,5,accounting) company-formation(en,8,company) comparacoes(pt,2,compare) comparatifs(fr,2,compare) comparativas(es,2,compare) comparisons(en,5,compare) comptabilite(fr,5,accounting) contabilidad(es,5,accounting) contabilidade(pt,5,accounting) e-residency-visas(fr,1,residency) e-residency-vnzh(ru,5,residency) e-residency-vistos(pt,1,residency) e-residency(en,5,residency) e-residency-vize(tr,1,residency) e-residency-vnp(uk,3,residency) e-residency-visa(de,1,residency) e-residency-visados(es,1,residency) abertura-de-empresa(pt,5,company) creacion-de-empresa(es,5,company) firmengruendung(de,5,company) fiscalite(fr,3,tax) haberler(tr,2,news) impostos(pt,3,tax) impuestos(es,3,tax) karsilastirmalar(tr,2,compare) licencas-compliance(pt,5,compliance) licences-conformite(fr,5,compliance) compliance(en,5,compliance) licencias-cumplimiento(es,5,compliance) lisanslar-uyum(tr,5,compliance) lizenzen-compliance(de,5,compliance) muhasebe(tr,5,accounting) news(en,2,news) nachrichten(de,2,news) noticias(es,2,news) noticias-pt(pt,2,news) sirket-kurulusu(tr,5,company) creation-de-societe(fr,5,company) steuern(de,4,tax) tax(en,9,tax) test(en,0,) vergiler(tr,3,tax) vergleiche(de,2,compare) banky-i-platezhi(uk,1,banking) banki-i-platezhi(ru,2,banking) buhgalteriya(ru,8,accounting) bukhhalteriya(uk,5,accounting) otkrytie-kompanii(ru,8,company) vidkryttya-kompaniyi(uk,6,company) licenzii-i-komplaens(ru,5,compliance) litsenziyi-i-komplayens(uk,5,compliance) nalogi(ru,9,tax) novyny(uk,1,news) novosti(ru,2,news) podatky(uk,7,tax) porivnyannya(uk,4,compare) sravneniya(ru,5,compare) kuaiji(zh,5,accounting) gongsi-zhuce(zh,5,company) duibi(zh,2,compare) xinwen(zh,2,news) paizhao-hegui(zh,5,compliance) dianzi-jumin(zh,1,residency) shuiwu(zh,3,tax) yinhang(zh,1,banking) 
+== guides cats: no
+posts blog-ru: 29 blog: 28
+latest posts:
+  #5185 ru publish 2026-12-23 10:48:59 estoniya-ili-latviya-gde-otkryt-kompaniyu-v-es-v-2027-godu
+  #5133 ru publish 2026-12-16 12:00:49 estoniya-ili-kipr-gde-otkryt-kompaniyu
+  #5142 es publish 2026-12-16 12:00:49 estonia-o-chipre-empresa-ue-2027
+  #5141 de publish 2026-12-16 12:00:49 estland-oder-zypern-firmengruendung-eu-2027
+  #5143 fr publish 2026-12-16 12:00:49 estonie-ou-chypre-creer-societe-ue-2027
+  #5139 en publish 2026-12-16 12:00:49 estonia-or-cyprus-company-eu-2027

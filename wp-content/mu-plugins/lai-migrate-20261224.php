@@ -22,10 +22,10 @@ add_action( 'admin_post_lai_mig_20261224', function () {
 	check_admin_referer( 'lai_mig_20261224' );
 	if ( function_exists( 'set_time_limit' ) ) @set_time_limit( 300 );
 	ignore_user_abort( true );
-	// Работа идёт порциями по ~40 секунд: страница сама продолжает, пока всё не готово (таймаут сервера не страшен).
+	// Работа идёт порциями (~20–60 секунд): страница сама продолжает, пока всё не готово (таймаут сервера не страшен).
 	$st = get_option( 'lai_mig_20261224_state' );
 	if ( ! is_array( $st ) || empty( $_GET['cont'] ) || ( $st['v'] ?? '' ) !== lai_mig_20261224_ver() ) $st = lai_mig_20261224_state();
-	lai_mig_20261224_step( $st, microtime( true ) + 40 );
+	lai_mig_20261224_step( $st, microtime( true ) + 20 );
 	if ( 'done' !== $st['phase'] ) {
 		update_option( 'lai_mig_20261224_state', $st, false );
 		$next = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261224&cont=1' ), 'lai_mig_20261224' );

@@ -1,0 +1,57 @@
+Success: Успешная очистка всех кэшей.
+chunk 1: 60s, i=9/64 fi=0/2 done=9/120
+chunk 2: 69s, i=11/64 fi=0/4 done=11/120
+chunk 3: 44s, i=13/64 fi=0/6 done=13/120
+chunk 4: 45s, i=15/64 fi=0/8 done=15/120
+chunk 5: 61s, i=18/64 fi=0/11 done=18/120
+chunk 6: 44s, i=20/64 fi=0/13 done=20/120
+chunk 7: 55s, i=22/64 fi=0/15 done=22/120
+chunk 8: 42s, i=23/64 fi=0/16 done=23/120
+chunk 9: 82s, i=26/64 fi=0/19 done=26/120
+chunk 10: 61s, i=28/64 fi=0/21 done=28/120
+chunk 11: 63s, i=30/64 fi=0/23 done=30/120
+chunk 12: 43s, i=31/64 fi=0/24 done=31/120
+chunk 13: 54s, i=33/64 fi=0/26 done=33/120
+chunk 14: 67s, i=36/64 fi=0/29 done=36/120
+chunk 15: 59s, i=39/64 fi=0/32 done=39/120
+chunk 16: 53s, i=42/64 fi=0/35 done=42/120
+chunk 17: 42s, i=44/64 fi=0/37 done=44/120
+chunk 18: 62s, i=46/64 fi=0/39 done=46/120
+chunk 19: 54s, i=48/64 fi=0/41 done=48/120
+chunk 20: 47s, i=50/64 fi=0/43 done=50/120
+chunk 21: 45s, i=52/64 fi=0/45 done=52/120
+chunk 22: 59s, i=55/64 fi=0/48 done=55/120
+chunk 23: 64s, i=57/64 fi=0/50 done=57/120
+chunk 24: 56s, i=59/64 fi=0/52 done=59/120
+chunk 25: 44s, i=61/64 fi=0/54 done=61/120
+chunk 26: 41s, i=63/64 fi=1/56 done=64/120
+chunk 27: 41s, i=63/64 fi=14/56 done=77/120
+chunk 28: 42s, i=63/64 fi=24/56 done=87/120
+chunk 29: 42s, i=63/64 fi=38/56 done=101/120
+chunk 30: 40s, i=63/64 fi=48/56 done=111/120
+chunk 31: 40s, i=64/64 fi=56/56 done=120/120
+total 1620s, 31 chunks
+menu: «Pharmaceutical Licence» already in EN menu (#5269)
+menu: «Transport Licence» already in EN menu (#5270)
+menu: «Telecom Licence» already in EN menu (#5271)
+menu: «Education Licence» already in EN menu (#5272)
+menu: «Excise Goods Licence» already in EN menu (#5273)
+menu: «Company Acquisition» already in EN menu (#5332)
+menu: «M&A Taxes» already in EN menu (#5333)
+menu: reordered (67 items)
+menu sync zh/primary-menu: +0 ~0 -0
+menu sync de/primary-menu: +0 ~0 -0
+menu sync es/primary-menu: +0 ~0 -0
+menu sync fr/primary-menu: +0 ~0 -0
+menu sync ru/primary-menu: +0 ~0 -0
+menu sync pt/primary-menu: +0 ~0 -0
+menu sync tr/primary-menu: +0 ~0 -0
+menu sync uk/primary-menu: +0 ~0 -0
+menu sync zh/mobile_menu: +0 ~0 -0
+menu sync de/mobile_menu: +0 ~0 -0
+menu sync es/mobile_menu: +0 ~0 -0
+menu sync fr/mobile_menu: +0 ~0 -0
+menu sync ru/mobile_menu: +0 ~0 -0
+menu sync pt/mobile_menu: +0 ~0 -0
+menu sync tr/mobile_menu: +0 ~0 -0
+menu sync uk/mobile_menu: +0 ~0 -0

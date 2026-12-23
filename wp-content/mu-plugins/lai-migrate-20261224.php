@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name: LAI — Migration 2026-12-24 (5 новых лицензий: фармацевтическая, транспортная, телекоммуникационная, образовательная, на акцизные товары)
- * Description: Одноразово по кнопке: правки русских страниц 5 новых лицензий (лишние span/style, ссылки на соседние лицензии, опечатки в списках, пробелы в SEO-заголовках), WebP-обложки с английским alt, переводы на en, uk, de, es, fr, pt, tr, zh и пункты в меню «Лицензии» на всех языках (русские пункты, добавленные вручную, не дублируются). Повторный запуск безопасен. После применения файл и lai-data/migrate-20261224.json можно удалить.
+ * Plugin Name: LAI — Migration 2026-12-24 (5 новых лицензий + «Покупка компании в Эстонии» и «Налоги M&A в Эстонии»)
+ * Description: Одноразово по кнопке: правки русских страниц 5 новых лицензий и 2 услуг M&A (лишние span/style, ссылки на соседние лицензии, опечатки в списках, пробелы в SEO-заголовках), WebP-обложки с английским alt, переводы на en, uk, de, es, fr, pt, tr, zh и пункты меню на всех языках: лицензии в «Лицензии», «Покупка компании» в «Изменения в компании», «Налоги при M&A» в «Бухучет и налоги» (русские пункты, добавленные вручную, не дублируются). Повторный запуск безопасен. После применения файл и lai-data/migrate-20261224.json можно удалить.
  * Version:     1.0.0
  */
 defined( 'ABSPATH' ) || exit;
@@ -9,22 +9,27 @@ defined( 'ABSPATH' ) || exit;
 add_action( 'admin_notices', function () {
 	if ( ! current_user_can( 'manage_options' ) || ! function_exists( 'pll_get_post' ) ) return;
 	$st = get_option( 'lai_mig_20261224' );
-	if ( is_array( $st ) ) {
+	if ( is_array( $st ) && ( $st['v'] ?? '' ) === lai_mig_20261224_ver() ) {
 		if ( isset( $_GET['lai_mig_k'] ) ) echo '<div class="notice notice-success"><p><b>LAI migration 2026-12-24 — выполнено.</b></p><pre style="white-space:pre-wrap;font-size:12px;max-height:420px;overflow:auto">' . esc_html( implode( "\n", $st['log'] ) ) . '</pre><p>Файлы <code>mu-plugins/lai-migrate-20261224.php</code> и <code>mu-plugins/lai-data/migrate-20261224.json</code> можно удалить.</p></div>';
 		return;
 	}
 	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261224' ), 'lai_mig_20261224' );
-	echo '<div class="notice notice-warning"><p><b>LAI: готова миграция 2026-12-24.</b> 5 новых лицензий: правки русских страниц, WebP-обложки, переводы на 8 языков и пункты меню «Лицензии» на всех языках. Перед запуском сделайте бэкап базы.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Применить миграцию 2026-12-24</a></p></div>';
+	echo '<div class="notice notice-warning"><p><b>LAI: готова миграция 2026-12-24.</b> 5 новых лицензий, «Покупка компании в Эстонии» и «Налоги M&amp;A в Эстонии»: правки русских страниц, WebP-обложки, переводы на 8 языков и пункты меню на всех языках. Перед запуском сделайте бэкап базы.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Применить миграцию 2026-12-24</a></p></div>';
 } );
 
 add_action( 'admin_post_lai_mig_20261224', function () {
 	if ( ! current_user_can( 'manage_options' ) ) wp_die( 'forbidden' );
 	check_admin_referer( 'lai_mig_20261224' );
 	if ( function_exists( 'set_time_limit' ) ) @set_time_limit( 900 );
-	update_option( 'lai_mig_20261224', array( 'log' => lai_mig_20261224_run(), 'time' => current_time( 'mysql' ) ), false );
+	update_option( 'lai_mig_20261224', array( 'log' => lai_mig_20261224_run(), 'time' => current_time( 'mysql' ), 'v' => lai_mig_20261224_ver() ), false );
 	wp_safe_redirect( admin_url( 'index.php?lai_mig_k=1' ) );
 	exit;
 } );
+
+/** Версия данных: если архив обновили после запуска, кнопка появляется снова. */
+function lai_mig_20261224_ver(): string {
+	return (string) @md5_file( __DIR__ . '/lai-data/migrate-20261224.json' );
+}
 
 /** Опубликованная страница ID (любого языка) на нужном языке; 0 — нет. */
 function lai_mig_20261224_tr( int $id, string $lang ): int {

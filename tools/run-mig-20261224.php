@@ -3,11 +3,11 @@ $admins = get_users( array( 'role' => 'administrator', 'number' => 1, 'fields' =
 wp_set_current_user( (int) $admins[0] );
 if ( empty( $args ) || 'check' !== ( $args[0] ?? '' ) ) {
 	$log = lai_mig_20261224_run();
-	update_option( 'lai_mig_20261224', array( 'log' => $log, 'time' => current_time( 'mysql' ) ), false );
+	update_option( 'lai_mig_20261224', array( 'log' => $log, 'time' => current_time( 'mysql' ), 'v' => lai_mig_20261224_ver() ), false );
 	echo implode( "\n", $log ), "\n";
 }
 echo "== check\n";
-foreach ( array( 5169, 5170, 5132, 5167, 5168 ) as $src ) {
+foreach ( array( 5169, 5170, 5132, 5167, 5168, 5171, 5172 ) as $src ) {
 	foreach ( pll_get_post_translations( $src ) as $l => $pid ) {
 		$bad = array(); $n = 0;
 		foreach ( get_post_meta( $pid ) as $k => $v ) {
@@ -28,7 +28,7 @@ foreach ( array( 5169, 5170, 5132, 5167, 5168 ) as $src ) {
 		foreach ( array_unique( $bad ) as $b ) echo "   BAD $b\n";
 	}
 }
-echo "== menus (Licenses branch)\n";
+echo "== menus\n";
 foreach ( pll_languages_list( array( 'fields' => 'slug' ) ) as $l ) {
 	$loc = get_nav_menu_locations();
 	$mid = function_exists( 'lai_sync_lang_menu_id' ) ? lai_sync_lang_menu_id( 'primary-menu', $l ) : 0;
@@ -38,7 +38,7 @@ foreach ( pll_languages_list( array( 'fields' => 'slug' ) ) as $l ) {
 	$par = array(); foreach ( $items as $i ) $par[ $i->ID ] = $i;
 	$out = array();
 	foreach ( $items as $i ) {
-		if ( in_array( (int) $i->object_id, array_map( 'intval', array_values( array_filter( array_map( function ( $s ) use ( $l ) { return pll_get_post( $s, $l ); }, array( 4984, 5169, 5170, 5132, 5167, 5168 ) ) ) ) ), true ) ) {
+		if ( in_array( (int) $i->object_id, array_map( 'intval', array_values( array_filter( array_map( function ( $s ) use ( $l ) { return pll_get_post( $s, $l ); }, array( 4984, 5169, 5170, 5132, 5167, 5168, 4845, 5171, 2345, 5172 ) ) ) ) ), true ) ) {
 			$p = $par[ (int) $i->menu_item_parent ] ?? null;
 			$out[] = $i->menu_order . ':' . $i->title . ' <' . ( $p ? $p->title : 'TOP' ) . '>';
 		}

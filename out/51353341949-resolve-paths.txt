@@ -1,0 +1,64 @@
+/blog-ru/nalogi-dlya-kompaniy-v-estonii/ 1037 post ru tr=ru,uk,en
+/buhgalterskoe-obsluzhivanie-v-estonii/ 2343 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+/godovoj-otchet-v-estonii/ 1372 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+/kontaktnoe-litso-v-estonii/ 2154 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+/oss-i-ioss-v-estonii/ 2346 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+/registratsiya-kompanii-v-estonii/ 2149 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+/registratsiya-vat-nomera-v-estonii/ 2156 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+/smena-chlena-pravleniya-estonskoj-kompanii/ 4844 service ru tr=ru,en,uk,de,es,fr,pt,tr,zh
+/uvelichenie-kapitala-estonskoj-ou/ 4846 service ru tr=ru,en,uk,de,es,fr,pt,tr,zh
+/yuridicheskij-adres-v-estonii/ 1271 service ru tr=ru,uk,en,zh,de,es,fr,pt,tr
+menu #171 Footer 2 CN 5
+menu #167 Footer 2 DE 5
+menu #141 Footer 2 EN 5
+menu #170 Footer 2 ES 5
+menu #172 Footer 2 FR 5
+menu #168 Footer 2 PT 5
+menu #144 Footer 2 RU 5
+menu #169 Footer 2 TR 5
+menu #145 Footer 2 UK 5
+menu #96 Footer CN 5
+menu #92 Footer DE 5
+menu #4 Footer EN 5
+menu #95 Footer ES 5
+menu #93 Footer FR 5
+menu #97 Footer PT 5
+menu #94 Footer RU 5
+menu #98 Footer TR 5
+menu #140 Footer UK 5
+menu #85 Lan menu CN 1
+menu #81 Lan menu DE 1
+menu #80 Lan menu EN 1
+menu #84 Lan menu ES 1
+menu #82 Lan menu FR 1
+menu #86 Lan menu PT 1
+menu #83 Lan menu RU 1
+menu #87 Lan menu TR 1
+menu #139 Lan menu UK 1
+menu #5 Menu Social 6
+menu #103 Menu Social CN 6
+menu #99 Menu Social DE 6
+menu #102 Menu Social ES 6
+menu #100 Menu Social FR 6
+menu #104 Menu Social PT 5
+menu #101 Menu Social RU 6
+menu #105 Menu Social TR 6
+menu #146 Menu Social UK 6
+menu #177 Mobile Menu CN 60
+menu #173 Mobile Menu DE 35
+menu #157 Mobile Menu EN 35
+menu #176 Mobile Menu ES 35
+menu #178 Mobile Menu FR 35
+menu #174 Mobile Menu PT 35
+menu #158 Mobile Menu RU 35
+menu #175 Mobile Menu TR 35
+menu #159 Mobile Menu UK 35
+menu #165 Primary CN 60
+menu #161 Primary DE 60
+menu #154 Primary EN 60
+menu #163 Primary ES 60
+menu #166 Primary FR 60
+menu #162 Primary PT 60
+menu #155 Primary RU 65
+menu #164 Primary TR 60
+menu #156 Primary UK 60

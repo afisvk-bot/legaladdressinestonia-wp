@@ -1,0 +1,51 @@
+Success: Успешная очистка всех кэшей.
+== options
+lai_mig_20261216: 2026-12-16 13:05:40
+lai_blog_tags_v1: 2026-12-16 16:23:02
+lai_mig_20261223: 2026-12-23 13:21:39
+== latvia
+  ru #5185 publish thumb=5205 tags=Компания,Сравнения
+  en #5207 publish thumb=5205 tags=Company,Comparisons
+  uk #5208 publish thumb=5205 tags=Компанія,Порівняння
+  de #5209 publish thumb=5205 tags=Firma,Vergleiche
+  es #5210 publish thumb=5205 tags=Comparativas,Empresa
+  fr #5211 publish thumb=5205 tags=Comparatifs,Société
+  pt #5212 publish thumb=5205 tags=Comparações,Empresa
+  tr #5213 publish thumb=5205 tags=Karşılaştırmalar,Şirket
+  zh #5214 publish thumb=5205 tags=公司,对比
+== latest content (14 days)
+  #5064 service zh publish 2026-12-23 12:39:16 /aishaniya-bocai-paizhao/ tr=zh,ru,en,uk,de,es,fr,pt,tr len=0 thumb=5016 tpl=single-service.php
+  #5063 service tr publish 2026-12-23 12:38:55 /estonya-kumar-lisansi/ tr=tr,ru,en,uk,de,es,fr,pt,zh len=0 thumb=5016 tpl=single-service.php
+  #5062 service pt publish 2026-12-23 12:38:46 /licenca-de-jogo-estonia/ tr=pt,ru,en,uk,de,es,fr,tr,zh len=0 thumb=5016 tpl=single-service.php
+  #5061 service fr publish 2026-12-23 12:38:35 /licence-de-jeux-estonie/ tr=fr,ru,en,uk,de,es,pt,tr,zh len=0 thumb=5016 tpl=single-service.php
+  #5207 post en publish 2026-12-23 10:48:59 /estonia-or-latvia-company-eu-2027/ tr=en,ru,uk,de,es,fr,pt,tr,zh len=23446 thumb=5205 tpl=
+  #5208 post uk publish 2026-12-23 10:48:59 /estoniya-chy-latviya-de-vidkryty-kompaniyu/ tr=uk,ru,en,de,es,fr,pt,tr,zh len=37749 thumb=5205 tpl=
+  #5209 post de publish 2026-12-23 10:48:59 /estland-oder-lettland-firmengruendung-eu-2027/ tr=de,ru,en,uk,es,fr,pt,tr,zh len=25858 thumb=5205 tpl=
+  #5210 post es publish 2026-12-23 10:48:59 /estonia-o-letonia-empresa-ue-2027/ tr=es,ru,en,uk,de,fr,pt,tr,zh len=25828 thumb=5205 tpl=
+  #5211 post fr publish 2026-12-23 10:48:59 /estonie-ou-lettonie-creer-societe-ue-2027/ tr=fr,ru,en,uk,de,es,pt,tr,zh len=27528 thumb=5205 tpl=
+  #5212 post pt publish 2026-12-23 10:48:59 /estonia-ou-letonia-empresa-ue-2027/ tr=pt,ru,en,uk,de,es,fr,tr,zh len=25887 thumb=5205 tpl=
+  #5213 post tr publish 2026-12-23 10:48:59 /estonya-mi-letonya-mi-sirket-kurulusu-2027/ tr=tr,ru,en,uk,de,es,fr,pt,zh len=24381 thumb=5205 tpl=
+  #5214 post zh publish 2026-12-23 10:48:59 /aishaniya-haishi-latuoweiya-kaishe-gongsi-2027/ tr=zh,ru,en,uk,de,es,fr,pt,tr len=21202 thumb=5205 tpl=
+  #5185 post ru publish 2026-12-23 10:48:59 /estoniya-ili-latviya-gde-otkryt-kompaniyu-v-es-v-2027-godu/ tr=ru,en,uk,de,es,fr,pt,tr,zh len=37940 thumb=5205 tpl=
+  #5184 service ru draft 2026-12-22 21:50:25 // tr=ru len=0 thumb=0 tpl=default
+  #5183 service ru draft 2026-12-22 21:37:16 // tr=ru len=0 thumb=0 tpl=default
+  #5171 service ru publish 2026-12-22 15:45:00 /pokupka-kompanii-v-estonii/ tr=ru len=0 thumb=5182 tpl=single-service.php
+  #5172 service ru publish 2026-12-22 15:36:37 /nalogi-ma-v-estonii/ tr=ru len=0 thumb=5180 tpl=single-service.php
+  #5169 licensing ru publish 2026-12-22 15:21:38 /farmatsevticheskaya-litsenziya-v-estonii/ tr=ru len=0 thumb=5173 tpl=single-service.php
+  #5170 licensing ru publish 2026-12-22 15:18:37 /transportnaya-litsenziya-v-estonii/ tr=ru len=0 thumb=5174 tpl=single-service.php
+  #5132 licensing ru publish 2026-12-22 15:15:11 /telekommunikatsionnaya-litsenziya-v-estonii/ tr=ru len=0 thumb=5175 tpl=single-service.php
+  #5167 licensing ru publish 2026-12-22 15:12:15 /obrazovatelnaya-litsenziya-v-estonii/ tr=ru len=0 thumb=5176 tpl=single-service.php
+  #5168 licensing ru publish 2026-12-22 15:08:36 /litsenziya-na-aktsiznye-tovary-v-estonii/ tr=ru len=0 thumb=5177 tpl=single-service.php
+  #5133 post ru publish 2026-12-16 12:00:49 /estoniya-ili-kipr-gde-otkryt-kompaniyu/ tr=ru,en,uk,de,es,fr,pt,tr,zh len=36250 thumb=5138 tpl=
+  #5139 post en publish 2026-12-16 12:00:49 /estonia-or-cyprus-company-eu-2027/ tr=en,ru,uk,de,es,fr,pt,tr,zh len=22576 thumb=5138 tpl=
+  #5140 post uk publish 2026-12-16 12:00:49 /estoniya-chy-kipr-de-vidkryty-kompaniyu/ tr=uk,ru,en,de,es,fr,pt,tr,zh len=35970 thumb=5138 tpl=
+  #5141 post de publish 2026-12-16 12:00:49 /estland-oder-zypern-firmengruendung-eu-2027/ tr=de,ru,en,uk,es,fr,pt,tr,zh len=25210 thumb=5138 tpl=
+  #5142 post es publish 2026-12-16 12:00:49 /estonia-o-chipre-empresa-ue-2027/ tr=es,ru,en,uk,de,fr,pt,tr,zh len=25206 thumb=5138 tpl=
+  #5143 post fr publish 2026-12-16 12:00:49 /estonie-ou-chypre-creer-societe-ue-2027/ tr=fr,ru,en,uk,de,es,pt,tr,zh len=26474 thumb=5138 tpl=
+  #5144 post pt publish 2026-12-16 12:00:49 /estonia-ou-chipre-empresa-ue-2027/ tr=pt,ru,en,uk,de,es,fr,tr,zh len=24905 thumb=5138 tpl=
+  #5145 post tr publish 2026-12-16 12:00:49 /estonya-mi-kibris-mi-sirket-kurulusu-2027/ tr=tr,ru,en,uk,de,es,fr,pt,zh len=23807 thumb=5138 tpl=
+  #5146 post zh publish 2026-12-16 12:00:49 /aishaniya-haishi-saipulusi-kaishe-gongsi-2027/ tr=zh,ru,en,uk,de,es,fr,pt,tr len=20767 thumb=5138 tpl=
+== missing uploads (fixing from prod)
+FAIL 436 2022/09/org-1.jpg
+FAIL 435 2022/09/org.jpg
+missing: 2

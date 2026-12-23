@@ -1,0 +1,527 @@
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+Success: Успешная очистка всех кэшей.
+== 5169: RU #5169 https://staging.dragonslots-gr.gr/licensing/farmatsevticheskaya-litsenziya-v-estonii/
+  RU #5169: span −100, links fixed 8, unlinked 0
+  RU #5169: linked «Транспортная лицензия в Эстонии»
+  RU #5169: content_blocks_9_text_right fixed
+  RU #5169: rank_math_title fixed
+  RU #5169: thumbnail → WebP #5224 pharmaceutical-licence-estonia.webp (194 KB → 88 KB)
+== 5170: RU #5170 https://staging.dragonslots-gr.gr/licensing/transportnaya-litsenziya-v-estonii/
+  RU #5170: span −111, links fixed 11, unlinked 0
+  RU #5170: rank_math_title fixed
+  RU #5170: thumbnail → WebP #5225 transport-licence-estonia.webp (206 KB → 103 KB)
+== 5132: RU #5132 https://staging.dragonslots-gr.gr/licensing/telekommunikatsionnaya-litsenziya-v-estonii/
+  RU #5132: span −145, links fixed 9, unlinked 0
+  RU #5132: linked «Транспортная лицензия в Эстонии»
+  RU #5132: content_blocks_9_text_right fixed
+  RU #5132: rank_math_title fixed
+  RU #5132: thumbnail → WebP #5226 telecommunications-licence-estonia.webp (200 KB → 97 KB)
+== 5167: RU #5167 https://staging.dragonslots-gr.gr/licensing/obrazovatelnaya-litsenziya-v-estonii/
+  RU #5167: span −93, links fixed 8, unlinked 0
+  RU #5167: linked «Фармацевтическая лицензия в Эстонии»
+  RU #5167: content_blocks_9_text_right fixed
+  RU #5167: content_blocks_6_tariff_items_1_package_items fixed
+  RU #5167: rank_math_title fixed
+  RU #5167: thumbnail → WebP #5227 education-licence-estonia.webp (159 KB → 63 KB)
+== 5168: RU #5168 https://staging.dragonslots-gr.gr/licensing/litsenziya-na-aktsiznye-tovary-v-estonii/
+  RU #5168: span −107, links fixed 8, unlinked 0
+  RU #5168: linked «Транспортная лицензия в Эстонии»
+  RU #5168: content_blocks_9_text_right fixed
+  RU #5168: content_blocks_6_tariff_items_1_package_items fixed
+  RU #5168: rank_math_title fixed
+  RU #5168: thumbnail → WebP #5228 excise-goods-licence-estonia.webp (171 KB → 73 KB)
+  5169/en: created #5229 https://staging.dragonslots-gr.gr/licensing/pharmaceutical-licence-estonia/
+  5169/uk: created #5230 https://staging.dragonslots-gr.gr/licensing/farmatsevtychna-litsenziya-v-estonii/
+  5169/de: created #5231 https://staging.dragonslots-gr.gr/licensing/pharmazeutische-lizenz-estland/
+  5169/es: created #5232 https://staging.dragonslots-gr.gr/licensing/licencia-farmaceutica-estonia/
+  5169/fr: created #5233 https://staging.dragonslots-gr.gr/licensing/licence-pharmaceutique-estonie/
+  5169/pt: created #5234 https://staging.dragonslots-gr.gr/licensing/licenca-farmaceutica-estonia/
+  5169/tr: created #5235 https://staging.dragonslots-gr.gr/licensing/estonya-ilac-lisansi/
+  5169/zh: created #5236 https://staging.dragonslots-gr.gr/licensing/aishaniya-yaopin-xukezheng/
+  5170/en: created #5237 https://staging.dragonslots-gr.gr/licensing/transport-licence-estonia/
+  5170/uk: created #5238 https://staging.dragonslots-gr.gr/licensing/transportna-litsenziya-v-estonii/
+  5170/de: created #5239 https://staging.dragonslots-gr.gr/licensing/transportlizenz-estland/
+  5170/es: created #5240 https://staging.dragonslots-gr.gr/licensing/licencia-de-transporte-estonia/
+  5170/fr: created #5241 https://staging.dragonslots-gr.gr/licensing/licence-de-transport-estonie/
+  5170/pt: created #5242 https://staging.dragonslots-gr.gr/licensing/licenca-de-transporte-estonia/
+  5170/tr: created #5243 https://staging.dragonslots-gr.gr/licensing/estonya-tasimacilik-lisansi/
+  5170/zh: created #5244 https://staging.dragonslots-gr.gr/licensing/aishaniya-yunshu-xukezheng/
+  5132/en: created #5245 https://staging.dragonslots-gr.gr/licensing/telecommunications-licence-estonia/
+  5132/uk: created #5246 https://staging.dragonslots-gr.gr/licensing/telekomunikatsiyna-litsenziya-v-estonii/
+  5132/de: created #5247 https://staging.dragonslots-gr.gr/licensing/telekommunikationslizenz-estland/
+  5132/es: created #5248 https://staging.dragonslots-gr.gr/licensing/licencia-de-telecomunicaciones-estonia/
+  5132/fr: created #5249 https://staging.dragonslots-gr.gr/licensing/licence-de-telecommunications-estonie/
+  5132/pt: created #5250 https://staging.dragonslots-gr.gr/licensing/licenca-de-telecomunicacoes-estonia/
+  5132/tr: created #5251 https://staging.dragonslots-gr.gr/licensing/estonya-telekomunikasyon-lisansi/
+  5132/zh: created #5252 https://staging.dragonslots-gr.gr/licensing/aishaniya-dianxin-xukezheng/
+  5167/en: created #5253 https://staging.dragonslots-gr.gr/licensing/education-licence-estonia/
+  5167/uk: created #5254 https://staging.dragonslots-gr.gr/licensing/osvitnya-litsenziya-v-estonii/
+  5167/de: created #5255 https://staging.dragonslots-gr.gr/licensing/bildungslizenz-estland/
+  5167/es: created #5256 https://staging.dragonslots-gr.gr/licensing/licencia-educativa-estonia/
+  5167/fr: created #5257 https://staging.dragonslots-gr.gr/licensing/licence-enseignement-estonie/
+  5167/pt: created #5258 https://staging.dragonslots-gr.gr/licensing/licenca-de-ensino-estonia/
+  5167/tr: created #5259 https://staging.dragonslots-gr.gr/licensing/estonya-egitim-lisansi/
+  5167/zh: created #5260 https://staging.dragonslots-gr.gr/licensing/aishaniya-jiaoyu-xukezheng/
+  5168/en: created #5261 https://staging.dragonslots-gr.gr/licensing/excise-goods-licence-estonia/
+  5168/uk: created #5262 https://staging.dragonslots-gr.gr/licensing/litsenziya-na-pidaktsyzni-tovary-v-estonii/
+  5168/de: created #5263 https://staging.dragonslots-gr.gr/licensing/lizenz-verbrauchsteuerpflichtige-waren-estland/
+  5168/es: created #5264 https://staging.dragonslots-gr.gr/licensing/licencia-impuestos-especiales-estonia/
+  5168/fr: created #5265 https://staging.dragonslots-gr.gr/licensing/licence-produits-accise-estonie/
+  5168/pt: created #5266 https://staging.dragonslots-gr.gr/licensing/licenca-impostos-especiais-estonia/
+  5168/tr: created #5267 https://staging.dragonslots-gr.gr/licensing/estonya-ozel-tuketim-vergisi-lisansi/
+  5168/zh: created #5268 https://staging.dragonslots-gr.gr/licensing/aishaniya-xiaofeishui-shangpin-xukezheng/
+  relink: nothing to change
+menu: added «Pharmaceutical Licence» #5269
+menu: added «Transport Licence» #5270
+menu: added «Telecom Licence» #5271
+menu: added «Education Licence» #5272
+menu: added «Excise Goods Licence» #5273
+menu: reordered (65 items)
+menu sync zh/primary-menu: +5 ~13 -0
+menu sync de/primary-menu: +5 ~13 -0
+menu sync es/primary-menu: +5 ~13 -0
+menu sync fr/primary-menu: +5 ~13 -0
+menu sync ru/primary-menu: +0 ~18 -0
+menu sync pt/primary-menu: +5 ~13 -0
+menu sync tr/primary-menu: +5 ~13 -0
+menu sync uk/primary-menu: +5 ~13 -0
+menu sync zh/mobile_menu: +5 ~13 -0
+menu sync de/mobile_menu: +0 ~0 -0
+menu sync es/mobile_menu: +0 ~0 -0
+menu sync fr/mobile_menu: +0 ~0 -0
+menu sync ru/mobile_menu: +0 ~0 -0
+menu sync pt/mobile_menu: +0 ~0 -0
+menu sync tr/mobile_menu: +0 ~0 -0
+menu sync uk/mobile_menu: +0 ~0 -0
+== check
+5169/ru #5169 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/farmatsevticheskaya-litsenziya-v-estonii/ rmt=«Фармацевтическая лицензия в Эстонии %currentyear% | Оформление и получение»
+5169/en #5229 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/pharmaceutical-licence-estonia/ rmt=«Pharmaceutical Licence in Estonia %currentyear% | Application and Support»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/change-of-board-member-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report-for-estonian-companies/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transport-licence-estonia/
+5169/uk #5230 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/farmatsevtychna-litsenziya-v-estonii/ rmt=«Фармацевтична ліцензія в Естонії %currentyear% | Оформлення та отримання»
+   BAD abs:https://staging.dragonslots-gr.gr/yurydychna-adresa-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-kompaniyi-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/kontaktna-osoba-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/zmina-chlena-pravlinnya-estonskoyi-kompaniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-vat-nomera-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/bukhhalterske-obsluhovuvannya-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/richnyy-zvit-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transportna-litsenziya-v-estonii/
+5169/de #5231 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/pharmazeutische-lizenz-estland/ rmt=«Pharmazeutische Lizenz in Estland %currentyear% | Beantragung und Begleitung»
+   BAD abs:https://staging.dragonslots-gr.gr/eingetragene-gesch-ftsadresse-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/unternehmensgrundung-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/ansprechpartner-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/wechsel-des-vorstandsmitglieds-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/beantragung-einer-umsatzsteuer-identifikationsnummer-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/buchhaltungsdienstleistungen-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/jahresbericht-f-r-estnische-unternehmen/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transportlizenz-estland/
+5169/es #5232 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/licencia-farmaceutica-estonia/ rmt=«Licencia farmacéutica en Estonia %currentyear% | Tramitación y soporte»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registro-de-empresas-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/persona-de-contacto-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/cambio-de-administrador-empresa-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/solicitud-de-un-numero-de-iva-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servicios-de-contabilidad-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/informe-anual-de-las-empresas-estonias/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licencia-de-transporte-estonia/
+5169/fr #5233 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/licence-pharmaceutique-estonie/ rmt=«Licence pharmaceutique en Estonie %currentyear% | Demande et accompagnement»
+   BAD abs:https://staging.dragonslots-gr.gr/siege-social-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/enregistrement-dune-societ-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/interlocuteur-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/changement-de-dirigeant-societe-estonienne/
+   BAD abs:https://staging.dragonslots-gr.gr/demande-dimmatriculation-la-tva-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/services-comptables-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/rapport-annuel-des-entreprises-estoniennes/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licence-de-transport-estonie/
+5169/pt #5234 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/licenca-farmaceutica-estonia/ rmt=«Licença farmacêutica na Estónia %currentyear% | Pedido e acompanhamento»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-de-empresas-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/pessoa-de-contacto-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/mudanca-de-gerente-empresa-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-para-a-obtencao-de-um-numero-de-iva-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servi-os-de-contabilidade-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/relat-rio-anual-das-empresas-est-nias/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licenca-de-transporte-estonia/
+5169/tr #5235 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/estonya-ilac-lisansi/ rmt=«Estonya'da ilaç lisansı %currentyear% | Başvuru ve destek»
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-yasal-adres/
+   BAD abs:https://staging.dragonslots-gr.gr/estonyada-irket-tescili/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-irtibat-kisisi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-yonetim-kurulu-uyesi-degisikligi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-kdv-numaras-almak/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-muhasebe-hizmetleri/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-irketleri-icin-yillk-rapor/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/estonya-tasimacilik-lisansi/
+5169/zh #5236 publish links=19 thumb=5224 image/webp https://staging.dragonslots-gr.gr/licensing/aishaniya-yaopin-xukezheng/ rmt=«爱沙尼亚药品许可证 %currentyear% | 申请与支持»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/aishaniya-dongshihui-chengyuan-biangeng/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/aishaniya-yunshu-xukezheng/
+5170/ru #5170 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/transportnaya-litsenziya-v-estonii/ rmt=«Транспортная лицензия в Эстонии %currentyear% | Оформление и получение»
+5170/en #5237 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/transport-licence-estonia/ rmt=«Transport Licence in Estonia %currentyear% | Application and Support»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/share-capital-increase-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report-for-estonian-companies/
+   BAD abs:https://staging.dragonslots-gr.gr/blog/estonian-corporate-tax/
+   BAD abs:https://staging.dragonslots-gr.gr/change-of-board-member-estonia/
+5170/uk #5238 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/transportna-litsenziya-v-estonii/ rmt=«Транспортна ліцензія в Естонії %currentyear% | Оформлення та отримання»
+   BAD abs:https://staging.dragonslots-gr.gr/yurydychna-adresa-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-kompaniyi-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/zbilshennya-kapitalu-estonskoyi-ou/
+   BAD abs:https://staging.dragonslots-gr.gr/kontaktna-osoba-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/bukhhalterske-obsluhovuvannya-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-vat-nomera-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/richnyy-zvit-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-uk/podatki-dlya-kompanij-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/zmina-chlena-pravlinnya-estonskoyi-kompaniyi/
+5170/de #5239 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/transportlizenz-estland/ rmt=«Transportlizenz in Estland %currentyear% | Beantragung und Begleitung»
+   BAD abs:https://staging.dragonslots-gr.gr/eingetragene-gesch-ftsadresse-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/unternehmensgrundung-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/kapitalerhoehung-ou-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/ansprechpartner-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/buchhaltungsdienstleistungen-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/beantragung-einer-umsatzsteuer-identifikationsnummer-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/jahresbericht-f-r-estnische-unternehmen/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-de/koerperschaftsteuer-estland-2026/
+   BAD abs:https://staging.dragonslots-gr.gr/wechsel-des-vorstandsmitglieds-estland/
+5170/es #5240 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/licencia-de-transporte-estonia/ rmt=«Licencia de transporte en Estonia %currentyear% | Tramitación y soporte»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registro-de-empresas-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/aumento-de-capital-ou-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/persona-de-contacto-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servicios-de-contabilidad-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/solicitud-de-un-numero-de-iva-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/informe-anual-de-las-empresas-estonias/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-es/impuesto-sociedades-estonia-2026/
+   BAD abs:https://staging.dragonslots-gr.gr/cambio-de-administrador-empresa-estonia/
+5170/fr #5241 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/licence-de-transport-estonie/ rmt=«Licence de transport en Estonie %currentyear% | Demande et accompagnement»
+   BAD abs:https://staging.dragonslots-gr.gr/siege-social-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/enregistrement-dune-societ-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/augmentation-de-capital-ou-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/interlocuteur-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/services-comptables-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/demande-dimmatriculation-la-tva-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/rapport-annuel-des-entreprises-estoniennes/
+   BAD abs:https://staging.dragonslots-gr.gr/blogue-fr/impot-societes-estonie-2026/
+   BAD abs:https://staging.dragonslots-gr.gr/changement-de-dirigeant-societe-estonienne/
+5170/pt #5242 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/licenca-de-transporte-estonia/ rmt=«Licença de transporte na Estónia %currentyear% | Pedido e acompanhamento»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-de-empresas-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/aumento-de-capital-de-uma-ou-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/pessoa-de-contacto-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servi-os-de-contabilidade-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-para-a-obtencao-de-um-numero-de-iva-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/relat-rio-anual-das-empresas-est-nias/
+   BAD abs:https://staging.dragonslots-gr.gr/blogue-pt/imposto-sociedades-estonia-2026/
+   BAD abs:https://staging.dragonslots-gr.gr/mudanca-de-gerente-empresa-estonia/
+5170/tr #5243 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/estonya-tasimacilik-lisansi/ rmt=«Estonya'da taşımacılık lisansı %currentyear% | Başvuru ve destek»
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-yasal-adres/
+   BAD abs:https://staging.dragonslots-gr.gr/estonyada-irket-tescili/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-ou-sermaye-artirimi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-irtibat-kisisi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-muhasebe-hizmetleri/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-kdv-numaras-almak/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-irketleri-icin-yillk-rapor/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-tr/estonya-kurumlar-vergisi-2026/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-yonetim-kurulu-uyesi-degisikligi/
+5170/zh #5244 publish links=22 thumb=5225 image/webp https://staging.dragonslots-gr.gr/licensing/aishaniya-yunshu-xukezheng/ rmt=«爱沙尼亚运输许可证 %currentyear% | 申请与支持»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/aishaniya-ou-zengzi/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-cn/estonia-corporate-tax-2026-zh/
+   BAD abs:https://staging.dragonslots-gr.gr/aishaniya-dongshihui-chengyuan-biangeng/
+5132/ru #5132 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/telekommunikatsionnaya-litsenziya-v-estonii/ rmt=«Телекоммуникационная лицензия в Эстонии %currentyear% | Оформление и получение»
+5132/en #5245 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/telecommunications-licence-estonia/ rmt=«Telecommunications Licence in Estonia %currentyear% | Application and Support»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration/
+   BAD abs:https://staging.dragonslots-gr.gr/oss-and-ioss-registration-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report-for-estonian-companies/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transport-licence-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/blog/estonian-corporate-tax/
+5132/uk #5246 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/telekomunikatsiyna-litsenziya-v-estonii/ rmt=«Телекомунікаційна ліцензія в Естонії %currentyear% | Оформлення та отримання»
+   BAD abs:https://staging.dragonslots-gr.gr/yurydychna-adresa-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-kompaniyi-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/kontaktna-osoba-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-vat-nomera-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-oss-ioss-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/bukhhalterske-obsluhovuvannya-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/richnyy-zvit-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transportna-litsenziya-v-estonii/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-uk/podatki-dlya-kompanij-v-estoniyi/
+5132/de #5247 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/telekommunikationslizenz-estland/ rmt=«Telekommunikationslizenz in Estland %currentyear% | Beantragung und Begleitung»
+   BAD abs:https://staging.dragonslots-gr.gr/eingetragene-gesch-ftsadresse-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/unternehmensgrundung-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/ansprechpartner-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/beantragung-einer-umsatzsteuer-identifikationsnummer-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/oss-und-ioss-registrierung-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/buchhaltungsdienstleistungen-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/jahresbericht-f-r-estnische-unternehmen/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transportlizenz-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-de/koerperschaftsteuer-estland-2026/
+5132/es #5248 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/licencia-de-telecomunicaciones-estonia/ rmt=«Licencia de telecomunicaciones en Estonia %currentyear% | Tramitación y soporte»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registro-de-empresas-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/persona-de-contacto-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/solicitud-de-un-numero-de-iva-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registro-de-oss-e-ioss-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servicios-de-contabilidad-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/informe-anual-de-las-empresas-estonias/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licencia-de-transporte-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-es/impuesto-sociedades-estonia-2026/
+5132/fr #5249 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/licence-de-telecommunications-estonie/ rmt=«Licence de télécommunications en Estonie %currentyear% | Demande et suivi»
+   BAD abs:https://staging.dragonslots-gr.gr/siege-social-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/enregistrement-dune-societ-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/interlocuteur-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/demande-dimmatriculation-la-tva-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/enregistrement-des-societes-oss-et-ioss-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/services-comptables-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/rapport-annuel-des-entreprises-estoniennes/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licence-de-transport-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/blogue-fr/impot-societes-estonie-2026/
+5132/pt #5250 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/licenca-de-telecomunicacoes-estonia/ rmt=«Licença de telecomunicações na Estónia %currentyear% | Pedido e apoio»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-de-empresas-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/pessoa-de-contacto-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-para-a-obtencao-de-um-numero-de-iva-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-de-oss-e-ioss-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servi-os-de-contabilidade-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/relat-rio-anual-das-empresas-est-nias/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licenca-de-transporte-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/blogue-pt/imposto-sociedades-estonia-2026/
+5132/tr #5251 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/estonya-telekomunikasyon-lisansi/ rmt=«Estonya'da telekomünikasyon lisansı %currentyear% | Başvuru ve destek»
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-yasal-adres/
+   BAD abs:https://staging.dragonslots-gr.gr/estonyada-irket-tescili/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-irtibat-kisisi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-kdv-numaras-almak/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-oss-ve-ioss-kayd/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-muhasebe-hizmetleri/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-irketleri-icin-yillk-rapor/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/estonya-tasimacilik-lisansi/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-tr/estonya-kurumlar-vergisi-2026/
+5132/zh #5252 publish links=21 thumb=5226 image/webp https://staging.dragonslots-gr.gr/licensing/aishaniya-dianxin-xukezheng/ rmt=«爱沙尼亚电信许可证 %currentyear% | 申请与支持»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/oss-ioss/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/aishaniya-yunshu-xukezheng/
+   BAD abs:https://staging.dragonslots-gr.gr/blog-cn/estonia-corporate-tax-2026-zh/
+5167/ru #5167 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/obrazovatelnaya-litsenziya-v-estonii/ rmt=«Образовательная лицензия в Эстонии %currentyear% | Получение и оформление»
+5167/en #5253 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/education-licence-estonia/ rmt=«Education Licence in Estonia %currentyear% | Application and Support»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report-for-estonian-companies/
+   BAD abs:https://staging.dragonslots-gr.gr/change-of-board-member-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/pharmaceutical-licence-estonia/
+5167/uk #5254 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/osvitnya-litsenziya-v-estonii/ rmt=«Освітня ліцензія в Естонії %currentyear% | Отримання та оформлення»
+   BAD abs:https://staging.dragonslots-gr.gr/yurydychna-adresa-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-kompaniyi-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/kontaktna-osoba-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-vat-nomera-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/bukhhalterske-obsluhovuvannya-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/richnyy-zvit-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/zmina-chlena-pravlinnya-estonskoyi-kompaniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/farmatsevtychna-litsenziya-v-estonii/
+5167/de #5255 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/bildungslizenz-estland/ rmt=«Bildungslizenz in Estland %currentyear% | Beantragung und Begleitung»
+   BAD abs:https://staging.dragonslots-gr.gr/eingetragene-gesch-ftsadresse-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/unternehmensgrundung-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/ansprechpartner-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/beantragung-einer-umsatzsteuer-identifikationsnummer-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/buchhaltungsdienstleistungen-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/jahresbericht-f-r-estnische-unternehmen/
+   BAD abs:https://staging.dragonslots-gr.gr/wechsel-des-vorstandsmitglieds-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/pharmazeutische-lizenz-estland/
+5167/es #5256 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/licencia-educativa-estonia/ rmt=«Licencia educativa en Estonia %currentyear% | Tramitación y soporte»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registro-de-empresas-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/persona-de-contacto-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/solicitud-de-un-numero-de-iva-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servicios-de-contabilidad-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/informe-anual-de-las-empresas-estonias/
+   BAD abs:https://staging.dragonslots-gr.gr/cambio-de-administrador-empresa-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licencia-farmaceutica-estonia/
+5167/fr #5257 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/licence-enseignement-estonie/ rmt=«Licence d'enseignement en Estonie %currentyear% | Demande et accompagnement»
+   BAD abs:https://staging.dragonslots-gr.gr/siege-social-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/enregistrement-dune-societ-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/interlocuteur-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/demande-dimmatriculation-la-tva-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/services-comptables-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/rapport-annuel-des-entreprises-estoniennes/
+   BAD abs:https://staging.dragonslots-gr.gr/changement-de-dirigeant-societe-estonienne/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licence-pharmaceutique-estonie/
+5167/pt #5258 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/licenca-de-ensino-estonia/ rmt=«Licença de ensino na Estónia %currentyear% | Pedido e acompanhamento»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-de-empresas-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/pessoa-de-contacto-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-para-a-obtencao-de-um-numero-de-iva-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servi-os-de-contabilidade-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/relat-rio-anual-das-empresas-est-nias/
+   BAD abs:https://staging.dragonslots-gr.gr/mudanca-de-gerente-empresa-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licenca-farmaceutica-estonia/
+5167/tr #5259 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/estonya-egitim-lisansi/ rmt=«Estonya'da eğitim lisansı %currentyear% | Başvuru ve destek»
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-yasal-adres/
+   BAD abs:https://staging.dragonslots-gr.gr/estonyada-irket-tescili/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-irtibat-kisisi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-kdv-numaras-almak/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-muhasebe-hizmetleri/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-irketleri-icin-yillk-rapor/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-yonetim-kurulu-uyesi-degisikligi/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/estonya-ilac-lisansi/
+5167/zh #5260 publish links=15 thumb=5227 image/webp https://staging.dragonslots-gr.gr/licensing/aishaniya-jiaoyu-xukezheng/ rmt=«爱沙尼亚教育许可证 %currentyear% | 申请与支持»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report/
+   BAD abs:https://staging.dragonslots-gr.gr/aishaniya-dongshihui-chengyuan-biangeng/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/aishaniya-yaopin-xukezheng/
+5168/ru #5168 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/litsenziya-na-aktsiznye-tovary-v-estonii/ rmt=«Лицензия на акцизные товары в Эстонии %currentyear% | Оформление и получение»
+5168/en #5261 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/excise-goods-licence-estonia/ rmt=«Excise Goods Licence in Estonia %currentyear% | Application and Support»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-in-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report-for-estonian-companies/
+   BAD abs:https://staging.dragonslots-gr.gr/change-of-board-member-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transport-licence-estonia/
+5168/uk #5262 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/litsenziya-na-pidaktsyzni-tovary-v-estonii/ rmt=«Ліцензія на підакцизні товари в Естонії %currentyear% | Оформлення та супровід»
+   BAD abs:https://staging.dragonslots-gr.gr/yurydychna-adresa-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-kompaniyi-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/kontaktna-osoba-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/reyestratsiya-vat-nomera-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/bukhhalterske-obsluhovuvannya-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/richnyy-zvit-v-estoniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/zmina-chlena-pravlinnya-estonskoyi-kompaniyi/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transportna-litsenziya-v-estonii/
+5168/de #5263 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/lizenz-verbrauchsteuerpflichtige-waren-estland/ rmt=«Lizenz für verbrauchsteuerpflichtige Waren in Estland %currentyear% | Antrag»
+   BAD abs:https://staging.dragonslots-gr.gr/eingetragene-gesch-ftsadresse-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/unternehmensgrundung-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/ansprechpartner-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/beantragung-einer-umsatzsteuer-identifikationsnummer-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/buchhaltungsdienstleistungen-in-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/jahresbericht-f-r-estnische-unternehmen/
+   BAD abs:https://staging.dragonslots-gr.gr/wechsel-des-vorstandsmitglieds-estland/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/transportlizenz-estland/
+5168/es #5264 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/licencia-impuestos-especiales-estonia/ rmt=«Licencia de impuestos especiales en Estonia %currentyear% | Tramitación»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registro-de-empresas-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/persona-de-contacto-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/solicitud-de-un-numero-de-iva-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servicios-de-contabilidad-en-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/informe-anual-de-las-empresas-estonias/
+   BAD abs:https://staging.dragonslots-gr.gr/cambio-de-administrador-empresa-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licencia-de-transporte-estonia/
+5168/fr #5265 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/licence-produits-accise-estonie/ rmt=«Licence pour produits soumis à accise en Estonie %currentyear% | Demande»
+   BAD abs:https://staging.dragonslots-gr.gr/siege-social-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/enregistrement-dune-societ-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/interlocuteur-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/demande-dimmatriculation-la-tva-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/services-comptables-en-estonie/
+   BAD abs:https://staging.dragonslots-gr.gr/rapport-annuel-des-entreprises-estoniennes/
+   BAD abs:https://staging.dragonslots-gr.gr/changement-de-dirigeant-societe-estonienne/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licence-de-transport-estonie/
+5168/pt #5266 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/licenca-impostos-especiais-estonia/ rmt=«Licença de impostos especiais na Estónia %currentyear% | Pedido e apoio»
+   BAD abs:https://staging.dragonslots-gr.gr/domicilio-social-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-de-empresas-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/pessoa-de-contacto-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/registo-para-a-obtencao-de-um-numero-de-iva-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/servi-os-de-contabilidade-na-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/relat-rio-anual-das-empresas-est-nias/
+   BAD abs:https://staging.dragonslots-gr.gr/mudanca-de-gerente-empresa-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/licenca-de-transporte-estonia/
+5168/tr #5267 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/estonya-ozel-tuketim-vergisi-lisansi/ rmt=«Estonya'da özel tüketim vergisi lisansı %currentyear% | Başvuru ve destek»
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-yasal-adres/
+   BAD abs:https://staging.dragonslots-gr.gr/estonyada-irket-tescili/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-daki-irtibat-kisisi/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-kdv-numaras-almak/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-da-muhasebe-hizmetleri/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-irketleri-icin-yillk-rapor/
+   BAD abs:https://staging.dragonslots-gr.gr/estonya-yonetim-kurulu-uyesi-degisikligi/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/estonya-tasimacilik-lisansi/
+5168/zh #5268 publish links=19 thumb=5228 image/webp https://staging.dragonslots-gr.gr/licensing/aishaniya-xiaofeishui-shangpin-xukezheng/ rmt=«爱沙尼亚消费税许可证 %currentyear% | 申请与支持»
+   BAD abs:https://staging.dragonslots-gr.gr/legal-address-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/company-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/contact-person-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/vat-registration-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/accounting-services-estonia/
+   BAD abs:https://staging.dragonslots-gr.gr/annual-report/
+   BAD abs:https://staging.dragonslots-gr.gr/aishaniya-dongshihui-chengyuan-biangeng/
+   BAD abs:https://staging.dragonslots-gr.gr/licensing/aishaniya-yunshu-xukezheng/
+== menus (Licenses branch)
+en menu#154 items=65: 47:Creditor Licences <Licenses> | 48:Pharmaceutical Licence <Licenses> | 49:Transport Licence <Licenses> | 50:Telecom Licence <Licenses> | 51:Education Licence <Licenses> | 52:Excise Goods Licence <Licenses>
+zh menu#165 items=65: 47:贷款牌照 <牌照> | 48:药品许可证 <牌照> | 49:运输许可证 <牌照> | 50:电信许可证 <牌照> | 51:教育许可证 <牌照> | 52:消费税商品许可证 <牌照>
+de menu#161 items=65: 47:Kreditgeberlizenzen <Lizenzen> | 48:Pharmazeutische Lizenz <Lizenzen> | 49:Transportlizenz <Lizenzen> | 50:Telekommunikationslizenz <Lizenzen> | 51:Bildungslizenz <Lizenzen> | 52:Verbrauchsteuerlizenz <Lizenzen>
+es menu#163 items=65: 47:Licencias de crédito <Licencias> | 48:Licencia farmacéutica <Licencias> | 49:Licencia de transporte <Licencias> | 50:Licencia de telecomunicaciones <Licencias> | 51:Licencia educativa <Licencias> | 52:Licencia de impuestos especiales <Licencias>
+fr menu#166 items=65: 47:Licences de crédit <Licences> | 48:Licence pharmaceutique <Licences> | 49:Licence de transport <Licences> | 50:Licence de télécommunications <Licences> | 51:Licence d'enseignement <Licences> | 52:Licence produits soumis à accise <Licences>
+ru menu#155 items=65: 47:Кредиторные лицензии <Лицензирование> | 48:Фармацевтическая лицензия <Лицензирование> | 49:Транспортная лицензия <Лицензирование> | 50:Телекоммуникационная лицензия <Лицензирование> | 51:Образовательная лицензия <Лицензирование> | 52:На акцизные товары <Лицензирование>
+pt menu#162 items=65: 47:Licenças de crédito <Licenças> | 48:Licença farmacêutica <Licenças> | 49:Licença de transporte <Licenças> | 50:Licença de telecomunicações <Licenças> | 51:Licença de ensino <Licenças> | 52:Licença de impostos especiais <Licenças>
+tr menu#164 items=65: 47:Kredi lisansları <Lisanslar> | 48:İlaç lisansı <Lisanslar> | 49:Taşımacılık lisansı <Lisanslar> | 50:Telekomünikasyon lisansı <Lisanslar> | 51:Eğitim lisansı <Lisanslar> | 52:Özel tüketim vergisi lisansı <Lisanslar>
+uk menu#156 items=65: 47:Ліцензії кредитора <Ліцензії> | 48:Фармацевтична ліцензія <Ліцензії> | 49:Транспортна ліцензія <Ліцензії> | 50:Телекомунікаційна ліцензія <Ліцензії> | 51:Освітня ліцензія <Ліцензії> | 52:Ліцензія на підакцизні товари <Ліцензії>

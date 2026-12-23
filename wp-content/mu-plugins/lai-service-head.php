@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name: LAI — Service head (шапка страниц услуг как в блоге)
- * Description: Хлебные крошки переносятся внутрь зелёного блока, над заголовком (как на странице блога, без описания). Пока превью: включается параметром ?lai_shead=1, без него страницы не меняются.
- * Version:     0.1.0
+ * Description: Хлебные крошки переносятся внутрь зелёного блока, над заголовком (как на странице блога, без описания). Включено для услуг, лицензий, отраслей и клиентов; ?lai_shead=0 — старый вид.
+ * Version:     1.0.0
  */
 defined( 'ABSPATH' ) || exit;
 
 function lai_shead_on(): bool {
-	if ( ! isset( $_GET['lai_shead'] ) || 1 !== (int) $_GET['lai_shead'] ) return false;
+	if ( isset( $_GET['lai_shead'] ) && 0 === (int) $_GET['lai_shead'] ) return false;
 	return is_singular( array( 'service', 'licensing', 'industry', 'target' ) );
 }
 

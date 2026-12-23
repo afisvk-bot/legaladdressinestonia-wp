@@ -20,8 +20,24 @@ add_action( 'admin_notices', function () {
 add_action( 'admin_post_lai_mig_20261224', function () {
 	if ( ! current_user_can( 'manage_options' ) ) wp_die( 'forbidden' );
 	check_admin_referer( 'lai_mig_20261224' );
-	if ( function_exists( 'set_time_limit' ) ) @set_time_limit( 900 );
-	update_option( 'lai_mig_20261224', array( 'log' => lai_mig_20261224_run(), 'time' => current_time( 'mysql' ), 'v' => lai_mig_20261224_ver() ), false );
+	if ( function_exists( 'set_time_limit' ) ) @set_time_limit( 300 );
+	ignore_user_abort( true );
+	// Работа идёт порциями по ~40 секунд: страница сама продолжает, пока всё не готово (таймаут сервера не страшен).
+	$st = get_option( 'lai_mig_20261224_state' );
+	if ( ! is_array( $st ) || empty( $_GET['cont'] ) || ( $st['v'] ?? '' ) !== lai_mig_20261224_ver() ) $st = lai_mig_20261224_state();
+	lai_mig_20261224_step( $st, microtime( true ) + 40 );
+	if ( 'done' !== $st['phase'] ) {
+		update_option( 'lai_mig_20261224_state', $st, false );
+		$next = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261224&cont=1' ), 'lai_mig_20261224' );
+		$pct  = (int) floor( 100 * $st['done'] / max( 1, $st['total'] ) );
+		header( 'Content-Type: text/html; charset=utf-8' );
+		echo '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="1;url=' . esc_url( $next ) . '"><title>LAI migration ' . $pct . '%</title>'
+			. '<div style="font:16px/1.5 sans-serif;max-width:640px;margin:80px auto"><h2>Миграция 2026-12-24: ' . $pct . '%</h2><p>Идёт работа, страница продолжит сама. Не закрывайте вкладку.</p>'
+			. '<p>Если страница остановилась (ошибка сервера), просто обновите её или нажмите <a href="' . esc_url( $next ) . '">продолжить</a>.</p></div>';
+		exit;
+	}
+	delete_option( 'lai_mig_20261224_state' );
+	update_option( 'lai_mig_20261224', array( 'log' => $st['log'], 'time' => current_time( 'mysql' ), 'v' => lai_mig_20261224_ver() ), false );
 	wp_safe_redirect( admin_url( 'index.php?lai_mig_k=1' ) );
 	exit;
 } );
@@ -157,87 +173,122 @@ function lai_mig_20261224_webp( int $pid, string $name, string $alt ): string {
 	return sprintf( '  RU #%d: thumbnail → WebP #%d %s (%d KB → %d KB)', $pid, $att, basename( $res['path'] ), filesize( $file ) / 1024, filesize( $res['path'] ) / 1024 );
 }
 
+function lai_mig_20261224_data(): array {
+	static $d = null;
+	if ( null === $d ) $d = (array) json_decode( (string) file_get_contents( __DIR__ . '/lai-data/migrate-20261224.json' ), true );
+	return $d;
+}
+
+/** Начальное состояние: очередь задач (RU-правки → переводы → поля → меню). */
+function lai_mig_20261224_state(): array {
+	$d = lai_mig_20261224_data();
+	$q = array();
+	foreach ( array_keys( (array) ( $d['pages'] ?? array() ) ) as $key ) $q[] = array( 'ru', (string) $key );
+	foreach ( (array) ( $d['pages'] ?? array() ) as $key => $pg ) foreach ( array_keys( $pg['langs'] ) as $lang ) $q[] = array( 'tr', (string) $key, $lang );
+	$q[] = array( 'final' );
+	return array( 'v' => lai_mig_20261224_ver(), 'phase' => 'run', 'q' => $q, 'i' => 0, 'srcs' => array(), 'todo' => array(), 'fi' => 0, 'log' => $d ? array() : array( 'data file missing' ), 'done' => 0, 'total' => count( $q ) + count( $q ) - 1 - count( (array) ( $d['pages'] ?? array() ) ) );
+}
+
+/** Полный прогон за один вызов (WP-CLI). */
 function lai_mig_20261224_run(): array {
-	$d = json_decode( (string) file_get_contents( __DIR__ . '/lai-data/migrate-20261224.json' ), true );
-	if ( ! $d ) return array( 'data file missing' );
-	$log   = array();
+	$st = lai_mig_20261224_state();
+	lai_mig_20261224_step( $st, 0 );
+	return $st['log'];
+}
+
+/** Выполняет задачи из очереди, пока не истечёт $deadline (0 — без ограничения). */
+function lai_mig_20261224_step( array &$st, float $deadline ): void {
+	$d     = lai_mig_20261224_data();
+	if ( ! $d ) { $st['phase'] = 'done'; return; }
 	$langs = pll_languages_list( array( 'fields' => 'slug' ) );
 	$skip  = array( '_edit_lock', '_edit_last', '_wp_old_slug', '_lai_tr_source', '_wp_trash_meta_status', '_wp_trash_meta_time', '_wp_desired_post_slug' );
-	$srcs  = array();
-	$todo  = array(); // [id, lang, fields]
+	$late  = function () use ( $deadline ) { return $deadline && microtime( true ) > $deadline; };
 
-	// 1) RU-правки и обложки
-	foreach ( $d['pages'] as $key => $pg ) {
-		$src = get_post( (int) $pg['source_id'] );
-		if ( ! $src || $src->post_name !== $pg['source_slug'] ) $src = get_page_by_path( $pg['source_slug'], OBJECT, $pg['type'] );
-		if ( ! $src || 'publish' !== $src->post_status || 'ru' !== pll_get_post_language( $src->ID ) ) { $log[] = "SKIP $key: RU page {$pg['source_slug']} not found or not published"; continue; }
-		$srcs[ $key ] = $src->ID;
-		$log[] = "== {$key}: RU #{$src->ID} " . get_permalink( $src->ID );
-		$log   = array_merge( $log, lai_mig_20261224_fix_ru( $src->ID, (array) $pg['ru'], (array) $d['link_map'] ) );
-		$log[] = lai_mig_20261224_webp( $src->ID, (string) $pg['thumb_name'], (string) $pg['thumb_alt'] );
-		clean_post_cache( $src->ID );
-	}
-
-	// 2) создать/обновить переводы (метаданные копируются из уже исправленной RU-страницы)
-	foreach ( $d['pages'] as $key => $pg ) {
-		if ( empty( $srcs[ $key ] ) ) continue;
-		$src   = get_post( $srcs[ $key ] );
-		$group = pll_get_post_translations( $src->ID );
-		foreach ( $pg['langs'] as $lang => $tr ) {
-			if ( ! in_array( $lang, $langs, true ) ) continue;
-			$existing = (int) ( $group[ $lang ] ?? 0 );
-			if ( $existing ) {
-				$own   = (int) get_post_meta( $existing, '_lai_tr_source', true ) === $src->ID;
-				$draft = in_array( get_post_status( $existing ), array( 'draft', 'auto-draft', 'pending' ), true );
-				if ( ! $own && ! $draft ) { $log[] = "  $key/$lang: skipped, published translation #$existing already exists"; continue; }
+	while ( $st['i'] < count( $st['q'] ) ) {
+		if ( $late() ) return;
+		$t = $st['q'][ $st['i'] ];
+		if ( 'ru' === $t[0] ) {
+			// 1) RU-правки и обложки
+			$key = $t[1]; $pg = $d['pages'][ $key ];
+			$src = get_post( (int) $pg['source_id'] );
+			if ( ! $src || $src->post_name !== $pg['source_slug'] ) $src = get_page_by_path( $pg['source_slug'], OBJECT, $pg['type'] );
+			if ( ! $src || 'publish' !== $src->post_status || 'ru' !== pll_get_post_language( $src->ID ) ) {
+				$st['log'][] = "SKIP $key: RU page {$pg['source_slug']} not found or not published";
+			} else {
+				$st['srcs'][ $key ] = $src->ID;
+				$st['log'][] = "== {$key}: RU #{$src->ID} " . get_permalink( $src->ID );
+				$st['log']   = array_merge( $st['log'], lai_mig_20261224_fix_ru( $src->ID, (array) $pg['ru'], (array) $d['link_map'] ) );
+				$st['log'][] = lai_mig_20261224_webp( $src->ID, (string) $pg['thumb_name'], (string) $pg['thumb_alt'] );
+				clean_post_cache( $src->ID );
 			}
-			$id = wp_insert_post( wp_slash( array(
-				'ID' => $existing, 'post_type' => $src->post_type, 'post_status' => 'publish', 'post_title' => $tr['title'],
-				'post_name' => sanitize_title( $tr['slug'] ), 'post_content' => $src->post_content, 'post_author' => $src->post_author,
-				'menu_order' => $src->menu_order, 'post_parent' => $src->post_parent ? (int) pll_get_post( $src->post_parent, $lang ) : 0,
-			) ), true );
-			if ( is_wp_error( $id ) ) { $log[] = "  $key/$lang: ERROR " . $id->get_error_message(); continue; }
-			foreach ( get_post_meta( $src->ID ) as $k => $vals ) {
-				if ( in_array( $k, $skip, true ) || 0 === strpos( $k, 'rank_math_internal' ) ) continue;
-				delete_post_meta( $id, $k );
-				foreach ( $vals as $v ) add_post_meta( $id, $k, wp_slash( maybe_unserialize( $v ) ) );
+		} elseif ( 'tr' === $t[0] ) {
+			// 2) создать/обновить перевод (метаданные копируются из уже исправленной RU-страницы)
+			list( , $key, $lang ) = $t;
+			$tr = $d['pages'][ $key ]['langs'][ $lang ];
+			if ( ! empty( $st['srcs'][ $key ] ) && in_array( $lang, $langs, true ) ) {
+				$src      = get_post( $st['srcs'][ $key ] );
+				$group    = pll_get_post_translations( $src->ID );
+				$existing = (int) ( $group[ $lang ] ?? 0 );
+				$ok       = true;
+				if ( $existing ) {
+					$own   = (int) get_post_meta( $existing, '_lai_tr_source', true ) === $src->ID;
+					$draft = in_array( get_post_status( $existing ), array( 'draft', 'auto-draft', 'pending' ), true );
+					if ( ! $own && ! $draft ) { $st['log'][] = "  $key/$lang: skipped, published translation #$existing already exists"; $ok = false; }
+				}
+				if ( $ok ) {
+					$id = wp_insert_post( wp_slash( array(
+						'ID' => $existing, 'post_type' => $src->post_type, 'post_status' => 'publish', 'post_title' => $tr['title'],
+						'post_name' => sanitize_title( $tr['slug'] ), 'post_content' => $src->post_content, 'post_author' => $src->post_author,
+						'menu_order' => $src->menu_order, 'post_parent' => $src->post_parent ? (int) pll_get_post( $src->post_parent, $lang ) : 0,
+					) ), true );
+					if ( is_wp_error( $id ) ) {
+						$st['log'][] = "  $key/$lang: ERROR " . $id->get_error_message();
+					} else {
+						foreach ( get_post_meta( $src->ID ) as $k => $vals ) {
+							if ( in_array( $k, $skip, true ) || 0 === strpos( $k, 'rank_math_internal' ) ) continue;
+							delete_post_meta( $id, $k );
+							foreach ( $vals as $v ) add_post_meta( $id, $k, wp_slash( maybe_unserialize( $v ) ) );
+						}
+						update_post_meta( $id, '_lai_tr_source', $src->ID );
+						$tpl = get_page_template_slug( $src->ID );
+						if ( $tpl ) update_post_meta( $id, '_wp_page_template', $tpl );
+						pll_set_post_language( $id, $lang );
+						foreach ( get_object_taxonomies( $src->post_type ) as $tax ) {
+							if ( in_array( $tax, array( 'language', 'post_translations' ), true ) ) continue;
+							$terms = array();
+							foreach ( wp_get_object_terms( $src->ID, $tax, array( 'fields' => 'ids' ) ) as $tt ) $terms[] = pll_is_translated_taxonomy( $tax ) ? (int) pll_get_term( $tt, $lang ) : (int) $tt;
+							wp_set_object_terms( $id, array_filter( $terms ), $tax );
+						}
+						$group[ $lang ] = $id;
+						pll_save_post_translations( $group );
+						$st['todo'][] = array( (int) $id, $lang, $key, $existing ? 'updated' : 'created' );
+					}
+				}
 			}
-			update_post_meta( $id, '_lai_tr_source', $src->ID );
-			$tpl = get_page_template_slug( $src->ID );
-			if ( $tpl ) update_post_meta( $id, '_wp_page_template', $tpl );
-			pll_set_post_language( $id, $lang );
-			foreach ( get_object_taxonomies( $src->post_type ) as $tax ) {
-				if ( in_array( $tax, array( 'language', 'post_translations' ), true ) ) continue;
-				$terms = array();
-				foreach ( wp_get_object_terms( $src->ID, $tax, array( 'fields' => 'ids' ) ) as $t ) $terms[] = pll_is_translated_taxonomy( $tax ) ? (int) pll_get_term( $t, $lang ) : (int) $t;
-				wp_set_object_terms( $id, array_filter( $terms ), $tax );
+		} else {
+			// 3) поля переводов — когда все страницы уже существуют на всех языках (ссылки друг на друга)
+			while ( $st['fi'] < count( $st['todo'] ) ) {
+				if ( $late() ) return;
+				list( $id, $lang, $key, $how ) = $st['todo'][ $st['fi'] ];
+				$miss = 0;
+				foreach ( $d['pages'][ $key ]['langs'][ $lang ]['fields'] as $k => $v ) update_post_meta( $id, $k, wp_slash( lai_mig_20261224_links( (string) $v, $lang, $miss, (array) ( $d['alt'] ?? array() ) ) ) );
+				clean_post_cache( $id );
+				$st['log'][] = "  $key/$lang: $how #$id " . get_permalink( $id ) . ( $miss ? " ($miss links → EN)" : '' );
+				$st['fi']++; $st['done']++;
 			}
-			$group[ $lang ] = $id;
-			pll_save_post_translations( $group );
-			$todo[] = array( $id, $lang, $tr['fields'], $key, $existing ? 'updated' : 'created' );
+			foreach ( (array) ( $d['posts'] ?? array() ) as $key => $pp ) $st['log'] = array_merge( $st['log'], lai_mig_20261224_post( $key, $pp, $d ) );
+			$st['log'] = array_merge( $st['log'], lai_mig_20261224_relink( (array) ( $d['relink'] ?? array() ) ) );
+			$st['log'] = array_merge( $st['log'], lai_mig_20261224_menu( $d['menu'], $st['srcs'] ) );
+			delete_transient( 'lai_service_paths_all' );
+			delete_transient( 'i10v_service_paths' );
+			set_transient( 'i10v_service_flush_needed', 1, HOUR_IN_SECONDS );
+			update_option( 'lai_il_salt', (string) microtime( true ), false );
+			wp_cache_flush();
+			do_action( 'litespeed_purge_all' );
 		}
+		$st['i']++; $st['done']++;
 	}
-
-	// 3) поля переводов — когда все страницы уже существуют на всех языках (ссылки друг на друга)
-	foreach ( $todo as $t ) {
-		list( $id, $lang, $fields, $key, $how ) = $t;
-		$miss = 0;
-		foreach ( $fields as $k => $v ) update_post_meta( $id, $k, wp_slash( lai_mig_20261224_links( (string) $v, $lang, $miss, (array) ( $d['alt'] ?? array() ) ) ) );
-		clean_post_cache( $id );
-		$log[] = "  $key/$lang: $how #$id " . get_permalink( $id ) . ( $miss ? " ($miss links → EN)" : '' );
-	}
-
-	foreach ( (array) ( $d['posts'] ?? array() ) as $key => $pp ) $log = array_merge( $log, lai_mig_20261224_post( $key, $pp, $d ) );
-	$log = array_merge( $log, lai_mig_20261224_relink( (array) ( $d['relink'] ?? array() ) ) );
-	$log = array_merge( $log, lai_mig_20261224_menu( $d['menu'], $srcs ) );
-
-	delete_transient( 'lai_service_paths_all' );
-	delete_transient( 'i10v_service_paths' );
-	set_transient( 'i10v_service_flush_needed', 1, HOUR_IN_SECONDS );
-	update_option( 'lai_il_salt', (string) microtime( true ), false );
-	wp_cache_flush();
-	do_action( 'litespeed_purge_all' );
-	return $log;
+	$st['phase'] = 'done';
 }
 
 /** EN-мастер-меню: «Company Changes» (4 подпункта) после «Company Liquidation», «VAT Returns» и «Payroll» в «Accounting & Tax»; подписи всех языков; синхронизация. */

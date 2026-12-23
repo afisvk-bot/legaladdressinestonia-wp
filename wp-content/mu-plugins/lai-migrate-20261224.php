@@ -277,6 +277,7 @@ function lai_mig_20261224_step( array &$st, float $deadline ): void {
 				$st['fi']++; $st['done']++;
 			}
 			foreach ( (array) ( $d['posts'] ?? array() ) as $key => $pp ) $st['log'] = array_merge( $st['log'], lai_mig_20261224_post( $key, $pp, $d ) );
+			$st['log'] = array_merge( $st['log'], lai_mig_20261224_retag( (array) ( $d['retag'] ?? array() ) ) );
 			$st['log'] = array_merge( $st['log'], lai_mig_20261224_relink( (array) ( $d['relink'] ?? array() ) ) );
 			$st['log'] = array_merge( $st['log'], lai_mig_20261224_menu( $d['menu'], $st['srcs'] ) );
 			delete_transient( 'lai_service_paths_all' );
@@ -289,6 +290,31 @@ function lai_mig_20261224_step( array &$st, float $deadline ): void {
 		$st['i']++; $st['done']++;
 	}
 	$st['phase'] = 'done';
+}
+
+/** Метки-темы блога на всех языковых версиях статьи (поиск метки без фильтра языка Polylang). */
+function lai_mig_20261224_retag( array $list ): array {
+	global $wpdb;
+	$log = array();
+	if ( ! function_exists( 'lai_blog_data' ) ) return $list ? array( 'retag: lai-blog.php not loaded, skipped' ) : array();
+	$bd = lai_blog_data();
+	foreach ( $list as $r ) {
+		$src = get_post( (int) $r['id'] );
+		if ( ! $src || $src->post_name !== $r['slug'] ) $src = get_page_by_path( (string) $r['slug'], OBJECT, 'post' );
+		if ( ! $src ) { $log[] = "retag: {$r['slug']} not found"; continue; }
+		foreach ( pll_get_post_translations( $src->ID ) as $lang => $pid ) {
+			$add = array();
+			foreach ( (array) $r['topics'] as $k ) {
+				$slug = (string) ( $bd['slugs'][ $k ][ $lang ] ?? '' );
+				$tid  = $slug ? (int) $wpdb->get_var( $wpdb->prepare( "SELECT t.term_id FROM {$wpdb->terms} t JOIN {$wpdb->term_taxonomy} tt ON tt.term_id = t.term_id WHERE tt.taxonomy = 'post_tag' AND t.slug = %s LIMIT 1", $slug ) ) : 0;
+				if ( $tid ) $add[] = $tid;
+			}
+			if ( $add ) wp_set_post_terms( $pid, $add, 'post_tag', true );
+			clean_post_cache( $pid );
+			$log[] = "retag $lang #$pid: " . count( $add ) . '/' . count( (array) $r['topics'] );
+		}
+	}
+	return $log;
 }
 
 /** EN-мастер-меню: «Company Changes» (4 подпункта) после «Company Liquidation», «VAT Returns» и «Payroll» в «Accounting & Tax»; подписи всех языков; синхронизация. */

@@ -1,6 +1,6 @@
 {
   "exportFormatVersion": 2,
-  "exportTime": "2026-11-24 06:00:22",
+  "exportTime": "2026-12-30 19:15:26",
   "containerVersion": {
     "path": "accounts/0/containers/0/versions/0",
     "accountId": "0",
@@ -159,7 +159,16 @@
           "type": "MAP"
         },
         "consentSettings": {
-          "consentStatus": "NOT_SET"
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
         }
       },
       {
@@ -244,7 +253,16 @@
           "type": "MAP"
         },
         "consentSettings": {
-          "consentStatus": "NOT_SET"
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
         }
       },
       {
@@ -329,83 +347,22 @@
           "type": "MAP"
         },
         "consentSettings": {
-          "consentStatus": "NOT_SET"
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
         }
       },
       {
         "accountId": "0",
         "containerId": "0",
         "tagId": "9304",
-        "name": "LAI GA4 Event - click_phone",
-        "type": "gaawe",
-        "parameter": [
-          {
-            "type": "BOOLEAN",
-            "key": "sendEcommerceData",
-            "value": "false"
-          },
-          {
-            "type": "TEMPLATE",
-            "key": "eventName",
-            "value": "click_phone"
-          },
-          {
-            "type": "TEMPLATE",
-            "key": "measurementIdOverride",
-            "value": "{{LAI - GA4 Measurement ID}}"
-          },
-          {
-            "type": "LIST",
-            "key": "eventSettingsTable",
-            "list": [
-              {
-                "type": "MAP",
-                "map": [
-                  {
-                    "type": "TEMPLATE",
-                    "key": "parameter",
-                    "value": "link_location"
-                  },
-                  {
-                    "type": "TEMPLATE",
-                    "key": "parameterValue",
-                    "value": "{{LAI DLV - link_location}}"
-                  }
-                ]
-              },
-              {
-                "type": "MAP",
-                "map": [
-                  {
-                    "type": "TEMPLATE",
-                    "key": "parameter",
-                    "value": "page_language"
-                  },
-                  {
-                    "type": "TEMPLATE",
-                    "key": "parameterValue",
-                    "value": "{{LAI DLV - page_language}}"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "firingTriggerId": [
-          "9204"
-        ],
-        "tagFiringOption": "ONCE_PER_EVENT",
-        "monitoringMetadata": {
-          "type": "MAP"
-        },
-        "consentSettings": {
-          "consentStatus": "NOT_SET"
-        }
-      },
-      {
-        "accountId": "0",
-        "containerId": "0",
-        "tagId": "9305",
         "name": "LAI GA4 Event - click_email",
         "type": "gaawe",
         "parameter": [
@@ -462,14 +419,23 @@
           }
         ],
         "firingTriggerId": [
-          "9205"
+          "9204"
         ],
         "tagFiringOption": "ONCE_PER_EVENT",
         "monitoringMetadata": {
           "type": "MAP"
         },
         "consentSettings": {
-          "consentStatus": "NOT_SET"
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
         }
       }
     ],
@@ -493,6 +459,23 @@
                 "type": "TEMPLATE",
                 "key": "arg1",
                 "value": "generate_lead"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Hostname}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "legaladdressinestonia.com"
               }
             ]
           }
@@ -520,6 +503,23 @@
               }
             ]
           }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Hostname}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "legaladdressinestonia.com"
+              }
+            ]
+          }
         ]
       },
       {
@@ -544,27 +544,20 @@
               }
             ]
           }
-        ]
-      },
-      {
-        "accountId": "0",
-        "containerId": "0",
-        "triggerId": "9204",
-        "name": "LAI CE - click_phone",
-        "type": "CUSTOM_EVENT",
-        "customEventFilter": [
+        ],
+        "filter": [
           {
-            "type": "EQUALS",
+            "type": "CONTAINS",
             "parameter": [
               {
                 "type": "TEMPLATE",
                 "key": "arg0",
-                "value": "{{_event}}"
+                "value": "{{Page Hostname}}"
               },
               {
                 "type": "TEMPLATE",
                 "key": "arg1",
-                "value": "click_phone"
+                "value": "legaladdressinestonia.com"
               }
             ]
           }
@@ -573,7 +566,7 @@
       {
         "accountId": "0",
         "containerId": "0",
-        "triggerId": "9205",
+        "triggerId": "9204",
         "name": "LAI CE - click_email",
         "type": "CUSTOM_EVENT",
         "customEventFilter": [
@@ -589,6 +582,23 @@
                 "type": "TEMPLATE",
                 "key": "arg1",
                 "value": "click_email"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Hostname}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "legaladdressinestonia.com"
               }
             ]
           }
@@ -801,6 +811,14 @@
             "value": "G-QJR5RNWKWQ"
           }
         ]
+      }
+    ],
+    "builtInVariable": [
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "type": "PAGE_HOSTNAME",
+        "name": "Page Hostname"
       }
     ],
     "fingerprint": "0"

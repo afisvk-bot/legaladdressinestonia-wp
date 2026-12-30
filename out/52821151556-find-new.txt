@@ -1,0 +1,48 @@
+mig20261224 option: 2026-12-23 16:58:25
+mig20261223 option: 2026-12-23 16:43:58
+5171 tr: ru,en,uk,de,es,fr,pt,tr,zh
+5172 tr: ru,en,uk,de,es,fr,pt,tr,zh
+5169 tr: ru,en,uk,de,es,fr,pt,tr,zh
+5185 tr: ru,en,uk,de,es,fr,pt,tr,zh
+== RU posts newer than 2026-12-15 (any type)
+#5133 post publish 2026-12-16 12:00:49 mod 2026-12-23 16:43:51 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5138 image/webp estoniya-ili-kipr-gde-otkryt-kompaniyu «Эстония или Кипр: где открыть компанию в ЕС в 2027 году»
+#5168 licensing publish 2026-12-22 15:08:36 mod 2026-12-22 15:09:24 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5221 image/webp litsenziya-na-aktsiznye-tovary-v-estonii «Лицензия на акцизные товары в Эстонии»
+#5167 licensing publish 2026-12-22 15:12:15 mod 2026-12-22 15:12:15 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5220 image/webp obrazovatelnaya-litsenziya-v-estonii «Образовательная лицензия в Эстонии»
+#5132 licensing publish 2026-12-22 15:15:11 mod 2026-12-22 15:15:11 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5219 image/webp telekommunikatsionnaya-litsenziya-v-estonii «Телекоммуникационная лицензия в Эстонии»
+#5170 licensing publish 2026-12-22 15:18:37 mod 2026-12-22 15:18:37 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5218 image/webp transportnaya-litsenziya-v-estonii «Транспортная лицензия в Эстонии»
+#5169 licensing publish 2026-12-22 15:21:38 mod 2026-12-22 15:21:38 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5217 image/webp farmatsevticheskaya-litsenziya-v-estonii «Фармацевтическая лицензия в Эстонии»
+#5172 service publish 2026-12-22 15:36:37 mod 2026-12-22 15:49:00 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5223 image/webp nalogi-ma-v-estonii «Налоги M&A в Эстонии»
+#5171 service publish 2026-12-22 15:45:00 mod 2026-12-22 15:48:03 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5222 image/webp pokupka-kompanii-v-estonii «Покупка компании в Эстонии»
+#5185 post publish 2026-12-23 10:48:59 mod 2026-12-23 16:43:44 tr=[en,uk,de,es,fr,pt,tr,zh] thumb=5198 image/webp estoniya-ili-latviya-gde-otkryt-kompaniyu-v-es-v-2027-godu «Эстония или Латвия: где открыть компанию в ЕС в 2027 году»
+#5349 service publish 2026-12-30 17:41:13 mod 2026-12-30 17:41:13 tr=[] thumb=5353 image/jpeg soprovozhdenie-peregovorov-v-estonii «Сопровождение переговоров в Эстонии»
+#5350 service publish 2026-12-30 17:41:17 mod 2026-12-30 17:41:17 tr=[] thumb=5354 image/jpeg ustnyj-perevod-v-estonii «Устный перевод в Эстонии»
+#5348 service publish 2026-12-30 17:50:03 mod 2026-12-30 17:50:03 tr=[] thumb=5356 image/jpeg ipoteka-sudna-v-estonii «Ипотека судна в Эстонии»
+#5346 service publish 2026-12-30 17:50:17 mod 2026-12-30 17:50:17 tr=[] thumb=5357 image/jpeg registratsiya-samoleta-v-estonii «Регистрация самолета в Эстонии»
+#5347 service publish 2026-12-30 17:50:32 mod 2026-12-30 17:50:32 tr=[] thumb=5355 image/jpeg registratsiya-yaht-v-estonii «Регистрация яхт в Эстонии»
+#5184 service publish 2026-12-30 17:53:03 mod 2026-12-30 17:53:03 tr=[] thumb=5358 image/jpeg prodazha-kompanii-v-estonii «Продажа компании в Эстонии»
+#5345 service publish 2026-12-30 17:55:46 mod 2026-12-30 17:55:46 tr=[] thumb=5351 image/jpeg share-deal-ili-asset-deal-v-estonii «Share deal или asset deal в Эстонии»
+#5183 service publish 2026-12-30 17:56:00 mod 2026-12-30 17:56:00 tr=[] thumb=5352 image/jpeg dogovor-kupli-prodazhi-doli-spa-v-estonii «Договор купли-продажи доли (SPA) в Эстонии»
+== upload check: missing thumb files among RU services
+  missing #5352 for #5183
+  missing #5351 for #5345
+  missing #5358 for #5184
+  missing #5355 for #5347
+  missing #5357 for #5346
+  missing #5356 for #5348
+  missing #5354 for #5350
+  missing #5353 for #5349
+missing=8
+== RU menu items not in EN master
+  #5359 custom obj=5359 «Консалтинг и переговоры» parent=4301
+  #5360 post_type obj=5350 «Устный перевод» parent=5359
+  #5361 post_type obj=5349 «Сопровождение переговоров» parent=5359
+  #5362 custom obj=5362 «Регистрация судов и самолётов» parent=4301
+  #5363 post_type obj=5347 «Регистрация яхт» parent=5362
+  #5364 post_type obj=5346 «Регистрация самолета» parent=5362
+  #5365 post_type obj=5348 «Ипотека судна» parent=5362
+  #5367 custom obj=5367 «M&A» parent=4301
+  #5368 post_type obj=5184 «Продажа компании» parent=5367
+  #5369 post_type obj=5171 «Покупка компании» parent=5367
+  #5370 post_type obj=5172 «Налоги M&#038;A» parent=5367
+  #5371 post_type obj=5183 «Договор купли-продажи доли (SPA)» parent=5367
+  #5372 post_type obj=5345 «Share deal или asset deal» parent=5367

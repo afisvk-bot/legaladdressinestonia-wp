@@ -1,0 +1,27 @@
+siteurl=https://staging.dragonslots-gr.gr
+env=staging
+mu=aios-firewall-loader.php, lai-0-config.php, lai-article-schema.php, lai-auto-menu.php, lai-blog.php, lai-book-call.php, lai-disclaimer.php, lai-expert.php, lai-footer.php, lai-i18n-helpers.php, lai-interlinking.php, lai-lead-source.php, lai-lead-tracking.php, lai-links.php, lai-menu-sync.php, lai-meta.php, lai-migrate-20261216.php, lai-migrate-20261223.php, lai-migrate-20261224.php, lai-redirects.php, lai-service-head.php, lai-service-routes.php, lai-table-format.php, lai-thumb-alt.php, lai-toc.php, lai-typo.php, rank-math-author-seo-per-language.php
+updraft_restore_in_progress=NULL
+updraft_restorer_working_dir=NULL
+updraft jobdata rows: 1
+  updraft_jobdata_a7946dcd7123: a:15:{s:8:"job_type";s:7:"restore";s:11:"job_time_ms";d:1798657682.49612;s:16:"backup_timestamp";s:10:"1798653960";s:12:"meta_foreign";s:1:"0";s:28:"updraft_restorer_backup_info";s:179:"{\"timestamp\":1798653960,\"created_by_version\":\"1.26.13\",\"migration\":true,\"same_url\":false,\"url_scheme_ch
+aios aiowps_enable_login_captcha=1
+aios aiowps_enable_custom_login_captcha=1
+aios aiowps_enable_woo_login_captcha=
+aios aiowps_enable_woo_register_captcha=
+aios aiowps_enable_woo_lostpassword_captcha=
+aios aiowps_captcha_secret_key=***
+aios aiowps_enable_registration_page_captcha=1
+aios aiowps_enable_comment_captcha=1
+aios aiowps_enable_bp_register_captcha=
+aios aiowps_enable_bbp_new_topic_captcha=
+aios aiowps_recaptcha_site_key=6LcwzU0jAAAAAA1Quw1G8S9K-wEYWe9PEar5iXTW
+aios aiowps_recaptcha_secret_key=***
+aios aiowps_default_recaptcha=
+aios aiowps_enable_lost_password_captcha=1
+aios aiowps_default_captcha=google-recaptcha-v2
+aios aiowps_enable_contact_form_7_captcha=
+aios aiowps_enable_password_protected_captcha=
+aios aiowps_enable_woo_checkout_captcha=
+plugins with captcha: all-in-one-wp-security-and-firewall/wp-security.php wpcf7-recaptcha/wpcf7-recaptcha.php 
+restore dirs: !plugins-old df5affcd46bcbc06a700bbee40c24961-old index.php-old languages-old litespeed-old mu-plugins-old mu-plugins-old-old plugins-old themes-old themes-old-old upgrade-temp-backup-old 

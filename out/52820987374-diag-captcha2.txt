@@ -1,0 +1,2 @@
+staging-guard=yes is_staging=yes
+login_captcha(effective)='' default=none

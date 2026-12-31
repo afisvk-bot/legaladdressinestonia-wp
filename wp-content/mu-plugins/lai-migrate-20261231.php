@@ -1,27 +1,27 @@
 <?php
 /**
  * Plugin Name: LAI — Migration 2026-12-31 (статья «Налоговый резидент Эстонии»: финальный RU-текст, 8 языков, метки, WebP-обложка)
- * Description: Одноразово по кнопке: русский текст статьи «Налоговый резидент Эстонии: критерии и последствия» заменяется финальной версией (сверенной с законом; старая остаётся в редакциях записи), переводы на en, uk, de, es, fr, pt, tr, zh (ссылки в тексте ведут на страницы того же языка), метки «Налоги» и «e-Residency» на всех языках, анонс для русской версии, WebP-обложка с английским alt. Повторный запуск безопасен. После применения файл и lai-data/migrate-20261231.json можно удалить.
+ * Description: Одноразово по кнопке: русский текст статьи «Налоговый резидент Эстонии: критерии и последствия» заменяется финальной версией (сверенной с законом; старая остаётся в редакциях записи), без FAQ и блока ссылок в конце, как в версии на сайте; переводы на en, uk, de, es, fr, pt, tr, zh (ссылки в тексте ведут на страницы того же языка), метки «Налоги» и «e-Residency» на всех языках, анонс для русской версии, WebP-обложка с английским alt. Повторный запуск безопасен. После применения файл и lai-data/migrate-20261231.json можно удалить.
  * Version:     1.0.0
  */
 defined( 'ABSPATH' ) || exit;
 
 add_action( 'admin_notices', function () {
 	if ( ! current_user_can( 'manage_options' ) || ! function_exists( 'pll_get_post' ) ) return;
-	$st = get_option( 'lai_mig_20261231' );
+	$st = get_option( 'lai_mig_20261231b' );
 	if ( is_array( $st ) ) {
 		if ( isset( $_GET['lai_mig_k'] ) ) echo '<div class="notice notice-success"><p><b>LAI migration 2026-12-31 — выполнено.</b></p><pre style="white-space:pre-wrap;font-size:12px;max-height:420px;overflow:auto">' . esc_html( implode( "\n", $st['log'] ) ) . '</pre><p>Файлы <code>mu-plugins/lai-migrate-20261231.php</code> и <code>mu-plugins/lai-data/migrate-20261231.json</code> можно удалить.</p></div>';
 		return;
 	}
-	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261231' ), 'lai_mig_20261231' );
+	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261231b' ), 'lai_mig_20261231b' );
 	echo '<div class="notice notice-warning"><p><b>LAI: готова миграция 2026-12-31.</b> Статья «Налоговый резидент Эстонии»: финальный русский текст, переводы на 8 языков, метки и WebP-обложка. Перед запуском сделайте бэкап базы.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Применить миграцию 2026-12-31</a></p></div>';
 } );
 
-add_action( 'admin_post_lai_mig_20261231', function () {
+add_action( 'admin_post_lai_mig_20261231b', function () {
 	if ( ! current_user_can( 'manage_options' ) ) wp_die( 'forbidden' );
-	check_admin_referer( 'lai_mig_20261231' );
+	check_admin_referer( 'lai_mig_20261231b' );
 	if ( function_exists( 'set_time_limit' ) ) @set_time_limit( 900 );
-	update_option( 'lai_mig_20261231', array( 'log' => lai_mig_20261231_run(), 'time' => current_time( 'mysql' ) ), false );
+	update_option( 'lai_mig_20261231b', array( 'log' => lai_mig_20261231_run(), 'time' => current_time( 'mysql' ) ), false );
 	wp_safe_redirect( admin_url( 'index.php?lai_mig_k=1' ) );
 	exit;
 } );
@@ -240,9 +240,9 @@ function lai_mig_20261231_tags( int $src, array $topics ): array {
 function lai_mig_20261231_ru_content( int $pid, array $pp, array $d ): string {
 	$c = (string) get_post_field( 'post_content', $pid, 'raw' );
 	if ( empty( $pp['ru_content'] ) ) return "  RU #$pid: no final text in data";
-	if ( false !== strpos( $c, (string) $pp['ru_marker'] ) && false === strpos( $c, 'font-weight: 400' ) ) return "  RU #$pid: text already final";
 	$miss = 0;
 	$new  = lai_mig_20261231_path_links( (string) $pp['ru_content'], 'ru', $miss, (array) $d['post_fallback'] );
+	if ( $new === $c ) return "  RU #$pid: text already final";
 	if ( ! get_post_meta( $pid, '_lai_mig_20261231_old', true ) ) add_post_meta( $pid, '_lai_mig_20261231_old', wp_slash( $c ), true );
 	wp_update_post( wp_slash( array( 'ID' => $pid, 'post_content' => $new ) ) );
 	return "  RU #$pid: text replaced with final version (" . strlen( $c ) . ' → ' . strlen( $new ) . ' bytes' . ( $miss ? ", $miss links unlinked" : '' ) . ')';

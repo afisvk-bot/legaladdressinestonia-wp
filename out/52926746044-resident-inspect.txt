@@ -1,0 +1,320 @@
+mig20261230 done: 2026-12-31 07:18:58 v=8ae53665752ff8d646b8eac376f92be7 log=160 state=none
+found #5544 publish 2026-12-31 07:37:02 nalogovyj-rezident-estonii | Налоговый резидент Эстонии: критерии и последствия
+found #5185 publish 2026-12-23 10:48:59 estoniya-ili-latviya-gde-otkryt-kompaniyu-v-es-v-2027-godu | Эстония или Латвия: где открыть компанию в ЕС в 2027 году
+found #5133 publish 2026-12-16 12:00:49 estoniya-ili-kipr-gde-otkryt-kompaniyu | Эстония или Кипр: где открыть компанию в ЕС в 2027 году
+found #4988 publish 2026-12-08 10:01:54 komplaens-kalendar-2026-2027 | Комплаенс-календарь 2026-2027 для эстонской компании
+found #4776 publish 2026-11-23 10:00:00 kriptovalyutnaya-kompaniya-v-estonii-2026 | Криптовалютная компания в Эстонии 2026
+lang: ru tr: {"ru":5544}
+excerpt: 
+thumb: 5545 /home/staging.dragonslots-gr.gr/public_html/wp-content/uploads/2026/12/Tax-resident-of-Estonia.jpg exists=no mime=image/jpeg url=https://staging.dragonslots-gr.gr/wp-content/uploads/2026/12/Tax-resident-of-Estonia.jpg alt=Tax resident of Estonia
+rank_math_title: Налоговый резидент Эстонии 2027: критерии и последствия
+rank_math_description: Кто считается налоговым резидентом Эстонии: место жительства, 183 дня, форма R. Какие налоги платит резидент и нерезидент, договоры, расчёт и FAQ.
+
+rank_math_focus_keyword: налоговый резидент Эстонии
+author: 7 cats: 112=Блог 
+tags/topics: category=Блог post_tag=e-Residency|Налоги language=RU 
+meta keys: _edit_lock,_edit_last,rank_math_internal_links_processed,rank_math_seo_score,rank_math_contentai_score,rank_math_primary_category,rank_math_title,rank_math_description,rank_math_focus_keyword,_thumbnail_id,_ez-toc-disabled,_ez-toc-insert,_ez-toc-header-label,_ez-toc-device-target,_ez-toc-alignment,_ez-toc-heading-levels,_ez-toc-alttext,_ez-toc-visibility_hide_by_default,_ez-toc-hide_counter,_ez-toc-exclude,_ez-toc-word_count_limit,_ez-toc-position-specific,faqs_title,_faqs_title,faqs_items,_faqs_items
+=== content
+<blockquote><span style="font-weight: 400;">Материал основан на Законе о подоходном налоге (Tulumaksuseadus, TuMS), Законе о социальном налоге (SMS), статье 14 Закона об общей части Гражданского кодекса (TsÜS), а также на разъяснениях Налогово-таможенного департамента (EMTA) и обзоре налоговых договоров Министерства финансов Эстонии. Состояние на 31 декабря 2026 года. Перед подачей формы R и декларации сверяйте правила на emta.ee, fin.ee и riigiteataja.ee.</span></blockquote>
+<h2><b>Краткий ответ: главное за 60 секунд</b></h2>
+<span style="font-weight: 400;">Физическое лицо становится налоговым резидентом Эстонии, если его место жительства находится в Эстонии или если оно провело в стране не менее 183 дней в течение 12 последовательных календарных месяцев. Достаточно одного условия. Резидент платит в Эстонии подоходный налог с дохода, полученного по всему миру, нерезидент только с дохода из эстонских источников.</span>
+
+<b>Ключевые факты на 2027 год:</b>
+<ul>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">183 дня считаются в скользящем периоде из 12 месяцев, а не в календарном году. Дни приезда и отъезда засчитываются.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">При наличии постоянного места жительства в Эстонии количество дней значения не имеет.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">e-Residency, вид на жительство, недвижимость и доля в OÜ сами по себе налогового резидентства не создают.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Ставка подоходного налога в 2027 году: 22%. Необлагаемый минимум: 700 € в месяц, или 8 400 € в год.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">О смене резидентства сообщают в EMTA по форме R при первой возможности.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Декларация о доходах за год подаётся до 30 апреля следующего года, доплата налога вносится до 1 октября.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Если резидентом вас считают две страны, спор решает налоговый договор. С Россией действующего договора у Эстонии нет, договор с Беларусью не применяется с 1 января 2027 года.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Компания, учреждённая по эстонскому праву, является налоговым резидентом Эстонии независимо от того, где живёт её владелец.</span></li>
+</ul>
+<span style="font-weight: 400;">Ниже разобраны оба критерия, подсчёт дней, налоговые последствия с расчётом, порядок действий при переезде и отъезде и ситуации, в которых нужна индивидуальная проверка.</span>
+<h2><b>Развилка: три вопроса, которые определяют статус</b></h2>
+<h3><b>Вопрос 1. Есть ли у вас жильё в Эстонии, которым вы постоянно пользуетесь?</b></h3>
+<span style="font-weight: 400;">Если да, вы, скорее всего, резидент, даже если часто уезжаете. Жильё может быть арендованным, принадлежать супругу или предоставляться работодателем. Важны постоянный доступ к нему и фактическое проживание.</span>
+<h3><b>Вопрос 2. Сколько дней вы провели в Эстонии за любые 12 месяцев подряд?</b></h3>
+<span style="font-weight: 400;">Если постоянного жилья нет, решает счёт дней. При 183 днях и более вы становитесь резидентом, и статус действует с начала этого периода, а не со 183-го дня.</span>
+<h3><b>Вопрос 3. Считает ли вас резидентом другая страна?</b></h3>
+<span style="font-weight: 400;">Если дом, семья или длительное пребывание связывают вас ещё с одним государством, возможно двойное резидентство. Тогда проверяют, есть ли между странами налоговый договор и что говорят его правила.</span>
+
+<b>Практический вывод:</b><span style="font-weight: 400;"> сначала оценивают место жительства, затем дни, затем договор. Начинать с подсчёта дней, когда в Таллинне вас ждут квартира и семья, бессмысленно: ответ уже дан первым критерием.</span>
+<h2><b>Что требует закон: критерии налогового резидентства</b></h2>
+<h3><b>Критерий 1. Место жительства в Эстонии</b></h3>
+<span style="font-weight: 400;">Местом жительства считается место, где человек постоянно или преимущественно проживает. EMTA оценивает совокупность обстоятельств: где дом, где семья и где человек проводит больше времени. Отпуск, командировка, учёба или курсы сами по себе места жительства не создают.</span>
+
+<span style="font-weight: 400;">Запись в регистре народонаселения помогает подтвердить факты, но не заменяет их. Прописка в Эстонии без проживания резидентом не делает, а её отсутствие не освобождает от налогов того, кто здесь живёт. Квартира, которую вы сдаёте другим людям, вашим местом жительства не считается.</span>
+<h3><b>Критерий 2. 183 дня в течение 12 месяцев</b></h3>
+<span style="font-weight: 400;">Учитываются дни фактического присутствия, включая неполные дни приезда и отъезда. Причина пребывания значения не имеет, исключение возможно для дней, когда человек не смог уехать по объективным причинам, например из-за тяжёлой болезни. Полные дни за пределами Эстонии не считаются.</span>
+
+<b>Пример подсчёта.</b><span style="font-weight: 400;"> Консультант жил в Эстонии с 10 сентября по 30 ноября 2026 года (82 дня), затем с 15 января по 30 апреля 2027 года (106 дней). Ни в одном календарном году 183 дней нет, но за 12 месяцев набралось 188. Порог пройден 25 апреля 2027 года, а резидентство возникает с 10 сентября 2026 года.</span>
+<h3><b>Критерий 3. Дипломатическая служба</b></h3>
+<span style="font-weight: 400;">Резидентами считаются и эстонские дипломаты, которые работают за границей. Для предпринимателей этот пункт практического значения не имеет.</span>
+<h3><b>Что не делает вас налоговым резидентом</b></h3>
+<table>
+<thead>
+<tr>
+<th><span style="font-weight: 400;">Статус или факт</span></th>
+<th><span style="font-weight: 400;">Создаёт ли налоговое резидентство</span></th>
+<th><span style="font-weight: 400;">На что влияет</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span style="font-weight: 400;">e-Residency</span></td>
+<td><span style="font-weight: 400;">Нет</span></td>
+<td><span style="font-weight: 400;">Цифровая подпись и удалённое управление компанией. Подробнее: </span><a href="https://staging.dragonslots-gr.gr/blog-ru/chto-takoe-e-residency-estonii/"><span style="font-weight: 400;">что такое e-Residency Эстонии</span></a></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Вид на жительство или виза</span></td>
+<td><span style="font-weight: 400;">Само по себе нет</span></td>
+<td><span style="font-weight: 400;">Право находиться в стране. Налоговый статус зависит от фактического проживания</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Регистрация места жительства</span></td>
+<td><span style="font-weight: 400;">Само по себе нет</span></td>
+<td><span style="font-weight: 400;">Одно из доказательств для EMTA</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Недвижимость в Эстонии</span></td>
+<td><span style="font-weight: 400;">Нет, если вы в ней не живёте</span></td>
+<td><span style="font-weight: 400;">Доход от аренды и продажи облагается в Эстонии и у нерезидента</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Доля в эстонской OÜ</span></td>
+<td><span style="font-weight: 400;">Нет</span></td>
+<td><span style="font-weight: 400;">Резидентом является компания, а не её участник</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Место в правлении OÜ</span></td>
+<td><span style="font-weight: 400;">Нет</span></td>
+<td><span style="font-weight: 400;">Плата члену правления облагается в Эстонии при любом статусе</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Гражданство Эстонии</span></td>
+<td><span style="font-weight: 400;">Нет</span></td>
+<td><span style="font-weight: 400;">Может учитываться в споре о двойном резидентстве</span></td>
+</tr>
+</tbody>
+</table>
+<h2><b>Последствия: чем резидент отличается от нерезидента</b></h2>
+<table>
+<thead>
+<tr>
+<th><span style="font-weight: 400;">Параметр</span></th>
+<th><span style="font-weight: 400;">Налоговый резидент</span></th>
+<th><span style="font-weight: 400;">Нерезидент</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span style="font-weight: 400;">Что облагается</span></td>
+<td><span style="font-weight: 400;">Доход из Эстонии и из-за рубежа</span></td>
+<td><span style="font-weight: 400;">Только доход из эстонских источников</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Ставка подоходного налога</span></td>
+<td><span style="font-weight: 400;">22%</span></td>
+<td><span style="font-weight: 400;">22%, если договор не устанавливает меньше</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Необлагаемый минимум</span></td>
+<td><span style="font-weight: 400;">700 € в месяц, в пенсионном возрасте 776 €</span></td>
+<td><span style="font-weight: 400;">Доступен резидентам стран ЕЭЗ со справкой о резидентстве, остальным нет</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Дивиденды эстонской компании</span></td>
+<td><span style="font-weight: 400;">Компания платит 22/78 при распределении, у получателя налога нет</span></td>
+<td><span style="font-weight: 400;">В Эстонии так же, но дивиденды может обложить страна проживания</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Дивиденды иностранной компании</span></td>
+<td><span style="font-weight: 400;">Освобождены, если за рубежом уплачен налог с прибыли или удержан налог с дивиденда. Иначе 22%</span></td>
+<td><span style="font-weight: 400;">В Эстонии не облагаются</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Проценты</span></td>
+<td><span style="font-weight: 400;">Как правило, 22%</span></td>
+<td><span style="font-weight: 400;">Как правило, не облагаются</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Плата члену правления эстонской компании</span></td>
+<td><span style="font-weight: 400;">Облагается в Эстонии</span></td>
+<td><span style="font-weight: 400;">Облагается в Эстонии, где бы ни выполнялась работа</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Инвестиционный счёт с отсрочкой налога</span></td>
+<td><span style="font-weight: 400;">Доступен</span></td>
+<td><span style="font-weight: 400;">Режим рассчитан на резидентов</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Декларация</span></td>
+<td><span style="font-weight: 400;">Годовая, с указанием зарубежного дохода</span></td>
+<td><span style="font-weight: 400;">Обычно не нужна, налог удерживает плательщик. Исключения: продажа имущества, предпринимательство, аренда от частного лица</span></td>
+</tr>
+</tbody>
+</table>
+<h3><b>Зарубежная зарплата</b></h3>
+<span style="font-weight: 400;">Зарплата за работу за границей освобождается в Эстонии, если одновременно соблюдены три условия: вы находились там для работы не менее 183 дней за 12 месяцев, доход подлежал налогообложению в стране работы, и это подтверждено документом. Такой доход всё равно указывают в декларации. Если условия не выполнены, зарплата облагается в Эстонии, а иностранный налог засчитывается.</span>
+
+<span style="font-weight: 400;">Удалённая работа из Эстонии на иностранного работодателя сюда не относится: место работы находится в Эстонии. Работодателю в этом случае стоит проверить обязанности по налогам с зарплаты, см. </span><a href="https://staging.dragonslots-gr.gr/raschyot-zarplaty-v-estonii/"><span style="font-weight: 400;">расчёт зарплаты в Эстонии</span></a><span style="font-weight: 400;">.</span>
+<h3><b>Дивиденды от собственной OÜ</b></h3>
+<span style="font-weight: 400;">После переезда в Эстонию вывод прибыли из OÜ становится проще: компания платит 22/78 от чистой суммы дивиденда, личного налога у вас нет, второй страны в цепочке тоже. Как сочетать выплаты, разобрано в материале </span><a href="https://staging.dragonslots-gr.gr/blog-ru/dividendy-ili-zarplata/"><span style="font-weight: 400;">дивиденды или зарплата</span></a><span style="font-weight: 400;">, механизм налога описан в статье </span><a href="https://staging.dragonslots-gr.gr/blog-ru/korporativnyj-nalog-estoniya-2026/"><span style="font-weight: 400;">корпоративный налог в Эстонии</span></a><span style="font-weight: 400;">.</span>
+<h3><b>Компании в низконалоговых юрисдикциях</b></h3>
+<span style="font-weight: 400;">Если резидент Эстонии контролирует компанию на низконалоговой территории, её прибыль может облагаться у него в Эстонии ещё до распределения. Офшорную структуру нужно проверить до переезда, а не при подаче первой декларации.</span>
+<h3><b>Пример: один и тот же доход у резидента и нерезидента</b></h3>
+<span style="font-weight: 400;">За год человек получил 24 000 € брутто за работу в Эстонии, 10 000 € процентов в другой стране, где удержали 1 000 € налога, и 5 000 € иностранных дивидендов, с которых налог за рубежом уже удержан. Участником второй пенсионной ступени человек не является.</span>
+<table>
+<thead>
+<tr>
+<th><span style="font-weight: 400;">Доход</span></th>
+<th><span style="font-weight: 400;">Резидент Эстонии</span></th>
+<th><span style="font-weight: 400;">Нерезидент из страны вне ЕЭЗ</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span style="font-weight: 400;">Зарплата 24 000 €</span></td>
+<td><span style="font-weight: 400;">(24 000 − 384 − 8 400) × 22% = 3 347,52 €</span></td>
+<td><span style="font-weight: 400;">(24 000 − 384) × 22% = 5 195,52 €</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Проценты 10 000 €</span></td>
+<td><span style="font-weight: 400;">2 200 € − 1 000 € зачёта = 1 200 €</span></td>
+<td><span style="font-weight: 400;">0 € в Эстонии</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Дивиденды 5 000 €</span></td>
+<td><span style="font-weight: 400;">0 €, но указать в декларации</span></td>
+<td><span style="font-weight: 400;">0 € в Эстонии</span></td>
+</tr>
+<tr>
+<td><b>Подоходный налог в Эстонии</b></td>
+<td><b>4 547,52 €</b></td>
+<td><b>5 195,52 €</b></td>
+</tr>
+</tbody>
+</table>
+<span style="font-weight: 400;">384 € составляет взнос работника по страхованию от безработицы (1,6%). Пример показывает, что статус резидента не всегда увеличивает налог в Эстонии: необлагаемый минимум может перевесить налог с зарубежного дохода. Нерезиденту нужно прибавить налоги страны проживания, в расчёт они не входят.</span>
+<h2><b>Двойное резидентство и налоговые договоры</b></h2>
+<span style="font-weight: 400;">Каждая страна определяет резидентство по своим правилам, поэтому две страны могут одновременно считать вас своим резидентом. Если между ними действует договор, он имеет приоритет над внутренним законом. Обычно критерии применяют по очереди:</span>
+<ol>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">где находится постоянное жильё;</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">где теснее личные и экономические связи;</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">где вы обычно проживаете;</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">гражданство;</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">соглашение налоговых органов двух стран.</span></li>
+</ol>
+<span style="font-weight: 400;">Чтобы применить договор, нужна справка о резидентстве, заверенная налоговым органом другой страны (форма TM3 или аналог). Одного факта, что вы там платите налоги, недостаточно.</span>
+<table>
+<thead>
+<tr>
+<th><span style="font-weight: 400;">Страна</span></th>
+<th><span style="font-weight: 400;">Договор с Эстонией</span></th>
+<th><span style="font-weight: 400;">Что это значит</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span style="font-weight: 400;">Украина, Казахстан, Грузия, Армения, Молдова, Израиль, Турция, ОАЭ, Кипр, Латвия, Литва</span></td>
+<td><span style="font-weight: 400;">Действует</span></td>
+<td><span style="font-weight: 400;">Спор о резидентстве решается по договору</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Беларусь</span></td>
+<td><span style="font-weight: 400;">Не применяется с 1 января 2027 года</span></td>
+<td><span style="font-weight: 400;">Для доходов с 2027 года действуют внутренние законы двух стран</span></td>
+</tr>
+<tr>
+<td><span style="font-weight: 400;">Россия</span></td>
+<td><span style="font-weight: 400;">Подписан в 2002 году, в силу не вступил</span></td>
+<td><span style="font-weight: 400;">Обе страны могут считать вас резидентом одновременно</span></td>
+</tr>
+</tbody>
+</table>
+<span style="font-weight: 400;">Без договора двойное налогообложение смягчается только внутренними правилами. Эстония засчитывает подоходный налог, уплаченный за рубежом, в пределах эстонского налога с этого дохода и при наличии документов. Излишек не возвращается. Предпринимателям из Украины полезна страница </span><a href="https://staging.dragonslots-gr.gr/target/estonskaya-kompaniya-dlya-ukrainskih-predprinimatelej/"><span style="font-weight: 400;">эстонская компания для украинских предпринимателей</span></a><span style="font-weight: 400;">, основателям из других стран подойдёт раздел </span><a href="https://staging.dragonslots-gr.gr/target/kompaniya-dlya-osnovatelej-iz-za-predelov-es/"><span style="font-weight: 400;">компания для основателей из-за пределов ЕС</span></a><span style="font-weight: 400;">.</span>
+<h2><b>Компания и её владелец: два разных резидентства</b></h2>
+<span style="font-weight: 400;">Юридическое лицо является резидентом Эстонии, если учреждено по эстонскому праву. Критерия места управления в эстонском законе нет. Поэтому OÜ остаётся резидентом, даже если все участники и члены правления живут за границей, а её владелец при этом может быть нерезидентом.</span>
+
+<span style="font-weight: 400;">Обратная сторона: страна, откуда компанией фактически управляют, может увидеть там постоянное представительство или место управления и обложить прибыль у себя. Прибыль, обложенную через иностранное постоянное представительство, эстонская компания распределяет без повторного налога, если сохранила подтверждения. Как снизить риск, описано на странице </span><a href="https://staging.dragonslots-gr.gr/licensing/substance-v-estonii/"><span style="font-weight: 400;">substance в Эстонии</span></a><span style="font-weight: 400;">, а общие правила для OÜ собраны в материале </span><a href="https://staging.dragonslots-gr.gr/blog-ru/nalogi-dlya-kompaniy-v-estonii/"><span style="font-weight: 400;">налоги для компаний в Эстонии</span></a><span style="font-weight: 400;">.</span>
+
+<span style="font-weight: 400;">Если правление живёт за рубежом, компании нужны </span><a href="https://staging.dragonslots-gr.gr/yuridicheskij-adres-v-estonii/"><span style="font-weight: 400;">юридический адрес в Эстонии</span></a><span style="font-weight: 400;"> и </span><a href="https://staging.dragonslots-gr.gr/kontaktnoe-litso-v-estonii/"><span style="font-weight: 400;">контактное лицо</span></a><span style="font-weight: 400;">. Ни то, ни другое не меняет личный налоговый статус владельца.</span>
+<h2><b>Пошаговый порядок: переезд в Эстонию и отъезд</b></h2>
+<h3><b>При переезде в Эстонию</b></h3>
+<ol>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Зафиксируйте дату приезда: билеты, договор аренды, регистрация места жительства. Основание для проживания выбирают заранее, см. </span><a href="https://staging.dragonslots-gr.gr/blog-ru/viza-i-vnzh-dlya-osnovatelya-estonskoj-kompanii/"><span style="font-weight: 400;">виза и ВНЖ для основателя</span></a><span style="font-weight: 400;">.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Подайте форму R через e-MTA, по электронной почте с цифровой подписью или в бюро обслуживания.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Напишите работодателю заявление на необлагаемый минимум. Применять его может только один плательщик.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Уточните, как прекратить резидентство в стране выезда: Эстония за вас этого не сделает.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Соберите справки о зарубежных доходах и уплаченных налогах. В e-MTA эти данные автоматически не появляются.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Подайте декларацию за 2026 год до 30 апреля 2027 года, доплату внесите до 1 октября 2027 года.</span></li>
+</ol>
+<h3><b>При отъезде из Эстонии</b></h3>
+<span style="font-weight: 400;">Статус нерезидента наступает со дня, следующего за отъездом, если вы действительно сменили место жительства, не сохранили жильё в Эстонии и не проводите в ней 183 дня за 12 месяцев. Если известно, что статус изменится, форму R подают до отъезда. При переезде в страну с налоговым договором и сохранении связей с Эстонией потребуется иностранная справка о резидентстве.</span>
+
+<span style="font-weight: 400;">Если после отъезда OÜ продолжает работать, проверьте состав правления, контактное лицо и адрес. Изменения помогут оформить услуги </span><a href="https://staging.dragonslots-gr.gr/smena-chlena-pravleniya-estonskoj-kompanii/"><span style="font-weight: 400;">смена члена правления</span></a><span style="font-weight: 400;"> и </span><a href="https://staging.dragonslots-gr.gr/smena-yuridicheskogo-adresa-v-estonii/"><span style="font-weight: 400;">смена юридического адреса</span></a><span style="font-weight: 400;">.</span>
+<h3><b>Как подтвердить эстонское резидентство за границей</b></h3>
+<span style="font-weight: 400;">Иностранный банк или налоговая может запросить справку о резидентстве Эстонии. Её формируют самостоятельно в e-MTA в разделе составления справок либо запрашивают у EMTA, срок ответа составляет до 5 рабочих дней. Справку выдают на дату или прошедший период, на будущее время её получить нельзя.</span>
+<h2><b>Когда общих правил недостаточно</b></h2>
+<ul>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Семья живёт в одной стране, работа находится в другой.</b><span style="font-weight: 400;"> Нужно оценить жильё, связи и применимый договор, а не только календарь.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Социальные взносы.</b><span style="font-weight: 400;"> Они не следуют за налоговым резидентством автоматически. В ЕС страну страхования подтверждает справка A1.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Цифровые кочевники.</b><span style="font-weight: 400;"> Виза позволяет жить в Эстонии до года, а налоговый статус возникает по тем же 183 дням. Подробнее: </span><a href="https://staging.dragonslots-gr.gr/target/dlya-cifrovyh-kochevnikov/"><span style="font-weight: 400;">Эстония для цифровых кочевников</span></a><span style="font-weight: 400;">.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Криптовалюта и инвестиции.</b><span style="font-weight: 400;"> Резидент декларирует и сделки на иностранных биржах. Для бизнеса см. </span><a href="https://staging.dragonslots-gr.gr/blog-ru/kriptovalyutnaya-kompaniya-v-estonii-2026/"><span style="font-weight: 400;">криптовалютная компания в Эстонии</span></a><span style="font-weight: 400;">.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Продажа бизнеса или жилья в год переезда.</b><span style="font-weight: 400;"> Дата смены резидентства может определить, какая страна обложит прибыль. См. </span><a href="https://staging.dragonslots-gr.gr/nalogi-ma-v-estonii/"><span style="font-weight: 400;">налоги при M&amp;A</span></a><span style="font-weight: 400;">.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Холдинг.</b><span style="font-weight: 400;"> Резидентство владельца и структура группы проверяются вместе, см. </span><a href="https://staging.dragonslots-gr.gr/licensing/estonskaya-holdingovaya-kompaniya/"><span style="font-weight: 400;">эстонская холдинговая компания</span></a><span style="font-weight: 400;">.</span></li>
+</ul>
+<span style="font-weight: 400;">В таких случаях до переезда стоит заказать </span><a href="https://staging.dragonslots-gr.gr/nalogovyj-konsalting-v-estonii/"><span style="font-weight: 400;">налоговый консалтинг в Эстонии</span></a><span style="font-weight: 400;">: исправить структуру заранее проще, чем пересчитывать налоги задним числом.</span>
+<h2><b>Типичные ошибки</b></h2>
+<ul>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Считать 183 дня по календарному году.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Полагать, что резидентство начинается со 184-го дня, и не декларировать доход за первые месяцы.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Принимать e-Residency за налоговое резидентство.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Уехать, оставить за собой жильё в Таллинне и считать себя нерезидентом.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Не подать форму R. EMTA может определить статус по собранным данным и изменить запись задним числом, как правило, в пределах трёх лет.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Не указать освобождённые зарубежные доходы: освобождение от налога не отменяет декларирование.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Рассчитывать на договор с Россией или применять договор с Беларусью к доходам 2027 года.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Не хранить справки об иностранном налоге: без них зачёт не предоставят.</span></li>
+</ul>
+<h2><b>Три сценария из практики</b></h2>
+<i><span style="font-weight: 400;">Сценарии условные и показывают логику применения правил.</span></i>
+
+<b>Сценарий 1. e-резидент из Казахстана управляет OÜ из Алматы.</b><span style="font-weight: 400;"> В Эстонии бывает две недели в год, жилья здесь нет. Владелец остаётся нерезидентом Эстонии, компания является эстонским резидентом. Дивиденды облагаются на уровне OÜ, затем их нужно проверить по правилам Казахстана. Главный риск: постоянное представительство по месту управления. Здесь помогает </span><a href="https://staging.dragonslots-gr.gr/buhgalteriya-dlya-kompanij-e-rezidentov-estonii/"><span style="font-weight: 400;">бухгалтерия для компаний e-резидентов</span></a><span style="font-weight: 400;">.</span>
+
+<b>Сценарий 2. Основатель SaaS из Украины переезжает в Таллинн с семьёй в марте.</b><span style="font-weight: 400;"> Квартира снята на длительный срок, дети идут в школу. Резидентство возникает по месту жительства со дня переезда, ждать 183 дня не нужно. С этой даты в Эстонии декларируются и зарубежные доходы, а статус в Украине проверяется по договору.</span>
+
+<b>Сценарий 3. Консультант уезжает из Эстонии в ОАЭ, но сохраняет квартиру в Таллинне.</b><span style="font-weight: 400;"> Консультант регулярно возвращается, супруг остаётся в Эстонии. По эстонскому закону резидентство сохраняется. Изменить статус можно по договору, если ОАЭ подтвердят резидентство справкой и критерии договора укажут на Эмираты. Сравнение юрисдикций: </span><a href="https://staging.dragonslots-gr.gr/blog-ru/estoniya-ili-oae-dlya-nerezidenta/"><span style="font-weight: 400;">Эстония или ОАЭ для нерезидента</span></a><span style="font-weight: 400;">.</span>
+
+<b>Общий знаменатель:</b><span style="font-weight: 400;"> статус определяют факты вашей жизни, а не карта, адрес компании или запись в анкете.</span>
+<h2><b>Что меняется дальше</b></h2>
+<span style="font-weight: 400;">Критерии резидентства в 2027 году прежние, ставка 22% и необлагаемый минимум 700 € в месяц сохраняются. Меняются смежные правила:</span>
+<ul>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">С 1 января 2027 года прекращает применяться налоговый договор с Беларусью.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">С той же даты социальный налог не начисляется на оплату первых 183 дней работы в Эстонии, если работник и работодатель являются нерезидентами, работодатель находится вне ЕЭЗ, Швейцарии и стран с соответствующим договором, выплата идёт не через постоянное представительство, а у работника есть медицинская страховка. На подоходный налог это освобождение не распространяется.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Если одно частное лицо платит другому за услугу, налоги с 2027 года декларирует и платит исполнитель, а не заказчик.</span></li>
+</ul>
+<span style="font-weight: 400;">Сроки для компаний собраны в материале </span><a href="https://staging.dragonslots-gr.gr/blog-ru/komplaens-kalendar-2026-2027/"><span style="font-weight: 400;">комплаенс-календарь 2026–2027</span></a><span style="font-weight: 400;">.</span>
+<h2><b>Мини-глоссарий</b></h2>
+<ul>
+ 	<li style="font-weight: 400;" aria-level="1"><b>EMTA</b><span style="font-weight: 400;"> (Maksu- ja Tolliamet): Налогово-таможенный департамент Эстонии.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>e-MTA</b><span style="font-weight: 400;">: электронный кабинет налогоплательщика.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>TuMS</b><span style="font-weight: 400;"> (Tulumaksuseadus): Закон о подоходном налоге.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Форма R</b><span style="font-weight: 400;">: заявление об определении резидентства.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Форма TM3</b><span style="font-weight: 400;">: справка о резидентстве, которую заверяет иностранный налоговый орган.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Справка A1</b><span style="font-weight: 400;">: документ о том, в какой стране человек социально застрахован.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>Постоянное представительство</b><span style="font-weight: 400;">: устойчивое место деятельности компании в другой стране, прибыль которого там облагается.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><b>ЕЭЗ</b><span style="font-weight: 400;">: страны ЕС, Исландия, Лихтенштейн и Норвегия.</span></li>
+</ul>
+<h2><b>Что делать дальше</b></h2>
+<ol>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Проверьте, есть ли у вас место жительства в Эстонии.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Посчитайте дни за каждый период из 12 месяцев.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Выясните статус в другой стране и наличие налогового договора.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Подайте форму R, если обстоятельства изменились.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Соберите документы о зарубежных доходах и налогах до 30 апреля.</span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Отдельно оцените, откуда управляется ваша компания.</span></li>
+</ol>
+<span style="font-weight: 400;">Мы поможем связать личный переезд и бизнес: оценим налоговые последствия, </span><a href="https://staging.dragonslots-gr.gr/registratsiya-kompanii-v-estonii/"><span style="font-weight: 400;">зарегистрируем компанию в Эстонии</span></a><span style="font-weight: 400;">, возьмём на себя </span><a href="https://staging.dragonslots-gr.gr/buhgalterskoe-obsluzhivanie-v-estonii/"><span style="font-weight: 400;">бухгалтерское обслуживание</span></a><span style="font-weight: 400;"> и подскажем по </span><a href="https://staging.dragonslots-gr.gr/rabochaya-viza-i-vnzh-v-estonii/"><span style="font-weight: 400;">рабочей визе и ВНЖ</span></a><span style="font-weight: 400;">.</span>
+
+<i><span style="font-weight: 400;">Статья носит информационный характер и не является налоговой или юридической консультацией. Резидентство определяется по фактическим обстоятельствам, а ставки, сроки и договоры меняются. Перед принятием решения сверяйтесь с emta.ee, fin.ee и riigiteataja.ee либо обращайтесь к нашим специалистам.</span></i>

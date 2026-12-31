@@ -8,20 +8,20 @@ defined( 'ABSPATH' ) || exit;
 
 add_action( 'admin_notices', function () {
 	if ( ! current_user_can( 'manage_options' ) || ! function_exists( 'pll_get_post' ) ) return;
-	$st = get_option( 'lai_mig_20261231b' );
+	$st = get_option( 'lai_mig_20261231c' );
 	if ( is_array( $st ) ) {
 		if ( isset( $_GET['lai_mig_k'] ) ) echo '<div class="notice notice-success"><p><b>LAI migration 2026-12-31 — выполнено.</b></p><pre style="white-space:pre-wrap;font-size:12px;max-height:420px;overflow:auto">' . esc_html( implode( "\n", $st['log'] ) ) . '</pre><p>Файлы <code>mu-plugins/lai-migrate-20261231.php</code> и <code>mu-plugins/lai-data/migrate-20261231.json</code> можно удалить.</p></div>';
 		return;
 	}
-	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261231b' ), 'lai_mig_20261231b' );
+	$url = wp_nonce_url( admin_url( 'admin-post.php?action=lai_mig_20261231c' ), 'lai_mig_20261231c' );
 	echo '<div class="notice notice-warning"><p><b>LAI: готова миграция 2026-12-31.</b> Статья «Налоговый резидент Эстонии»: финальный русский текст, переводы на 8 языков, метки и WebP-обложка. Перед запуском сделайте бэкап базы.</p><p><a class="button button-primary" href="' . esc_url( $url ) . '">Применить миграцию 2026-12-31</a></p></div>';
 } );
 
-add_action( 'admin_post_lai_mig_20261231b', function () {
+add_action( 'admin_post_lai_mig_20261231c', function () {
 	if ( ! current_user_can( 'manage_options' ) ) wp_die( 'forbidden' );
-	check_admin_referer( 'lai_mig_20261231b' );
+	check_admin_referer( 'lai_mig_20261231c' );
 	if ( function_exists( 'set_time_limit' ) ) @set_time_limit( 900 );
-	update_option( 'lai_mig_20261231b', array( 'log' => lai_mig_20261231_run(), 'time' => current_time( 'mysql' ) ), false );
+	update_option( 'lai_mig_20261231c', array( 'log' => lai_mig_20261231_run(), 'time' => current_time( 'mysql' ) ), false );
 	wp_safe_redirect( admin_url( 'index.php?lai_mig_k=1' ) );
 	exit;
 } );
@@ -223,14 +223,17 @@ function lai_mig_20261231_tags( int $src, array $topics ): array {
 	$log = array();
 	if ( ! function_exists( 'lai_blog_data' ) ) return array( '  tags: lai-blog.php not loaded, skipped' );
 	$bd = lai_blog_data();
+	global $wpdb;
 	foreach ( pll_get_post_translations( $src ) as $lang => $pid ) {
 		$add = array();
 		foreach ( $topics as $k ) {
 			$slug = (string) ( $bd['slugs'][ $k ][ $lang ] ?? '' );
-			$t    = $slug ? get_term_by( 'slug', $slug, 'post_tag' ) : false;
-			if ( $t ) $add[] = (int) $t->term_id;
+			// Без фильтра Polylang по языку админки (иначе на проде метки других языков не находятся).
+			$tid  = $slug ? (int) $wpdb->get_var( $wpdb->prepare( "SELECT t.term_id FROM {$wpdb->terms} t JOIN {$wpdb->term_taxonomy} tt ON tt.term_id = t.term_id WHERE tt.taxonomy = 'post_tag' AND t.slug = %s LIMIT 1", $slug ) ) : 0;
+			if ( $tid ) $add[] = $tid;
 		}
 		if ( $add ) wp_set_post_terms( $pid, $add, 'post_tag', true );
+		clean_post_cache( $pid );
 		$log[] = "  tags $lang #$pid: " . count( $add ) . '/' . count( $topics );
 	}
 	return $log;

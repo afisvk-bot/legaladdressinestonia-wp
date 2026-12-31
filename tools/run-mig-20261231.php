@@ -1,5 +1,6 @@
 <?php
-if ( ( $argv[1] ?? '' ) !== 'check' ) { foreach ( lai_mig_20261231_run() as $l ) echo $l, "\n"; }
+if ( ( $argv[1] ?? '' ) === 'striptags' ) { $s0 = get_page_by_path( 'nalogovyj-rezident-estonii', OBJECT, 'post' ); foreach ( pll_get_post_translations( $s0->ID ) as $pid ) wp_set_post_terms( $pid, array(), 'post_tag' ); echo "tags stripped\n"; if ( function_exists( 'PLL' ) ) { PLL()->curlang = PLL()->model->get_language( 'en' ); echo "curlang forced to en\n"; } }
+if ( ( $argv[1] ?? '' ) !== 'check' && ! empty( $GLOBALS['wpdb'] ) ) { foreach ( lai_mig_20261231_run() as $l ) echo $l, "\n"; }
 echo "== check\n";
 $src = get_page_by_path( 'nalogovyj-rezident-estonii', OBJECT, 'post' );
 foreach ( pll_get_post_translations( $src->ID ) as $lang => $id ) {

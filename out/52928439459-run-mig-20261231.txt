@@ -1,0 +1,32 @@
+Success: Успешная очистка всех кэшей.
+== post 5544: RU #5544 https://staging.dragonslots-gr.gr/blog-ru/nalogovyj-rezident-estonii/
+  RU #5544: text replaced with final version (41258 → 38101 bytes)
+  RU #5544: thumbnail already WebP (#5548), alt set
+  RU #5544: SEO meta already filled, kept
+  en: updated #5550 https://staging.dragonslots-gr.gr/blog/estonian-tax-residency-criteria/
+  uk: updated #5551 https://staging.dragonslots-gr.gr/blog-uk/podatkovyj-rezydent-estoniyi/ (2 links → fallback/unlinked)
+  de: updated #5552 https://staging.dragonslots-gr.gr/blog-de/steuerliche-ansaessigkeit-estland/ (4 links → fallback/unlinked)
+  es: updated #5553 https://staging.dragonslots-gr.gr/blog-es/residencia-fiscal-estonia/ (4 links → fallback/unlinked)
+  fr: updated #5554 https://staging.dragonslots-gr.gr/blogue-fr/residence-fiscale-estonie/ (4 links → fallback/unlinked)
+  pt: updated #5555 https://staging.dragonslots-gr.gr/blogue-pt/residencia-fiscal-estonia-criterios/ (4 links → fallback/unlinked)
+  tr: updated #5556 https://staging.dragonslots-gr.gr/blog-tr/estonya-vergi-mukimligi/ (4 links → fallback/unlinked)
+  zh: updated #5557 https://staging.dragonslots-gr.gr/blog-cn/aishaniya-shuiwu-jumin/ (4 links → fallback/unlinked)
+  tags ru #5544: 2/2
+  tags en #5550: 2/2
+  tags uk #5551: 2/2
+  tags de #5552: 2/2
+  tags es #5553: 2/2
+  tags fr #5554: 2/2
+  tags pt #5555: 2/2
+  tags tr #5556: 2/2
+  tags zh #5557: 2/2
+== check
+ru #5544 publish links=24 thumb=5548 image/webp tags=e-Residency|Налоги cats=Блог https://staging.dragonslots-gr.gr/blog-ru/nalogovyj-rezident-estonii/ rmt=«Налоговый резидент Эстонии 2027: критерии и последствия» exc=181
+en #5550 publish links=24 thumb=5548 image/webp tags=e-Residency|Tax cats=Blog https://staging.dragonslots-gr.gr/blog/estonian-tax-residency-criteria/ rmt=«Estonian Tax Residency 2027: Criteria and Consequences» exc=183
+uk #5551 publish links=24 thumb=5548 image/webp tags=e-Residency|Податки cats=Блог https://staging.dragonslots-gr.gr/blog-uk/podatkovyj-rezydent-estoniyi/ rmt=«Податковий резидент Естонії 2027: критерії та наслідки» exc=184
+de #5552 publish links=22 thumb=5548 image/webp tags=e-Residency|Steuern cats=Blog https://staging.dragonslots-gr.gr/blog-de/steuerliche-ansaessigkeit-estland/ rmt=«Steuerliche Ansässigkeit in Estland 2027: Kriterien und Folgen» exc=203
+es #5553 publish links=22 thumb=5548 image/webp tags=e-Residency|Impuestos cats=Blog https://staging.dragonslots-gr.gr/blog-es/residencia-fiscal-estonia/ rmt=«Residencia fiscal en Estonia 2027: criterios y consecuencias» exc=189
+fr #5554 publish links=22 thumb=5548 image/webp tags=e-Residency|Fiscalité cats=Blogue https://staging.dragonslots-gr.gr/blogue-fr/residence-fiscale-estonie/ rmt=«Résidence fiscale en Estonie 2027 : critères et conséquences» exc=207
+pt #5555 publish links=22 thumb=5548 image/webp tags=e-Residency|Impostos cats=Blogue https://staging.dragonslots-gr.gr/blogue-pt/residencia-fiscal-estonia-criterios/ rmt=«Residência fiscal na Estónia 2027: critérios e consequências» exc=184
+tr #5556 publish links=22 thumb=5548 image/webp tags=e-Residency|Vergiler cats=Blog https://staging.dragonslots-gr.gr/blog-tr/estonya-vergi-mukimligi/ rmt=«Estonya vergi mukimliği 2027: kriterler ve sonuçlar» exc=193
+zh #5557 publish links=22 thumb=5548 image/webp tags=电子居民|税务 cats=部落格 https://staging.dragonslots-gr.gr/blog-cn/aishaniya-shuiwu-jumin/ rmt=«2027年爱沙尼亚税务居民：认定标准与后果» exc=55
